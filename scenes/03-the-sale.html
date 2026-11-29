@@ -82,6 +82,28 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--paper-fa
 footer .wrap{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
 footer a{color:var(--paper-dim);text-decoration:none}
 footer a:hover{color:var(--cyan)}
+/* av layout (rebuilt from Notion green-fish pages) */
+.av-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin-top:1.2rem;align-items:start}
+.av-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;align-items:start}
+.av-card{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--ink-2)}
+.av-card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;padding:.55rem .8rem;font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.08em}
+.av-card .av-label{color:var(--orange-soft);text-transform:uppercase;letter-spacing:.16em}
+.av-card figcaption a{color:var(--paper-faint);text-decoration:none}
+.av-card figcaption a:hover{color:var(--cyan)}
+.av-frame{position:relative;background:#000}
+.av-frame iframe{display:block;width:100%;border:0}
+.av-frame.wide{aspect-ratio:16/9}.av-frame.wide iframe{position:absolute;inset:0;height:100%}
+.av-frame.vert{aspect-ratio:9/16;max-height:760px;margin:0 auto}.av-frame.vert iframe{position:absolute;inset:0;height:100%}
+.av-frame.sc{background:transparent}
+.av-frame.suno iframe{height:240px}
+.legacy{padding:0 0 3.4rem}
+.legacy h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.3rem,3.2vw,1.8rem);margin-bottom:.3rem}
+.legacy .script-note{color:var(--paper-faint);font-size:.92rem;margin-bottom:1.4rem}
+.script .scene-meta{color:var(--paper-dim);font-size:.95rem;margin-bottom:.35rem}
+.script .scene-meta span{font-family:'Space Mono',monospace;font-weight:700;color:var(--orange-soft);letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+.script .lyric-note{font-style:italic;color:var(--paper-faint);font-size:.92rem}
+.script .song-title{color:var(--pink);font-size:.95rem}
+.script hr.lyric-sep{border:0;border-top:1px dashed var(--line);margin:1.4rem 0;max-width:12rem}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script type="application/ld+json">{
@@ -149,74 +171,69 @@ footer a:hover{color:var(--cyan)}
 <p class="kicker">SLOP: The Musical · Scene 3 of 15</p>
 <h1>The Sale<span class="accent">.</span></h1>
 <p class="songline"><span class="hash">♪</span> Chef&#x27;s Kiss</p>
-<div class="meta-row"><a class="chip" href="../#script">All 15 scenes</a><a class="chip" href="https://www.youtube.com/watch?v=-MIrVagvsW0" target="_blank" rel="noopener">Watch on YouTube</a><a class="chip" href="https://soundcloud.com/bflooreonline/chefs-kiss-slopthemusical-com" target="_blank" rel="noopener">Listen on SoundCloud</a><a class="chip" href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script &amp; score</a></div>
+<div class="meta-row"><a class="chip" href="../#script">All 15 scenes</a><a class="chip" href="https://www.youtube.com/watch?v=-MIrVagvsW0" target="_blank" rel="noopener">Watch on YouTube</a><a class="chip" href="https://soundcloud.com/bflooreonline/chefs-kiss-slopthemusical-com?si=d1bd920c78cb446191c394ba348c2c1e&amp;utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing" target="_blank" rel="noopener">Listen on SoundCloud</a><a class="chip" href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script &amp; score</a></div>
 </div></header>
 <main>
 <section class="media"><div class="wrap">
-<div class="screen"><div class="inner">
-<iframe src="https://www.youtube.com/embed/-MIrVagvsW0?rel=0" title="Chef&#x27;s Kiss — Scene 3 from SLOP: The Musical (staged scene video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-</div></div>
-<div class="audioline">
-<h2>Just the song</h2>
-<div class="sc-frame"><iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2444347668&color=%23ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" title="Chef&#x27;s Kiss — audio on SoundCloud"></iframe></div>
-<p style="margin-top:.6rem;font-size:.9rem;color:var(--paper-faint)">Stream it on <a href="https://soundcloud.com/bflooreonline/chefs-kiss-slopthemusical-com" target="_blank" rel="noopener">SoundCloud</a> — more scenes land there as they're mixed.</p>
-</div>
+<div class="screen"><div class="inner"><iframe src="https://www.youtube.com/embed/-MIrVagvsW0?rel=0" title="Chef&#x27;s Kiss (Pixel Stage)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div></div>
+<div class="av-row"><figure class="av-card"><figcaption><span class="av-label">SoundCloud</span><a href="https://soundcloud.com/bflooreonline/chefs-kiss-slopthemusical-com?si=d1bd920c78cb446191c394ba348c2c1e&amp;utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing" target="_blank" rel="noopener">Open on SoundCloud</a></figcaption><div class="av-frame sc"><iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbflooreonline%2Fchefs-kiss-slopthemusical-com&color=%23ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" title="Chef&#x27;s Kiss (SoundCloud)" loading="lazy"></iframe></div></figure><figure class="av-card"><figcaption><span class="av-label">Suno · current</span><a href="https://suno.com/s/x6gY9PPeiqcrGJZC" target="_blank" rel="noopener">Open on Suno</a></figcaption><div class="av-frame suno"><iframe src="https://suno.com/embed/781d0f37-0903-48fe-bad9-2830f5cd0cba" title="Chef&#x27;s Kiss (Suno · current)" allow="autoplay; encrypted-media" loading="lazy"></iframe></div></figure></div>
 </div></section>
 <section class="script-sec"><div class="wrap">
 <h2>Script &amp; lyrics</h2>
 <p class="script-note">Scene 03 of 15 from the full one-act. Stage directions in the margins, lyrics in the light.</p>
 <article class="script">
-<p class="stage-dir">(Characters: Kimmy, Ron, G, Mia — Setting: Int. Coffeeshop. KIMMY drops the drinks and gives MIA a long, world-weary look.)</p>
+<p class="scene-meta"><span>Characters</span> Kimmy, Ron, G, Mia</p>
+<p class="scene-meta"><span>Setting</span> Int. Coffeeshop</p>
+<p class="stage-dir">(KIMMY drops the drinks and gives MIA a long, world-weary look.)</p>
 <p class="cue">KIMMY</p>
 <p class="dia">Let me know what you want. We have a special on chai tea with a brand new recipe from an AI chatbot! Reception has been - not good.</p>
 <p class="cue">RON</p>
 <p class="stage-dir">(a big, warm smile for MIA)</p>
 <p class="dia">Mia. Finally. So nice to meet you, and … your friend</p>
 <p class="cue">G</p>
-<p class="dia">I&#x27;m G. I&#x27;m here to-</p>
+<p class="dia">I’m G. I’m here to-</p>
 <p class="cue">RON</p>
 <p class="stage-dir">(a slow turn toward G)</p>
-<p class="dia">I&#x27;m sorry - what did you say your name was? T?</p>
+<p class="dia">I’m sorry - what did you say your name was? T?</p>
 <p class="cue">G</p>
-<p class="dia">No, my name is G, it&#x27;s short for-</p>
+<p class="dia">No, my name is G, it’s short for-</p>
 <p class="cue">RON</p>
-<p class="dia">Dave. Got it. Now, Dave, I have very important business with Mia. We&#x27;re building a future - a future with Mia as a world class artist!.</p>
+<p class="dia">Dave. Got it. Now, Dave, I have very important business with Mia. We’re building a future - a future with Mia as a world class artist!.</p>
 <p class="cue">MIA</p>
 <p class="stage-dir">(quietly, almost to herself at first)</p>
-<p class="dia">G, it&#x27;s ok. We came to listen so let&#x27;s… listen. OK?</p>
+<p class="dia">G, it’s ok. We came to listen so let’s… listen. OK?</p>
 <p class="cue">G</p>
-<p class="dia">Sorry, Mia. You&#x27;re right. I&#x27;m here to support you.</p>
-<p class="stage-dir">(MIA mouths, &quot;Thank you.&quot; RON clocks the shift immediately.)</p>
+<p class="dia">Sorry, Mia. You’re right. I’m here to support you.</p>
+<p class="stage-dir">(MIA mouths, “Thank you.” RON clocks the shift immediately.)</p>
 <p class="cue">RON</p>
-<p class="dia">You already get it, Mia. That&#x27;s great. You&#x27;re sitting on a gold mine but mining it with a teaspoon. One painting at a time is noble—classic, almost Renaissance—but a new age demands a new way. It&#x27;s about grabbing people&#x27;s -</p>
+<p class="dia">You already get it, Mia. That’s great. You’re sitting on a gold mine but mining it with a teaspoon. One painting at a time is noble—classic, almost Renaissance—but a new age demands a new way. It’s about grabbing people’s -</p>
 <p class="stage-dir">(A beat. He anticipates the answer.)</p>
-<p class="cue">RON</p>
 <p class="dia">—attention! Attention is the new currency!</p>
 <p class="cue">RON</p>
 <p class="stage-dir">(With dramatic gesticulation.)</p>
-<p class="dia">We&#x27;re going to build you - an agent!</p>
+<p class="dia">We’re going to build you - an agent!</p>
 <p class="cue">MIA</p>
-<p class="dia">You said that on the phone. I still don&#x27;t understand.</p>
+<p class="dia">You said that on the phone. I still don’t understand.</p>
 <p class="cue">G</p>
-<p class="dia">Mia, he&#x27;s talking about -</p>
+<p class="dia">Mia, he’s talking about -</p>
 <p class="cue">MIA</p>
 <p class="dia">G, I asked Ron.</p>
 <p class="stage-dir">(G looks shocked.)</p>
 <p class="cue">RON</p>
-<p class="dia">AI - artificial intelligence! It&#x27;s a special computer program trained on your unique Mia look!</p>
+<p class="dia">AI - artificial intelligence! It’s a special computer program trained on your unique Mia look!</p>
 <p class="cue">G</p>
-<p class="dia">Right, but what&#x27;s it gonna do?</p>
+<p class="dia">Right, but what’s it gonna do?</p>
 <p class="cue">RON</p>
 <p class="dia">It learns the saturated blues, the hard white light, the way you paint your sunsets. Then, in just a few moments, it takes all of your style and produces thousands of assets. You would have a whole product line by lunch!</p>
 <p class="cue">MIA</p>
-<p class="dia">So, it&#x27;s like an apprentice?</p>
+<p class="dia">So, it’s like an apprentice?</p>
 <p class="cue">RON</p>
 <p class="dia">Um - sure, yeah, just like that.</p>
 <p class="cue">MIA</p>
-<p class="dia">I mean, Warhol didn&#x27;t pull every silkscreen himself. Britto doesn&#x27;t personally paint every thing with his name on it. They built studios. An assistant would help me - get seen by more people by - increasing my production.</p>
+<p class="dia">I mean, Warhol didn’t pull every silkscreen himself. Britto doesn’t personally paint every thing with his name on it. They built studios. An assistant would help me - get seen by more people by - increasing my production.</p>
 <p class="dia">Right, Ron?</p>
 <p class="cue">RON</p>
-<p class="dia">Exactly! You don&#x27;t want less authorship. You want more reach. You stay rare. You pay the rent. You get the acclaim. You get seen by millions.</p>
+<p class="dia">Exactly! You don’t want less authorship. You want more reach. You stay rare. You pay the rent. You get the acclaim. You get seen by millions.</p>
 <p class="cue">MIA</p>
 <p class="dia">What good am I as an artist if no one sees my work?</p>
 <p class="cue">G</p>
@@ -227,12 +244,110 @@ footer a:hover{color:var(--cyan)}
 <p class="dia">Or I could scale and let the whole world see it</p>
 <p class="stage-dir">(KIMMY skates past and drops a Danish in front of MIA.)</p>
 <p class="cue">MIA</p>
-<p class="dia">I didn&#x27;t order this.</p>
+<p class="dia">I didn’t order this.</p>
 <p class="cue">KIMMY</p>
-<p class="dia">From that alt-punk guy with the blue spiky hair and the piercings. A regular. Says you&#x27;re cute. Keep an open mind.</p>
+<p class="dia">From that alt-punk guy with the blue spiky hair and the piercings. A regular. Says you’re cute. Keep an open mind.</p>
 <p class="stage-dir">(KIMMY skates away.)</p>
-<p class="stage-dir">(That&#x27;s where the published page ends — the scene continues with &quot;Chef&#x27;s Kiss&quot; in the full draft.)</p>
+<p class="cue">RON</p>
+<p class="stage-dir">(picking up the Danish)</p>
+<p class="dia">Is this your dream - getting dry pastries from some loser without a job, hoping the right chance will come along.</p>
+<p class="stage-dir">(He throws the Danish over his shoulder.)</p>
+<p class="dia">Mia, this is the chance they all want. The pastry is gone, but the opportunity is right here.</p>
+<p class="cue">G</p>
+<p class="dia">Her work is better than that Danish, for sure.</p>
+<p class="cue">RON</p>
+<p class="dia">Even Dave here agrees! Mia, I have a vision of the future, and it says Mia! It’s - it’s -</p>
+<p class="marker song-title">♪ Chef’s Kiss</p>
+<p class="lyric-cue">INTRO - RON</p>
+<div class="lyric">Chef’s kiss. Chef’s kiss. Mia, Mia, Mia.<br>I’ve got charts. I’ve got vision. I’ve got very exciting news.</div>
+<p class="lyric-cue">VERSE 1 — RON</p>
+<div class="lyric">I don’t do mild, I don’t do small,<br>I don’t do waiting—I make the call.<br>Your brush hit canvas,<br>I saw the whole collection  in a shopping mall.</div>
+<div class="lyric">Facts over feelings, numbers don’t blink,<br>Your little shoreline’s about to sink<br>Into the global stream -<br>and I’m the one who builds the link.</div>
+<p class="lyric-cue">REFRAIN 1 — RON</p>
+<div class="lyric">Miami, Miami, Mia-Mia-Mia,<br>Palm trees, teal seas, your own galleria.<br>Catalog loaded, ready to fly—<br>Facts over feelings, the numbers don’t lie.</div>
+<p class="lyric-cue">CHORUS — RON</p>
+<div class="lyric">Chef’s kiss, chef’s kiss, sign right here for this.<br>You made the magic—I sell the twist.<br>Chef’s kiss, chef’s kiss, scale it up like this.<br>You send the signal, I build the tower. Chef’s kiss.</div>
+<p class="lyric-cue">INTERJECTIONS</p>
+<p class="lyric-cue">MIA</p>
+<div class="lyric">But what if the agents change the—</div>
+<p class="lyric-cue">RON</p>
+<div class="lyric">—Exactly. Change means motion. Motion means traction.  Traction means attention. Attention means  transaction. Mia, you’re grokking it now.</div>
+<p class="lyric-cue">G</p>
+<div class="lyric">Can it handle the—</div>
+<p class="lyric-cue">RON</p>
+<div class="lyric">—Everything. Always everything.  Next question.</div>
+<p class="lyric-cue">MIA</p>
+<div class="lyric">What if I don’t want to—</div>
+<p class="lyric-cue">RON</p>
+<div class="lyric">—Want doesn’t scale, sweetheart. Having does. You have the paintings. You have the voice.  I’m just the amplifier. You still make the choice.  But you already know which choice makes noise.</div>
+<p class="lyric-cue">VERSE 2 — RON</p>
+<div class="lyric">I’ve seen the garages, million-dollar dreams,<br>Kids with laptops building empires out of memes.<br>Paris lights, Tokyo skies, Berlin calling for your sunrise.<br>You’ve done the work—the hard part’s through.</div>
+<div class="lyric">The world is hungry. I’m feeding them you.</div>
+<p class="lyric-cue">REFRAIN 2 — RON</p>
+<div class="lyric">Tokyo, Berlin, Mia-Mia-Mia,<br>Gallery walls saying, “Please come see us,”<br>Billboards blinking your name in the sky—<br>Facts over feelings, the numbers don’t lie.</div>
+<p class="lyric-cue">CHORUS 2 — RON</p>
+<div class="lyric">Chef’s kiss, chef’s kiss, sign right here for this.<br>You made the magic—I sell the twist.<br>Chef’s kiss, chef’s kiss, scale it up like this.<br>You send the signal, I build the tower. Chef’s kiss.</div>
+<p class="lyric-cue">BRIDGE — MIA</p>
+<div class="lyric">Feels like I’m losing something—feels like I  disappear.<br>If the machine keeps painting, why am I even here?</div>
+<p class="stage-dir">(A beat. RON steps closer—too close.)</p>
+<p class="lyric-cue">RON — RHYTHMIC</p>
+<div class="lyric">No, no, no. Wrong framing. Wrong energy.<br>You built the engine. You own the recipe.<br>The machine doesn’t paint. It multiplies.<br>Your hand stays on the wheel, Mia. You just open your eyes.</div>
+<p class="lyric-cue">VERSE 3 — RON</p>
+<div class="lyric">You struck the match. You lit the flare.<br>Now let the future handle the share.<br>The art stays yours—the signal grows.<br>That isn’t stealing. That’s how this goes.</div>
+<p class="lyric-cue">FINAL REFRAIN — RON</p>
+<div class="lyric">Mia-Mia-Mia, Mia-Mia-Mia,<br>Three-story banners in the Galleria.<br>Crowds at the windows, lines running outside—<br>Facts over feelings, the numbers don’t lie.</div>
+<p class="lyric-cue">FINAL CHORUS</p>
+<p class="lyric-cue">RON</p>
+<div class="lyric">Chef’s kiss, chef’s kiss—</div>
+<p class="lyric-cue">MIA</p>
+<div class="lyric">—Chef’s kiss, chef’s kiss—</div>
+<p class="lyric-cue">RON</p>
+<div class="lyric">Sign right here for this.</div>
+<p class="lyric-cue">MIA</p>
+<div class="lyric">Sign right here for—</div>
+<p class="lyric-cue">RON</p>
+<div class="lyric">You made the magic—we sell the twist.</div>
+<p class="lyric-cue">MIA</p>
+<div class="lyric">We sell the twist—</div>
+<p class="lyric-cue">RON &amp; MIA</p>
+<div class="lyric">Chef’s kiss, chef’s kiss, scale it up like this.<br>You send the signal, we build the tower. Chef’s kiss.</div>
+<p class="lyric-cue">OUTRO — RON</p>
+<div class="lyric">The world’s already listening.<br>I just sweetened the orchestration.<br>And I take ten percent.</div>
+<p class="stage-dir">(MIA signs the paper. RON looks triumphant. G is distressed.)</p>
+<p class="cue">G</p>
+<p class="dia">Mia! Are you sure you don’t want me to read that before you sign it? It could have—</p>
+<p class="cue">MIA</p>
+<p class="dia">It’s one page. I read it. It’s an exploratory exclusivity agreement. I can terminate it at any time. It’s exclusive only so long as it’s active. Trust me. I know what I’m doing.</p>
+<p class="stage-dir">(She turns to RON and sets down the pen.)</p>
+<p class="cue">MIA</p>
+<p class="dia">Okay. Let’s explore. When do I start?</p>
+<p class="cue">RON</p>
+<p class="dia">No time like the present. I’ve already texted Karen and Chad. They’re waiting upstairs for you. The Engine Room is buzzing.</p>
+<p class="cue">G</p>
+<p class="dia">I can come with—</p>
+<p class="cue">MIA</p>
+<p class="dia">G, let’s go outside and have that talk real quick, okay?</p>
+<p class="stage-dir">(G brightens a little.)</p>
+<p class="cue">G</p>
+<p class="dia">Really? Okay. Good. I have concerns. Seven, actually.</p>
+<p class="cue">MIA</p>
+<p class="dia">Ron, I’ll be right back. Promise.</p>
+<p class="cue">RON</p>
+<p class="stage-dir">(sitting back comfortably)</p>
+<p class="dia">Take your time. You’re the superstar, Mia.</p>
+<p class="cue">RON</p>
+<p class="dia">Hey, X—it was great to meet you!</p>
+<p class="cue">G</p>
+<p class="dia">Call me G.</p>
+<p class="cue">RON</p>
+<p class="stage-dir">(laughing)</p>
+<p class="dia">G? I never would have guessed. Now that’s chef’s kiss.</p>
 </article>
+</div></section>
+<section class="legacy"><div class="wrap">
+<h2>Legacy versions</h2>
+<p class="script-note">Earlier cuts, music videos and clips of this scene.</p>
+<div class="av-grid"><figure class="av-card"><figcaption><span class="av-label">Suno · legacy</span><a href="https://suno.com/s/aYyxSVx9PdwwJyOY" target="_blank" rel="noopener">Open on Suno</a></figcaption><div class="av-frame suno"><iframe src="https://suno.com/embed/7ee9396f-b4fe-49c9-8d21-577ea0e71f81" title="Chef&#x27;s Kiss (Suno · legacy)" allow="autoplay; encrypted-media" loading="lazy"></iframe></div></figure></div>
 </div></section>
 <nav class="pager" aria-label="Scene navigation"><div class="wrap" style="display:contents">
 <a href="02-the-drip.html"><span class="dir">← Previous scene</span><span class="t">02 — The Coffeehouse</span></a>
