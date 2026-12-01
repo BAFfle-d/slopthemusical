@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://slopthemusical.com/scenes/09-the-llama</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -72,7 +72,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://slopthemusical.com/scenes/11-the-agent</loc>
+    <loc>https://slopthemusical.com/scenes/11-the-swim</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -91,17 +91,5 @@
     <loc>https://slopthemusical.com/scenes/14-the-boardroom</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://slopthemusical.com/credits</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://slopthemusical.com/acknowledgements</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 </urlset>

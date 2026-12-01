@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/scenes/11-the-agent",
+      "destination": "/scenes/11-the-swim",
+      "permanent": true
+    }
+  ]
 }
