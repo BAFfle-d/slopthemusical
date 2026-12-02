@@ -512,9 +512,10 @@ body{
 /* avatar slot: swap the letter for the character's Pixel Stage avatar image when it's in the repo */
 .avatar{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;font-family:'Bungee',cursive;font-size:1.2rem;color:var(--ink);background:var(--av,var(--orange));box-shadow:0 0 0 3px rgba(255,243,229,.08);overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
+.avatar.has-img{background:var(--ink-2);box-shadow:0 0 0 2px rgba(12,239,245,.35)}
 /* ---------- scrolling critters: one at a time ---------- */
 .critters{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
-.critter{position:absolute;top:0;width:clamp(58px,8vw,120px);height:auto;opacity:0;
+.critter{position:absolute;top:0;width:clamp(72px,9vw,150px);height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45));opacity:0;
   transition:opacity .7s var(--ease-out-gentle),transform .9s var(--ease-out-gentle);will-change:transform,opacity}
 .critter.left{left:0;transform:translate(-110%,var(--y,40vh))}
 .critter.right{right:0;transform:translate(110%,var(--y,40vh)) scaleX(-1)}
@@ -952,27 +953,27 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
           <div class="fm-body">
             <h4>Mia&rsquo;s Circle</h4>
             <ul class="dp-list">
-              <li><span class="avatar" style="--av:var(--orange)" aria-hidden="true">M</span><span class="who">Mia</span><span class="what">MFA-trained painter with debt, dry humor, and a vivid South Florida visual language.</span></li>
-              <li><span class="avatar" style="--av:var(--cyan)" aria-hidden="true">G</span><span class="who">G</span><span class="what">Mia&rsquo;s best friend and emotional anchor.</span></li>
-              <li><span class="avatar" style="--av:var(--pink)" aria-hidden="true">Q</span><span class="who">Quinn</span><span class="what">Mia&rsquo;s neighbor and the Engine Room receptionist, devoted to a missing llama.</span></li>
-              <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">K</span><span class="who">Kimmy</span><span class="what">Coffee-shop server, skater, courier, and witness who sees the whole building.</span></li>
-              <li><span class="avatar" style="--av:var(--orange)" aria-hidden="true">C</span><span class="who">Claudia</span><span class="what">Sidewalk painter who busks to draw people to her table. Keeps a foil-wrapped sandwich and standing lunch plans with Quinn. Production note: her music may come from the actor on acoustic guitar or from the band; the role can be cast without a guitarist.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mia</span><span class="what">MFA-trained painter with debt, dry humor, and a vivid South Florida visual language.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/g.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">G</span><span class="what">Mia&rsquo;s best friend and emotional anchor.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/quinn.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Quinn</span><span class="what">Mia&rsquo;s neighbor and the Engine Room receptionist, devoted to a missing llama.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/kimmy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Kimmy</span><span class="what">Coffee-shop server, skater, courier, and witness who sees the whole building.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/claudia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Claudia</span><span class="what">Sidewalk painter who busks to draw people to her table. Keeps a foil-wrapped sandwich and standing lunch plans with Quinn. Production note: her music may come from the actor on acoustic guitar or from the band; the role can be cast without a guitarist.</span></li>
             </ul>
             <h4>The Agency &amp; Engine Room</h4>
             <ul class="dp-list">
-              <li><span class="avatar" style="--av:var(--cyan)" aria-hidden="true">R</span><span class="who">Ron</span><span class="what">Investor, salesman, and true believer in scale.</span></li>
-              <li><span class="avatar" style="--av:var(--pink)" aria-hidden="true">K</span><span class="who">Karen</span><span class="what">Agency principal and brand strategist.</span></li>
-              <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">C</span><span class="who">Chad</span><span class="what">Agency principal and operations evangelist.</span></li>
-              <li><span class="avatar" style="--av:var(--orange)" aria-hidden="true">J</span><span class="who">Jim</span><span class="what">The technical twin.</span></li>
-              <li><span class="avatar" style="--av:var(--cyan)" aria-hidden="true">B</span><span class="who">Bart</span><span class="what">The creator twin.</span></li>
-              <li><span class="avatar" style="--av:var(--pink)" aria-hidden="true">L</span><span class="who">Mme. LeChat</span><span class="what">Investor, mentor, and imperious defender of the artist&rsquo;s hand.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/ron.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Ron</span><span class="what">Investor, salesman, and true believer in scale.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/karen.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Karen</span><span class="what">Agency principal and brand strategist.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/chad.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Chad</span><span class="what">Agency principal and operations evangelist.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/jim.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Jim</span><span class="what">The technical twin.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/bart.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Bart</span><span class="what">The creator twin.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mme-lechat.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mme. LeChat</span><span class="what">Investor, mentor, and imperious defender of the artist&rsquo;s hand.</span></li>
             </ul>
             <h4>The Nonhuman Company</h4>
             <ul class="dp-list">
-              <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">Z</span><span class="who">Zin<span class="tag">A goldfish</span></span><span class="what">Basso profundo. Liminal narrator, and literal conscience. Dislikes his name.</span></li>
-              <li><span class="avatar" style="--av:var(--orange)" aria-hidden="true">D</span><span class="who">Daisy<span class="tag">A cat</span></span><span class="what">Mme. LeChat&rsquo;s familiar, courier, and spy — follows Mia more than she&rsquo;d like.</span></li>
-              <li><span class="avatar" style="--av:var(--cyan)" aria-hidden="true">L</span><span class="who">The Llama<span class="tag">Missing</span></span><span class="what">Quinn&rsquo;s companion, an operatic tenor.</span></li>
-              <li><span class="avatar" style="--av:var(--pink)" aria-hidden="true">L</span><span class="who">The LLM Narrator<span class="tag">Itself</span></span><span class="what">Opens the show, offers darker reprises, and responds to prompts on stage and off.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/zin.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Zin<span class="tag">A goldfish</span></span><span class="what">Basso profundo. Liminal narrator, and literal conscience. Dislikes his name.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/daisy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Daisy<span class="tag">A cat</span></span><span class="what">Mme. LeChat&rsquo;s familiar, courier, and spy — follows Mia more than she&rsquo;d like.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llama.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The Llama<span class="tag">Missing</span></span><span class="what">Quinn&rsquo;s companion, an operatic tenor.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llm-narrator.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The LLM Narrator<span class="tag">Itself</span></span><span class="what">Opens the show, offers darker reprises, and responds to prompts on stage and off.</span></li>
               <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">E</span><span class="who">Ensemble / Operatic Voices</span><span class="what">The company, the building, the algorithmic chorus.</span></li>
             </ul>
           </div>
@@ -1029,36 +1030,9 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 </main>
 
 <div class="critters" aria-hidden="true">
-  <svg class="critter" data-critter="fish" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
-    <path d="M86 40 L116 18 L110 40 L116 62 Z" fill="#ff7a1a"/>
-    <ellipse cx="52" cy="40" rx="40" ry="26" fill="#ff5800"/>
-    <path d="M42 15 Q58 2 70 16 Z" fill="#ff7a1a"/>
-    <path d="M46 64 Q56 76 66 63 Z" fill="#ff7a1a"/>
-    <path d="M60 30 Q70 40 60 50" fill="none" stroke="#ffc72c" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="28" cy="34" r="6" fill="#fff3e5"/><circle cx="26.5" cy="34" r="3" fill="#070d1f"/>
-    <path d="M14 46 Q18 49 22 46" fill="none" stroke="#070d1f" stroke-width="2" stroke-linecap="round"/>
-  </svg>
-  <svg class="critter" data-critter="cat" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
-    <path d="M70 104 Q98 100 92 70 Q90 58 80 62" fill="none" stroke="#ffc72c" stroke-width="7" stroke-linecap="round"/>
-    <path d="M24 112 Q16 70 40 58 L60 58 Q82 70 74 112 Z" fill="#ffc72c"/>
-    <circle cx="50" cy="42" r="22" fill="#ffc72c"/>
-    <path d="M30 32 L32 10 L46 24 Z" fill="#ffc72c"/><path d="M70 32 L68 10 L54 24 Z" fill="#ffc72c"/>
-    <path d="M33 27 L34 16 L41 23 Z" fill="#fb6ec2"/><path d="M67 27 L66 16 L59 23 Z" fill="#fb6ec2"/>
-    <ellipse cx="42" cy="40" rx="3.2" ry="4.5" fill="#070d1f"/><ellipse cx="58" cy="40" rx="3.2" ry="4.5" fill="#070d1f"/>
-    <path d="M47 48 L53 48 L50 52 Z" fill="#fb6ec2"/>
-    <path d="M28 48 L14 46 M28 52 L15 55 M72 48 L86 46 M72 52 L85 55" stroke="#fff3e5" stroke-width="1.4" stroke-linecap="round"/>
-  </svg>
-  <svg class="critter" data-critter="llama" viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg">
-    <rect x="30" y="90" width="9" height="36" rx="4" fill="#fff3e5"/><rect x="72" y="90" width="9" height="36" rx="4" fill="#fff3e5"/>
-    <ellipse cx="56" cy="86" rx="34" ry="18" fill="#fff3e5"/>
-    <rect x="16" y="30" width="18" height="60" rx="9" fill="#fff3e5"/>
-    <ellipse cx="22" cy="30" rx="16" ry="12" fill="#fff3e5"/>
-    <path d="M14 20 L12 4 L20 16 Z M28 20 L32 4 L33 18 Z" fill="#fff3e5"/>
-    <path d="M10 22 L14 8 L18 18 L22 6 L25 18 L30 8 L31 22 Z" fill="#0ceff5"/>
-    <circle cx="16" cy="29" r="2.6" fill="#070d1f"/>
-    <ellipse cx="9" cy="35" rx="4" ry="3" fill="#fb6ec2"/>
-    <path d="M56 70 L60 102" stroke="#0f3e80" stroke-width="2" opacity=".25"/>
-  </svg>
+  <img class="critter" data-critter="zin" src="images/characters/zin.png" alt="" width="480" height="456">
+  <img class="critter" data-critter="daisy" src="images/characters/daisy.png" alt="" width="404" height="480">
+  <img class="critter" data-critter="llama" src="images/characters/llama.png" alt="" width="303" height="480">
 </div>
 
 <footer>
