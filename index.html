@@ -253,6 +253,9 @@ body{
 }
 .track:hover .go{color:var(--cyan);transform:translateX(4px)}
 .track .go svg{width:.85rem;height:.85rem;flex:none}
+.track-soon{cursor:default}
+.track-soon:hover{background:none;padding-left:.6rem}
+.track-soon .name{color:var(--paper-dim)}
 .script-cta{margin-top:2.6rem;display:flex;justify-content:center}
 .sc-playlist{margin-top:3rem}
 .sc-playlist-title{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.15rem,2.8vw,1.6rem);margin-bottom:1.1rem}
@@ -758,12 +761,8 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
         <li><a class="track" href="scenes/10-the-porch.html"><span class="num">10</span><span class="name">The Porch</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
         <li><a class="track" href="scenes/11-the-swim.html"><span class="num">11</span><span class="name">The Swim</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
         <li><a class="track" href="scenes/12-the-output.html"><span class="num">12</span><span class="name">The Output</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
-        <li><a class="track" href="scenes/13-the-packet.html"><span class="num">13</span><span class="name">The Packet</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
-        <li><a class="track" href="scenes/14-the-boardroom.html"><span class="num">14</span><span class="name">The Boardroom <span class="slash">/</span> &amp; the Finale</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+        <li><span class="track track-soon"><span class="num">13</span><span class="name">The Finale</span><span class="go">Page coming</span></span></li>
       </ol>
-      <div class="script-cta reveal">
-        <a class="pill pill-ghost" href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script &amp; score on Notion</a>
-      </div>
     </div>
   </section>
 
@@ -849,14 +848,9 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
               <span class="sname">If Not Now, Then When? (Generate)<small>12 — The Output</small></span>
               <span class="sstate">Queued</span>
             </button>
-            <div class="stage-item stage-soon" aria-hidden="true">
-              <span class="snum">SC. 13</span>
-              <span class="sname">Does This Look Like Me?<small>13 — The Packet</small></span>
-              <span class="sstate">Soon</span>
-            </div>
             <a class="stage-item stage-link" href="https://www.tiktok.com/@b_floore/video/7688387025904405791" target="_blank" rel="noopener">
-              <span class="snum">SC. 14</span>
-              <span class="sname">Generate &mdash; the finale<small>14 — The Boardroom</small></span>
+              <span class="snum">SC. 13</span>
+              <span class="sname">Generate &mdash; the finale<small>13 — The Finale</small></span>
               <span class="sstate">TikTok &nearr;</span>
             </a>
           </div>
@@ -868,7 +862,6 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
         <a class="pill pill-ghost" href="https://www.youtube.com/@bfloore_online" target="_blank" rel="noopener">YouTube — Barry Floore</a>
         <a class="pill pill-ghost" href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok — @b_floore</a>
         <a class="pill pill-ghost" href="https://soundcloud.com/bflooreonline/sets/slop-the-musical" target="_blank" rel="noopener">SoundCloud</a>
-        <a class="pill pill-ghost" href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script on Notion</a>
       </div>
     </div>
   </section>
@@ -943,8 +936,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
             <li><span class="ss-num">10</span><a class="ss-scene" href="scenes/10-the-porch.html">The Porch</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/blue-paint-sc-10-the-porch" target="_blank" rel="noopener">Blue Paint</a></span></li>
             <li><span class="ss-num">11</span><a class="ss-scene" href="scenes/11-the-swim.html">The Swim</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/s-w-i-m-s-sc-11-the-bowl" target="_blank" rel="noopener">S.W.I.M.S.</a></span></li>
             <li><span class="ss-num">12</span><a class="ss-scene" href="scenes/12-the-output.html">The Output</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/generate-sc-12-the-boardroom" target="_blank" rel="noopener">If Not Now, Then When? (Generate)</a></span></li>
-            <li><span class="ss-num">13</span><a class="ss-scene" href="scenes/13-the-packet.html">The Packet</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="scenes/13-the-packet.html">Does This Look Like Me?</a></span></li>
-            <li><span class="ss-num">14</span><a class="ss-scene" href="scenes/14-the-boardroom.html">The Boardroom</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="scenes/14-the-boardroom.html">Generate</a></span></li>
+            <li><span class="ss-num">13</span><span class="ss-scene">The Finale</span><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> Generate</span></li>
           </ol>
           </div>
         </details>
@@ -1052,7 +1044,6 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
       <span class="mono">© Barry Floore · All rights reserved</span>
     </p>
     <div class="foot-links">
-      <a href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script</a>
       <a href="https://soundcloud.com/bflooreonline" target="_blank" rel="noopener">SoundCloud</a>
       <a href="https://www.youtube.com/@slopthemusical" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok</a>

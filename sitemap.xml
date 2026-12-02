@@ -83,16 +83,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://slopthemusical.com/scenes/13-the-packet</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://slopthemusical.com/scenes/14-the-boardroom</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://slopthemusical.com/credits</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
