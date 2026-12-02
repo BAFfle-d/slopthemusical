@@ -72,7 +72,7 @@ body{
   backdrop-filter:blur(2px);
 }
 .nav-mark{
-  font-family:'Bungee',cursive;font-size:1.05rem;letter-spacing:.04em;
+  font-family:'Bungee',cursive;font-size:clamp(1.25rem,2.6vw,1.6rem);letter-spacing:.04em;
   color:var(--paper);text-decoration:none;display:flex;align-items:center;gap:.55rem;
 }
 .nav-mark .fish-dot{
@@ -80,7 +80,9 @@ body{
   background:var(--orange);display:inline-grid;place-items:center;flex:none;
 }
 .nav-mark .fish-dot svg{width:.95rem;height:.95rem}
-.nav-links{display:flex;gap:1.4rem}
+.nav-mark .nav-sub{font-size:.55em;color:var(--yellow);letter-spacing:.18em;text-transform:uppercase;align-self:flex-end;margin-bottom:.32em}
+@media(max-width:400px){.nav-mark .nav-sub{display:none}}
+.nav-links{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:flex-end}
 .nav-links a{
   font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.12em;
   text-transform:uppercase;color:var(--paper-dim);text-decoration:none;
@@ -93,14 +95,10 @@ body{
 
 /* ---------- hero ---------- */
 .hero{
-  min-height:100svh;position:relative;overflow:hidden;
+  position:relative;overflow:hidden;
   display:flex;flex-direction:column;align-items:center;justify-content:center;
-  text-align:center;padding:6.5rem 1.25rem 4rem;
-  background:
-    radial-gradient(ellipse 90% 55% at 50% 115%,rgba(15,62,128,.85),transparent 65%),
-    radial-gradient(ellipse 55% 40% at 85% -5%,rgba(12,239,245,.12),transparent 60%),
-    radial-gradient(ellipse 45% 35% at 8% 10%,rgba(251,110,194,.09),transparent 60%),
-    var(--ink);
+  text-align:center;padding:5.6rem 1.25rem 2.8rem;
+  background:#023572; /* same navy as the logo's box, so the logo reads edge to edge */
 }
 .bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .bubble{
@@ -116,9 +114,8 @@ body{
   100%{transform:translateY(-115svh) translateX(2.5rem);opacity:0}
 }
 .hero-logo{
-  width:min(660px,92vw);height:auto;display:block;
-  border-radius:1.6rem;margin-bottom:1.6rem;
-  box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 70px rgba(12,239,245,.14);
+  width:min(820px,100%);height:auto;display:block;
+  margin-bottom:.6rem;
   animation:logo-in 1.1s var(--ease-out-back) both .15s;
 }
 @keyframes logo-in{
@@ -132,18 +129,18 @@ body{
 .hero-sub{
   font-family:'Bungee',cursive;font-size:clamp(.95rem,2.6vw,1.6rem);
   letter-spacing:.34em;color:var(--yellow);text-transform:uppercase;
-  margin-bottom:1.6rem;text-indent:.34em;
+  margin-bottom:1.1rem;text-indent:.34em;
 }
 .typeline{
   font-family:'Space Mono',monospace;font-size:clamp(.85rem,2vw,1.05rem);
-  color:var(--paper-dim);min-height:1.8em;margin-bottom:2.2rem;
+  color:var(--paper-dim);min-height:1.8em;margin-bottom:1.2rem;
 }
 .typeline .cursor{display:inline-block;width:.6em;color:var(--cyan);animation:blink .6s infinite}
 @keyframes blink{0%,to{opacity:0}50%{opacity:1}}
 
 .hero-tag{
   max-width:44rem;color:var(--paper-dim);font-size:clamp(1rem,2.2vw,1.2rem);
-  margin-bottom:2.6rem;text-wrap:balance;
+  margin-bottom:1.8rem;text-wrap:balance;
 }
 .hero-tag strong{color:var(--paper);font-weight:800}
 
@@ -223,6 +220,10 @@ body{
 .about-lede{font-size:clamp(1.15rem,2.6vw,1.45rem);line-height:1.6;font-weight:600;text-wrap:pretty}
 .about-lede em{color:var(--yellow);font-style:normal}
 .about-body{margin-top:1.4rem;color:var(--paper-dim)}
+.about-sub{margin-top:1.6rem;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft)}
+.about-list{list-style:none;margin-top:.6rem;color:var(--paper-dim)}
+.about-list li{padding:.35rem 0;border-bottom:1px solid var(--line)}
+.about-list strong{color:var(--paper)}
 .facts{border-top:1px solid var(--line)}
 .fact{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.05rem 0;border-bottom:1px solid var(--line);align-items:baseline}
 .fact dt{
@@ -252,6 +253,9 @@ body{
 }
 .track:hover .go{color:var(--cyan);transform:translateX(4px)}
 .track .go svg{width:.85rem;height:.85rem;flex:none}
+.track-soon{cursor:default}
+.track-soon:hover{background:none;padding-left:.6rem}
+.track-soon .name{color:var(--paper-dim)}
 .script-cta{margin-top:2.6rem;display:flex;justify-content:center}
 .sc-playlist{margin-top:3rem}
 .sc-playlist-title{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.15rem,2.8vw,1.6rem);margin-bottom:1.1rem}
@@ -457,6 +461,72 @@ body{
 .cast-list .who .tag{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--pink);letter-spacing:.1em;display:block;text-transform:uppercase;margin-top:.1rem}
 .cast-list .what{color:var(--paper-dim)}
 
+
+/* ---------- listen: pinned song ---------- */
+.sc-pin{margin-bottom:2rem}
+.sc-pin-label{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow);margin-bottom:.7rem;display:flex;align-items:center;gap:.6rem}
+.sc-pin-label svg{width:1rem;height:1rem;flex:none}
+#listen .sc-playlist{margin-top:0}
+/* ---------- about: jump links ---------- */
+.jump{margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.jump-label{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--paper-faint);margin-bottom:.8rem}
+.jump-links{display:flex;flex-wrap:wrap;gap:.6rem}
+.jump-links a{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;transition:border-color .25s,color .25s}
+.jump-links a:hover{border-color:var(--cyan);color:var(--cyan)}
+/* ---------- watch ---------- */
+#watch{background:var(--ink)}
+#watch .follow-row{margin-top:1.8rem}
+/* ---------- blog block + front matter ---------- */
+#blog{background:linear-gradient(180deg,var(--ink),var(--ink-2))}
+.blog-block{padding-bottom:3rem;margin-bottom:3rem;border-bottom:1px solid var(--line)}
+.blog-title{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(2.2rem,7vw,4.4rem);line-height:1.02;margin-bottom:1rem}
+.blog-title .accent{color:var(--orange)}
+.blog-lede{font-size:clamp(1.1rem,2.4vw,1.35rem);color:var(--paper-dim);max-width:44rem}
+.fm-acc{border-top:1px solid var(--line)}
+.fm-acc:last-of-type{border-bottom:1px solid var(--line)}
+.fm-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem .2rem;
+  font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.1rem,2.6vw,1.5rem);color:var(--paper);transition:color .25s}
+.fm-acc summary::-webkit-details-marker{display:none}
+.fm-acc summary::after{content:"+";font-family:'Space Mono',monospace;font-size:1.5rem;color:var(--orange);transition:transform .3s var(--ease-out-gentle)}
+.fm-acc[open] summary::after{transform:rotate(45deg)}
+.fm-acc summary:hover{color:var(--cyan)}
+.fm-acc summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.fm-body{padding:.2rem .2rem 1.8rem;max-width:52rem}
+.fm-body h4{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft);margin:1.4rem 0 .5rem}
+.fm-body h4:first-child{margin-top:.4rem}
+.fm-body p,.fm-p{color:var(--paper-dim);margin-bottom:.8rem}
+.fm-soon{font-style:italic}
+.ss-list{list-style:none}
+.ss-list li{display:grid;grid-template-columns:2.6rem minmax(8rem,13rem) 1fr;gap:.9rem;align-items:baseline;padding:.7rem 0;border-bottom:1px dashed rgba(255,243,229,.1)}
+@media(max-width:600px){.ss-list li{grid-template-columns:2.4rem 1fr}.ss-list .ss-song{grid-column:2}}
+.ss-num{font-family:'Space Mono',monospace;font-weight:700;color:var(--orange)}
+.ss-scene{font-weight:800;color:var(--paper);text-decoration:none}
+.ss-scene:hover{color:var(--cyan)}
+.ss-song a{color:var(--paper-dim);text-decoration:none;border-bottom:1px solid var(--line)}
+.ss-song a:hover{color:var(--yellow);border-color:var(--yellow)}
+.ss-note{color:var(--pink)}
+.ss-none{color:var(--paper-faint);font-style:italic}
+.dp-list{list-style:none}
+.dp-list li{display:grid;grid-template-columns:3rem minmax(8rem,13rem) 1fr;gap:1rem;align-items:center;padding:.7rem 0;border-bottom:1px dashed rgba(255,243,229,.1)}
+@media(max-width:640px){.dp-list li{grid-template-columns:3rem 1fr}.dp-list .what{grid-column:2}}
+.dp-list .who{font-weight:800}
+.dp-list .who .tag{display:block;font-family:'Space Mono',monospace;font-size:.66rem;color:var(--pink);letter-spacing:.1em;text-transform:uppercase}
+.dp-list .what{color:var(--paper-dim)}
+/* avatar slot: swap the letter for the character's Pixel Stage avatar image when it's in the repo */
+.avatar{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;font-family:'Bungee',cursive;font-size:1.2rem;color:var(--ink);background:var(--av,var(--orange));box-shadow:0 0 0 3px rgba(255,243,229,.08);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar.has-img{background:var(--ink-2);box-shadow:0 0 0 2px rgba(12,239,245,.35)}
+/* ---------- scrolling critters: one at a time ---------- */
+.critters{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.critter{position:absolute;top:0;width:clamp(72px,9vw,150px);height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45));opacity:0;
+  transition:opacity .7s var(--ease-out-gentle),transform .9s var(--ease-out-gentle);will-change:transform,opacity}
+.critter.left{left:0;transform:translate(-110%,var(--y,40vh))}
+.critter.right{right:0;transform:translate(110%,var(--y,40vh)) scaleX(-1)}
+.critter.on{opacity:.95}
+.critter.left.on{transform:translate(-22%,var(--y,40vh))}
+.critter.right.on{transform:translate(22%,var(--y,40vh)) scaleX(-1)}
+@media(min-width:1260px){.critter.left.on{transform:translate(18%,var(--y,40vh))}.critter.right.on{transform:translate(-18%,var(--y,40vh)) scaleX(-1)}}
+@media(prefers-reduced-motion:reduce){.critters{display:none}}
 /* ---------- footer ---------- */
 footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 .marquee{
@@ -495,14 +565,17 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 
 <nav class="nav">
   <a class="nav-mark" href="#top" aria-label="SLOP: The Musical — back to top">
-    <img class="fish-dot" src="favicon.png" alt="" width="22" height="22" style="width:1.35rem;height:1.35rem;border-radius:50%">
-    SLOP
+    <img class="fish-dot" src="favicon.png" alt="" width="36" height="36" style="width:2.1rem;height:2.1rem;border-radius:50%">
+    SLOP<span class="nav-sub">The Musical</span>
   </a>
   <div class="nav-links">
-    <a href="#about">About</a>
     <a href="#listen">Listen</a>
-    <a href="#script">Script &amp; Music</a>
-    <a href="#cast">Characters</a>
+    <a href="#about">About</a>
+    <a href="#script">Script</a>
+    <a href="#watch">Watch</a>
+    <a href="#blog">Blog</a>
+    <a href="#front-matter">Front matter</a>
+    <a href="credits.html">Credits</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -528,95 +601,73 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 
   <p class="hero-tag">
     Mia, an MFA-trained painter surviving in Miami, is offered the chance to turn her unmistakable
-    South Florida style into an <strong>automated product empire</strong> — and has to decide whether
+    South Florida style into an <strong>automated product empire</strong>, and has to decide whether
     her hand, and her choice, still belong in anything that bears her name.
   </p>
 
-  <div class="player-shell reveal">
-    <div class="player-frame">
-      <div class="player-inner">
-        <iframe
-          src="https://www.youtube.com/embed/qBw3vhY5F2w?rel=0"
-          title="Si Non Llama, Quis? (legacy llama version) — from SLOP: The Musical"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen loading="lazy"></iframe>
-      </div>
-    </div>
-    <p class="player-caption"><span class="rec" aria-hidden="true"></span> Now playing — “Si Non Llama, Quis?” · the legacy llama cut</p>
-  </div>
-
   <div class="pill-row">
-    <a class="pill pill-solid" href="#script">Read the show</a>
-    <a class="pill pill-ghost" href="#cast">Meet the company</a>
+    <a class="pill pill-solid" href="#listen">Listen</a>
+    <a class="pill pill-ghost" href="#script">Read the show</a>
   </div>
-
-  <div class="scroll-cue" aria-hidden="true">Scroll</div>
 </header>
 
 <main>
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="wrap">
-      <p class="sec-label reveal">About the show</p>
-      <h2 class="sec-title reveal">Art, authorship &amp; the <span class="accent">machinery</span> of authenticity</h2>
-      <div class="about-grid">
-        <div class="reveal">
-          <p class="about-lede">
-            SLOP is a <em>pop-forward comedy</em> about authorship, labor, friendship,
-            commercialization, and what it means to make something with machines.
-          </p>
-          <p class="about-body">
-            It is knowingly co-written with the technologies it puts onstage — the language models
-            are in the cast list, and they get lines. Mia must decide not whether technology is good
-            or bad, but whether her hand — and her choice — remain present in anything that bears
-            her name.
-          </p>
-        </div>
-        <dl class="facts reveal">
-          <div class="fact"><dt>Format</dt><dd>One-act musical comedy</dd></div>
-          <div class="fact"><dt>Setting</dt><dd>Miami, in and around a single building</dd></div>
-          <div class="fact"><dt>Written by</dt><dd>Conceived, written &amp; assembled by <strong>Barry Floore</strong>, with co-writing contributions from the language models credited in the script</dd></div>
-          <div class="fact"><dt>Featuring</dt><dd>A goldfish narrator, a missing operatic llama &amp; one imperious cat</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
   <!-- LISTEN -->
   <section class="section" id="listen">
     <div class="wrap">
       <p class="sec-label reveal">Listen</p>
-      <h2 class="sec-title reveal">Songs from the <span class="accent">show</span></h2>
+      <h2 class="sec-title reveal">The full cast <span class="accent">album</span></h2>
+      <div class="sc-pin reveal">
+        <p class="sc-pin-label"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 3l5 5-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z"/></svg> Pinned: I Think That&rsquo;s Interesting!</p>
+        <div class="sc-frame">
+          <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media"
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2444293383&color=%23ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"
+            title="I Think That&rsquo;s Interesting! — SLOP: The Musical, on SoundCloud" loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="sc-playlist reveal">
+        <h3 class="sc-playlist-title"><span class="accent">♪</span> The full cast album — streaming free on SoundCloud</h3>
+        <div class="sc-frame">
+          <iframe width="100%" height="450" scrolling="no" frameborder="no" allow="autoplay; encrypted-media"
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2334920697&color=%23ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"
+            title="SLOP! The Musical — full playlist on SoundCloud" loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="follow-row reveal">
+        <a class="pill pill-solid" href="https://soundcloud.com/bflooreonline/sets/slop-the-musical" target="_blank" rel="noopener">SoundCloud — full playlist</a>
+        <a class="pill pill-solid" href="https://suno.com/s/dvJShv97V0YXcdgP" target="_blank" rel="noopener">Suno — album playlist</a>
+      </div>
     </div>
-    <div class="wrap reveal">
+    <!-- "Songs from the show" video shelf, parked here (inert) in case it comes back: move the inner block back into .wrap -->
+    <template id="songShelfArchive">
       <div class="shelf" id="songShelf">
-        <a class="song" href="https://www.youtube.com/watch?v=ox6BF7jxK-8" data-vid="ox6BF7jxK-8" data-title="Mme. Le Chat: the Paintbrush &amp; the Paycheck — SLOP: The Musical">
+        <a class="song" href="https://www.youtube.com/watch?v=ox6BF7jxK-8" data-vid="ox6BF7jxK-8" data-title="Mme. LeChat: the Paintbrush &amp; the Paycheck — SLOP: The Musical">
           <div class="song-thumb">
-            <img src="https://i.ytimg.com/vi/ox6BF7jxK-8/hqdefault.jpg" alt="Mme. Le Chat: the Paintbrush and the Paycheck — video thumbnail" loading="lazy">
+            <img src="https://i.ytimg.com/vi/ox6BF7jxK-8/hqdefault.jpg" alt="Mme. LeChat: the Paintbrush and the Paycheck — video thumbnail" loading="lazy">
             <div class="song-play"><span><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span></div>
           </div>
-          <div class="song-meta"><span class="song-name">Mme. Le Chat: the Paintbrush &amp; the Paycheck</span><span class="song-src">@AISloptheMusical</span></div>
+          <div class="song-meta"><span class="song-name">Mme. LeChat: the Paintbrush &amp; the Paycheck</span><span class="song-src">@slopthemusical</span></div>
         </a>
         <a class="song" href="https://www.youtube.com/watch?v=PIc3MStXQso" data-vid="PIc3MStXQso" data-title="Day Old Scones &amp; Cigarettes — SLOP: The Musical">
           <div class="song-thumb">
             <img src="https://i.ytimg.com/vi/PIc3MStXQso/hqdefault.jpg" alt="Day Old Scones and Cigarettes — video thumbnail" loading="lazy">
             <div class="song-play"><span><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span></div>
           </div>
-          <div class="song-meta"><span class="song-name">Day Old Scones &amp; Cigarettes</span><span class="song-src">@AISloptheMusical</span></div>
+          <div class="song-meta"><span class="song-name">Day Old Scones &amp; Cigarettes</span><span class="song-src">@slopthemusical</span></div>
         </a>
         <a class="song" href="https://www.youtube.com/watch?v=al_XNXIys4Q" data-vid="al_XNXIys4Q" data-title="Nothing's Real Online (And That's OK!) — SLOP: The Musical">
           <div class="song-thumb">
             <img src="https://i.ytimg.com/vi/al_XNXIys4Q/hqdefault.jpg" alt="Nothing's Real Online (And That's OK!) — video thumbnail" loading="lazy">
             <div class="song-play"><span><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span></div>
           </div>
-          <div class="song-meta"><span class="song-name">Nothing&rsquo;s Real Online (And That&rsquo;s OK!)</span><span class="song-src">@AISloptheMusical</span></div>
+          <div class="song-meta"><span class="song-name">Nothing&rsquo;s Real Online (And That&rsquo;s OK!)</span><span class="song-src">@slopthemusical</span></div>
         </a>
         <a class="song" href="https://www.youtube.com/watch?v=n1U6i0Ks-IA" data-vid="n1U6i0Ks-IA" data-title="S.W.I.M.S — SLOP: The Musical">
           <div class="song-thumb">
             <img src="https://i.ytimg.com/vi/n1U6i0Ks-IA/hqdefault.jpg" alt="S.W.I.M.S — video thumbnail" loading="lazy">
             <div class="song-play"><span><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span></div>
           </div>
-          <div class="song-meta"><span class="song-name">S dot W dot I dot M dot S (S.W.I.M.S)</span><span class="song-src">@AISloptheMusical</span></div>
+          <div class="song-meta"><span class="song-name">S dot W dot I dot M dot S (S.W.I.M.S)</span><span class="song-src">@slopthemusical</span></div>
         </a>
         <a class="song" href="https://www.youtube.com/watch?v=NodovcsyDv0" data-vid="NodovcsyDv0" data-title="Blue Paint on Your Sleeves — SLOP: The Musical">
           <div class="song-thumb">
@@ -647,20 +698,47 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
           <div class="song-meta"><span class="song-name">If the Internet&rsquo;s Dead, We Dance on Its Graves</span><span class="song-src">@bfloore_online</span></div>
         </a>
       </div>
-      <div class="sc-playlist reveal">
-        <h3 class="sc-playlist-title"><span class="accent">♪</span> The full cast album — streaming free on SoundCloud</h3>
-        <div class="sc-frame">
-          <iframe width="100%" height="450" scrolling="no" frameborder="no" allow="autoplay; encrypted-media"
-            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2334920697&color=%23ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"
-            title="SLOP! The Musical — full playlist on SoundCloud" loading="lazy"></iframe>
+    </template>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <p class="sec-label reveal">About the show</p>
+      <h2 class="sec-title reveal">Art, authorship &amp; the <span class="accent">machinery</span> of authenticity</h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="about-lede">
+            SLOP is a <em>pop-forward comedy</em> about authorship, labor, friendship,
+            commercialization, and what it means to make something with machines.
+          </p>
+          <p class="about-body">
+            It is knowingly co-written with the technologies it puts onstage. The language models
+            are in the cast list, and they get lines. Mia must decide whether her hand, and her
+            choice, remain present in anything that bears her name.
+          </p>
         </div>
+        <dl class="facts reveal">
+          <div class="fact"><dt>Format</dt><dd>One-act musical comedy</dd></div>
+          <div class="fact"><dt>Setting</dt><dd>Miami, in and around a single building</dd></div>
+          <div class="fact"><dt>Written by</dt><dd>Conceived, written &amp; assembled by <strong>Barry Floore</strong>, with co-writing contributions from the language models credited on the <a href="credits.html">Credits</a> page</dd></div>
+          <div class="fact"><dt>Featuring</dt><dd>A goldfish narrator, a missing operatic llama &amp; one imperious cat</dd></div>
+        </dl>
       </div>
-      <div class="follow-row reveal">
-        <a class="pill pill-solid" href="https://soundcloud.com/bflooreonline/sets/slop-the-musical" target="_blank" rel="noopener">SoundCloud — full playlist</a>
-        <a class="pill pill-ghost" href="https://www.youtube.com/@AISloptheMusical" target="_blank" rel="noopener">YouTube — SLOP: The Musical</a>
-        <a class="pill pill-ghost" href="https://www.youtube.com/@bfloore_online" target="_blank" rel="noopener">YouTube — Barry Floore</a>
-        <a class="pill pill-ghost" href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok — @b_floore</a>
-      </div>
+      <nav class="jump reveal" aria-label="On this page">
+        <p class="jump-label">On this page</p>
+        <div class="jump-links">
+          <a href="#listen">Listen</a>
+          <a href="#script">Read the show</a>
+          <a href="#watch">Watch it pixel-staged</a>
+          <a href="#fm-cast">The company</a>
+          <a href="#blog">Blog</a>
+          <a href="#front-matter">Front matter</a>
+          <a href="#contact">Contact</a>
+          <a href="credits.html">Credits</a>
+          <a href="acknowledgements.html">Acknowledgements</a>
+        </div>
+      </nav>
     </div>
   </section>
 
@@ -683,27 +761,22 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
         <li><a class="track" href="scenes/10-the-porch.html"><span class="num">10</span><span class="name">The Porch</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
         <li><a class="track" href="scenes/11-the-swim.html"><span class="num">11</span><span class="name">The Swim</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
         <li><a class="track" href="scenes/12-the-output.html"><span class="num">12</span><span class="name">The Output</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
-        <li><a class="track" href="scenes/13-the-packet.html"><span class="num">13</span><span class="name">The Packet</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
-        <li><a class="track" href="scenes/14-the-boardroom.html"><span class="num">14</span><span class="name">The Boardroom <span class="slash">/</span> &amp; the Finale</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+        <li><span class="track track-soon"><span class="num">13</span><span class="name">The Finale</span><span class="go">Page coming</span></span></li>
       </ol>
-      <div class="script-cta reveal">
-        <a class="pill pill-ghost" href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script &amp; score on Notion</a>
-      </div>
+    </div>
+  </section>
 
-      <!-- STAGED PLAYER -->
-      <div class="staged reveal">
-        <p class="staged-label">Now playing on the little stage</p>
-        <h3 class="staged-title">Watch the show <span class="accent">pixel-staged</span> — in order</h3>
-        <p class="staged-desc">
-          The whole show is going up scene by scene, staged on a pixel-art proscenium — curtain,
-          footlights, spotlight and all. It plays straight through from the intro — every scene that's up rolls into the next,
-          just like a night at the theater. The buttons below jump you to a specific scene.
-        </p>
+  <!-- WATCH -->
+  <section class="section" id="watch">
+    <div class="wrap">
+      <p class="sec-label reveal">Watch</p>
+      <h2 class="sec-title reveal">The show, <span class="accent">pixel-staged</span></h2>
+      <div class="reveal">
         <div class="stage-player">
           <div class="stage-screen">
             <div class="inner">
               <iframe id="stageFrame"
-                src="https://www.youtube.com/embed/videoseries?list=PL8YEyEu3hZoHjVnH1FfhhrITnH51teUlC&rel=0"
+                src="https://www.youtube.com/embed/SV9zrEm7qk0?list=PL8YEyEu3hZoHjVnH1FfhhrITnH51teUlC&rel=0&enablejsapi=1"
                 title="SLOP: The Musical — the full pixel-staged show, scene by scene"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen></iframe>
@@ -775,65 +848,149 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
               <span class="sname">If Not Now, Then When? (Generate)<small>12 — The Output</small></span>
               <span class="sstate">Queued</span>
             </button>
-            <div class="stage-item stage-soon" aria-hidden="true">
-              <span class="snum">SC. 13</span>
-              <span class="sname">Does This Look Like Me?<small>13 — The Packet</small></span>
-              <span class="sstate">Soon</span>
-            </div>
             <a class="stage-item stage-link" href="https://www.tiktok.com/@b_floore/video/7688387025904405791" target="_blank" rel="noopener">
-              <span class="snum">SC. 14</span>
-              <span class="sname">Generate &mdash; the finale<small>14 — The Boardroom</small></span>
+              <span class="snum">SC. 13</span>
+              <span class="sname">Generate &mdash; the finale<small>13 — The Finale</small></span>
               <span class="sstate">TikTok &nearr;</span>
             </a>
           </div>
         </div>
         <p class="autoplay-note"><span class="dot" aria-hidden="true"></span> The playlist plays scenes in order, auto-advancing as each one ends — synced with the YouTube playlist, so new scenes appear here as they go up</p>
-        <p class="autoplay-note"><span class="dot" aria-hidden="true"></span> Every scene also has its own page — video, script &amp; lyrics together — pick one from the tracklist above</p>
+      </div>
+      <div class="follow-row reveal">
+        <a class="pill pill-ghost" href="https://www.youtube.com/@slopthemusical" target="_blank" rel="noopener">YouTube — SLOP: The Musical</a>
+        <a class="pill pill-ghost" href="https://www.youtube.com/@bfloore_online" target="_blank" rel="noopener">YouTube — Barry Floore</a>
+        <a class="pill pill-ghost" href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok — @b_floore</a>
+        <a class="pill pill-ghost" href="https://soundcloud.com/bflooreonline/sets/slop-the-musical" target="_blank" rel="noopener">SoundCloud</a>
       </div>
     </div>
   </section>
 
-  <!-- CAST -->
-  <section class="section" id="cast">
+  <!-- BLOG + FRONT MATTER -->
+  <section class="section" id="blog">
     <div class="wrap">
-      <p class="sec-label reveal">Dramatis personae</p>
-      <h2 class="sec-title reveal">The company, <span class="accent">human</span> &amp; <span class="accent-c">otherwise</span></h2>
-
-      <div class="cast-group reveal">
-        <h3>Mia&rsquo;s Circle</h3>
-        <ul class="cast-list">
-          <li><span class="who">Mia</span><span class="what">MFA-trained painter with debt, dry humor, and a vivid South Florida visual language.</span></li>
-          <li><span class="who">G</span><span class="what">Mia&rsquo;s best friend and emotional anchor.</span></li>
-          <li><span class="who">Quinn</span><span class="what">Mia&rsquo;s neighbor and the Engine Room receptionist, devoted to a missing llama.</span></li>
-          <li><span class="who">Kimmy</span><span class="what">Coffee-shop server, skater, courier, and witness who sees the whole building.</span></li>
-          <li><span class="who">Claudia</span><span class="what">Sidewalk painter who busks with an acoustic guitar to draw a crowd. Keeps a foil-wrapped sandwich and standing lunch plans with Quinn.</span></li>
-        </ul>
+      <div class="blog-block reveal">
+        <p class="sec-label">From the blog</p>
+        <h2 class="blog-title">To be continued<span class="accent">&hellip;</span></h2>
+        <p class="blog-lede">First post coming soon.</p>
       </div>
-
-      <div class="cast-group reveal">
-        <h3>The Agency &amp; Engine Room</h3>
-        <ul class="cast-list">
-          <li><span class="who">Ron</span><span class="what">Investor, salesman, and true believer in scale.</span></li>
-          <li><span class="who">Karen</span><span class="what">Agency principal and brand strategist.</span></li>
-          <li><span class="who">Chad</span><span class="what">Agency principal and operations evangelist.</span></li>
-          <li><span class="who">Jim</span><span class="what">The technical twin.</span></li>
-          <li><span class="who">Bart</span><span class="what">The creator twin.</span></li>
-          <li><span class="who">Mademoiselle Le Chat</span><span class="what">Investor, mentor, and imperious defender of the artist&rsquo;s hand.</span></li>
-        </ul>
-      </div>
-
-      <div class="cast-group reveal">
-        <h3>The Nonhuman Company</h3>
-        <ul class="cast-list">
-          <li><span class="who">Zin<span class="tag">A goldfish</span></span><span class="what">Basso profundo. Liminal narrator, and literal conscience. Dislikes his name.</span></li>
-          <li><span class="who">Daisy<span class="tag">A cat</span></span><span class="what">Mme. Le Chat&rsquo;s familiar, courier, and spy — follows Mia more than she&rsquo;d like.</span></li>
-          <li><span class="who">The Llama<span class="tag">Missing</span></span><span class="what">Quinn&rsquo;s companion, an operatic tenor.</span></li>
-          <li><span class="who">The LLM Narrator<span class="tag">Itself</span></span><span class="what">Opens the show, offers darker reprises, and responds to prompts on stage and off.</span></li>
-          <li><span class="who">Ensemble / Operatic Voices</span><span class="what">The company, the building, the algorithmic chorus.</span></li>
-        </ul>
+      <div class="front reveal" id="front-matter">
+        <p class="sec-label">Front matter</p>
+        <details class="fm-acc" id="fm-about">
+          <summary>About the Show</summary>
+          <div class="fm-body">
+            <h4>The Building</h4>
+            <p>The show takes place in and around one Miami building over a compressed period of time. Its playing areas include Mia's apartment and studio, the coffee shop, the sidewalk, the lobby, the porch, the Engine Room, the server room, and the upstairs agency. These are not sealed realistic rooms; they form one adjacent theatrical ecosystem.</p>
+            <h4>Everyone Remains Onstage</h4>
+            <p>The full company remains visible throughout the show. A character &ldquo;leaves&rdquo; by falling out of focus, returning to a peripheral station, or crossing into another playing area. The building is always watching itself work.</p>
+            <h4>Continuity Between Locations</h4>
+            <p>Transitions happen in view. Light, sound, screens, a few carried objects, and the actors establish location. Chairs can become a porch, a meeting, or a waiting area; a bowl, packet, coffee order, or courier handoff can pull focus. Avoid full resets and blackouts except for intentional musical or dramatic buttons.</p>
+            <h4>The Animals</h4>
+            <p>Zin, Daisy, and the Llama may be realized through puppetry, projection, screens, practical objects, performers, or a hybrid vocabulary. When present, screen-based animals remain visibly alive through a low glow, blink, ripple, or silhouette. They are characters&mdash;not decorative video.</p>
+            <h4>Who Sees What</h4>
+            <p>The audience always perceives the nonhuman reality. The animals perceive one another. Human perception is selective: some characters see clearly, while Karen, Chad, and Ron may remain fixed on whichever version best serves the pitch.</p>
+            <h4>Musical Flow</h4>
+            <p>The score alternates between inward numbers&mdash;where characters belt what they want or feel&mdash;and production numbers, where people enter, join, and build the machinery together. The finale moves through initiation, operatic revelation, production sequence, final roundup, Zin's last word, and curtain call as one escalating machine.</p>
+          </div>
+        </details>
+        <details class="fm-acc" id="fm-ai">
+          <summary>AI Statement &amp; Accreditation</summary>
+          <div class="fm-body">
+            <h4>Co-writers and character alignments</h4>
+            <ul class="about-list">
+              <li><strong>Kimi 2.6 and 3</strong> - Kimmy, the Barista</li>
+              <li><strong>ChatGPT 5.3 and 5.6</strong> - G, the BFF</li>
+              <li><strong>Grok (multiple), with additional development by Kimi</strong> - Ron</li>
+              <li><strong>Qwen 3.6 and 3.8</strong> - Quinn</li>
+              <li><strong>Claude 3.5 Sonnet and 5 Fable</strong> - Claudia</li>
+              <li><strong>Deepseek v4</strong> - Zin</li>
+              <li><strong>Mistral Le Chat and Vibe</strong> - Mme. LeChat</li>
+              <li><strong>Google Gemini 3.6</strong> - The IT Twins, Jim and Bart</li>
+            </ul>
+            <p class="fm-p">
+              Editing, alignment, and continuity carried on long past character creation and personality development. Along with the co-writers, Google Gemini 4 Neon and Hydrogen, NotebookLM, Chat GPT 6.2, Hark AI, and Muse Wonder were used for non-narrative script development, story boarding and continuity, and construction of the website and production book.
+              Full credits are on the <a href="credits.html">Credits</a> page.
+            </p>
+            <h4>Production</h4>
+            <ul class="about-list">
+              <li><strong>Claude Duet</strong> - Editing, website, fine-tuning and show alignment.</li>
+              <li><strong>Grok bot</strong> - Website construction, SEO, deliverables and marketing.</li>
+              <li><strong>Kimi 3</strong> - Website construction.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="fm-acc" id="fm-songs">
+          <summary>Scenes &amp; Songs</summary>
+          <div class="fm-body">
+          <ol class="ss-list">
+            <li><span class="ss-num">00</span><a class="ss-scene" href="scenes/00-the-prompt.html">The Prompt</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/intro-slop-prompt-me-baby-one" target="_blank" rel="noopener">Prompt Me, Baby, One More Time!</a></span></li>
+            <li><span class="ss-num">01</span><a class="ss-scene" href="scenes/01-the-goldfish.html">The Goldfish</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/slop-i-think-thats-interesting" target="_blank" rel="noopener">I Think That&#x27;s Interesting!</a></span></li>
+            <li><span class="ss-num">02</span><a class="ss-scene" href="scenes/02-the-drip.html">The Coffeehouse</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/slop-drip-drip-drip-sc-2" target="_blank" rel="noopener">The Coffee Keeps Dripping</a></span></li>
+            <li><span class="ss-num">03</span><a class="ss-scene" href="scenes/03-the-sale.html">The Sale</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/chefs-kiss-slopthemusical-com" target="_blank" rel="noopener">Chef&#x27;s Kiss</a></span></li>
+            <li><span class="ss-num">04</span><a class="ss-scene" href="scenes/04-the-thing.html">The Thing</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/thats-the-thing" target="_blank" rel="noopener">Cuz That&#x27;s the Thing</a></span></li>
+            <li><span class="ss-num">05</span><a class="ss-scene" href="scenes/05-the-office.html">The Office</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/nothings-real-online-and-thats" target="_blank" rel="noopener">Nothing&#x27;s Real Online — and that&#x27;s OK!</a></span></li>
+            <li><span class="ss-num">06</span><a class="ss-scene" href="scenes/06-the-bowl.html">The Bowl</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <span class="ss-none">No song: a scene for G and Zin</span></span></li>
+            <li><span class="ss-num">07</span><a class="ss-scene" href="scenes/07-the-engine.html">The Engine</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/open-the-context-window-wide" target="_blank" rel="noopener">Open the Context Window Wide</a></span></li>
+            <li><span class="ss-num">08</span><a class="ss-scene" href="scenes/08-le-chat.html">Le Chat</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/the-claw-the-velvet-glove" target="_blank" rel="noopener">The Paintbrush and the Paycheck</a></span></li>
+            <li><span class="ss-num">09</span><a class="ss-scene" href="scenes/09-the-llama.html">The Llama!</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/si-non-llama-quis-sc-9-the" target="_blank" rel="noopener">Si Non Llama, Quis?</a></span></li>
+            <li><span class="ss-num">10</span><a class="ss-scene" href="scenes/10-the-porch.html">The Porch</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/blue-paint-sc-10-the-porch" target="_blank" rel="noopener">Blue Paint</a></span></li>
+            <li><span class="ss-num">11</span><a class="ss-scene" href="scenes/11-the-swim.html">The Swim</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/s-w-i-m-s-sc-11-the-bowl" target="_blank" rel="noopener">S.W.I.M.S.</a></span></li>
+            <li><span class="ss-num">12</span><a class="ss-scene" href="scenes/12-the-output.html">The Output</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/generate-sc-12-the-boardroom" target="_blank" rel="noopener">If Not Now, Then When? (Generate)</a></span></li>
+            <li><span class="ss-num">13</span><span class="ss-scene">The Finale</span><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> Generate</span></li>
+          </ol>
+          </div>
+        </details>
+        <details class="fm-acc" id="fm-cast">
+          <summary>Dramatis Personae</summary>
+          <div class="fm-body">
+            <h4>Mia&rsquo;s Circle</h4>
+            <ul class="dp-list">
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mia</span><span class="what">MFA-trained painter with debt, dry humor, and a vivid South Florida visual language.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/g.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">G</span><span class="what">Mia&rsquo;s best friend and emotional anchor.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/quinn.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Quinn</span><span class="what">Mia&rsquo;s neighbor and the Engine Room receptionist, devoted to a missing llama.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/kimmy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Kimmy</span><span class="what">Coffee-shop server, skater, courier, and witness who sees the whole building.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/claudia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Claudia</span><span class="what">Sidewalk painter who busks to draw people to her table. Keeps a foil-wrapped sandwich and standing lunch plans with Quinn. Production note: her music may come from the actor on acoustic guitar or from the band; the role can be cast without a guitarist.</span></li>
+            </ul>
+            <h4>The Agency &amp; Engine Room</h4>
+            <ul class="dp-list">
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/ron.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Ron</span><span class="what">Investor, salesman, and true believer in scale.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/karen.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Karen</span><span class="what">Agency principal and brand strategist.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/chad.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Chad</span><span class="what">Agency principal and operations evangelist.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/jim.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Jim</span><span class="what">The technical twin.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/bart.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Bart</span><span class="what">The creator twin.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mme-lechat.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mme. LeChat</span><span class="what">Investor, mentor, and imperious defender of the artist&rsquo;s hand.</span></li>
+            </ul>
+            <h4>The Nonhuman Company</h4>
+            <ul class="dp-list">
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/zin.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Zin<span class="tag">A goldfish</span></span><span class="what">Basso profundo. Liminal narrator, and literal conscience. Dislikes his name.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/daisy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Daisy<span class="tag">A cat</span></span><span class="what">Mme. LeChat&rsquo;s familiar, courier, and spy — follows Mia more than she&rsquo;d like.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llama.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The Llama<span class="tag">Missing</span></span><span class="what">Quinn&rsquo;s companion, an operatic tenor.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llm-narrator.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The LLM Narrator<span class="tag">Itself</span></span><span class="what">Opens the show, offers darker reprises, and responds to prompts on stage and off.</span></li>
+              <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">E</span><span class="who">Ensemble / Operatic Voices</span><span class="what">The company, the building, the algorithmic chorus.</span></li>
+            </ul>
+          </div>
+        </details>
+        <details class="fm-acc" id="fm-acks">
+          <summary>Acknowledgements</summary>
+          <div class="fm-body">
+            <p class="fm-p">SLOP: The Musical is knowingly co-written with the technologies it puts onstage. It would not exist without the collaborators below. Thank you.</p>
+            <ul class="about-list">
+              <li><strong>Google Gemini 4 Neon and Hydrogen, NotebookLM, Chat GPT 6.2, Hark AI, Muse Wonder</strong> - Non-narrative script development, story boarding and continuity, website and production book.</li>
+              <li><strong>Claude Duet, Grok bot, Kimi 3</strong> - Production.</li>
+            </ul>
+            <p class="fm-p">The full list is on the <a href="acknowledgements.html">Acknowledgements</a> page.</p>
+          </div>
+        </details>
+        <details class="fm-acc" id="fm-foreword">
+          <summary>Writer&rsquo;s Foreword</summary>
+          <div class="fm-body">
+            <p class="fm-p fm-soon">Coming soon.</p>
+          </div>
+        </details>
       </div>
     </div>
   </section>
+
   <!-- CONTACT -->
   <section class="section" id="contact">
     <div class="wrap">
@@ -864,6 +1021,12 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   </section>
 </main>
 
+<div class="critters" aria-hidden="true">
+  <img class="critter" data-critter="zin" src="images/characters/zin.png" alt="" width="480" height="456">
+  <img class="critter" data-critter="daisy" src="images/characters/daisy.png" alt="" width="404" height="480">
+  <img class="critter" data-critter="llama" src="images/characters/llama.png" alt="" width="303" height="480">
+</div>
+
 <footer>
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
@@ -876,15 +1039,16 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   <div class="foot-inner">
     <p class="foot-credit">
       <strong>SLOP: The Musical</strong> — conceived, written, and assembled by <strong>Barry Floore</strong>,
-      with co-writing contributions from the language models credited in the script.
+      with co-writing contributions from the language models credited on the <a href="credits.html">Credits</a> page.
       Knowingly co-written with the technologies it puts onstage.
       <span class="mono">© Barry Floore · All rights reserved</span>
     </p>
     <div class="foot-links">
-      <a href="https://purrfect-ocelot-0fa.notion.site/SLOP-The-Musical-3c66987173de813a98bbdebe521920cf" target="_blank" rel="noopener">Full script</a>
       <a href="https://soundcloud.com/bflooreonline" target="_blank" rel="noopener">SoundCloud</a>
-      <a href="https://www.youtube.com/@AISloptheMusical" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.youtube.com/@slopthemusical" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok</a>
+      <a href="credits.html">Credits</a>
+      <a href="acknowledgements.html">Acknowledgements</a>
       <a href="mailto:barry.floore@gmail.com">Email Barry</a>
       <a href="#top">Back to top</a>
     </div>
@@ -1007,6 +1171,51 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
       else { stageItems.forEach(function(it){ it.querySelector('.sstate').textContent = 'Replay'; }); }
     }
   });
+
+  /* --- scrolling critters: Zin, Daisy and the llama take turns, one on screen at a time --- */
+  (function(){
+    if(reduce) return;
+    var crit = Array.prototype.slice.call(document.querySelectorAll('.critter'));
+    var secs = Array.prototype.slice.call(document.querySelectorAll('main > .section'));
+    if(!crit.length || !secs.length) return;
+    var current = -1, ticking = false;
+    function update(){
+      ticking = false;
+      var vh = window.innerHeight, mid = vh * 0.5, idx = -1;
+      secs.forEach(function(sec, i){
+        var r = sec.getBoundingClientRect();
+        if(r.top <= mid && r.bottom > mid) idx = i;
+      });
+      var c = idx < 0 ? null : crit[idx % crit.length];
+      if(idx !== current){
+        crit.forEach(function(el){ el.classList.remove('on'); });
+        current = idx;
+        if(c){
+          c.classList.remove('left','right');
+          c.classList.add(idx % 2 ? 'right' : 'left');
+          void c.offsetWidth;
+          c.classList.add('on');
+        }
+      }
+      if(c){
+        var r = secs[idx].getBoundingClientRect();
+        var p = Math.min(1, Math.max(0, (mid - r.top) / Math.max(1, r.height)));
+        c.style.setProperty('--y', Math.round(vh * (0.22 + p * 0.5)) + 'px');
+      }
+    }
+    window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }, {passive:true});
+    window.addEventListener('resize', update);
+    update();
+  })();
+
+  /* --- front matter: a link to an accordion opens it --- */
+  function openFromHash(){
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if(el && el.tagName === 'DETAILS'){ el.open = true; }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
 
   /* --- contact form: compose a mailto --- */
   var cf = document.getElementById('contactForm');
