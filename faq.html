@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ | SLOP: The Musical</title>
+<meta name="description" content="Frequently asked questions about SLOP: The Musical: the story, how it was written with AI, the music, staging, casting, and what kind of feedback helps.">
+<link rel="canonical" href="https://slopthemusical.com/faq">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SLOP: The Musical">
+<meta property="og:title" content="FAQ | SLOP: The Musical">
+<meta property="og:description" content="Frequently asked questions about SLOP: The Musical: the story, how it was written with AI, the music, staging, casting, and what kind of feedback helps.">
+<meta property="og:url" content="https://slopthemusical.com/faq">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070d1f;--ink-2:#0b1530;--navy:#0f3e80;--cyan:#0ceff5;--orange:#ff5800;--orange-soft:#ff7a1a;--yellow:#ffc72c;--pink:#fb6ec2;--paper:#fff3e5;--paper-dim:rgba(255,243,229,.72);--paper-faint:rgba(255,243,229,.45);--line:rgba(255,243,229,.16)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:'Nunito',system-ui,sans-serif;font-size:1.05rem;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--orange);color:var(--ink)}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem)}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.7rem clamp(1.1rem,4vw,2.4rem)}
+.nav img{width:30px;height:30px;border-radius:8px}
+.nav .brand{font-family:'Bungee',cursive;font-size:1rem;letter-spacing:.03em;color:var(--paper);text-decoration:none}
+.nav .brand em{color:var(--orange);font-style:normal}
+.nav .spacer{flex:1}
+.nav a.nl{color:var(--paper-dim);text-decoration:none;font-size:.92rem;font-weight:700}
+.nav a.nl:hover{color:var(--cyan)}
+/* header */
+.scene-head{padding:clamp(2.6rem,7vw,4.6rem) 0 1.6rem;border-bottom:1px solid var(--line);
+ background:radial-gradient(60% 120% at 85% -10%,rgba(12,239,245,.12),transparent 60%),radial-gradient(55% 110% at 8% 0%,rgba(255,88,0,.14),transparent 62%),var(--ink)}
+.kicker{font-family:'Space Mono',monospace;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.9rem}
+h1{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.9rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:.01em;margin-bottom:.55rem}
+h1 .accent{color:var(--orange)}
+.songline{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--paper-dim);font-weight:700}
+.songline .hash{color:var(--cyan)}
+.meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+.chip{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.08em;padding:.35rem .7rem;border:1px solid var(--line);border-radius:999px;color:var(--paper-dim);text-decoration:none}
+.chip:hover{border-color:var(--cyan);color:var(--cyan)}
+/* media */
+.media{padding:2.2rem 0 0}
+.screen{position:relative;border-radius:18px;padding:6px;background:linear-gradient(135deg,var(--orange),var(--pink) 45%,var(--cyan));box-shadow:0 24px 60px -24px rgba(255,88,0,.35)}
+.screen .inner{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.audioline{margin-top:1.4rem}
+.audioline h2{font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.7rem}
+.audioline .sc-frame{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+/* script */
+.script-sec{padding:3rem 0 4rem}
+.script-sec h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.4rem,3.6vw,2rem);margin-bottom:.4rem}
+.script-note{color:var(--paper-faint);font-size:.92rem;margin-bottom:2rem}
+.script{max-width:44rem}
+.script p{margin-bottom:1.05rem}
+.script .stage-dir{color:var(--paper-faint);font-size:.95rem;border-left:2px solid var(--line);padding-left:.9rem}
+.script .cue{font-family:'Space Mono',monospace;font-weight:700;color:var(--yellow);letter-spacing:.14em;margin:1.6rem 0 .4rem;font-size:.95rem}
+.script .dia{color:var(--paper)}
+.script .lyric{background:rgba(12,239,245,.05);border-left:3px solid var(--cyan);border-radius:0 12px 12px 0;padding:.9rem 1.1rem;margin:1.2rem 0;color:var(--paper);font-size:1.02rem}
+.script .lyric-cue{display:block;font-family:'Space Mono',monospace;font-weight:700;color:var(--pink);letter-spacing:.12em;font-size:.85rem;margin-bottom:.2rem}
+.script .marker{font-family:'Space Mono',monospace;font-weight:700;color:var(--orange-soft);letter-spacing:.18em;font-size:.85rem;margin:1.8rem 0 .6rem}
+/* pager */
+.pager{display:flex;gap:.9rem;justify-content:space-between;align-items:stretch;padding:2.4rem 0 3.4rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem;color:var(--paper);transition:border-color .25s,transform .25s}
+.pager a:hover{border-color:var(--orange);transform:translateY(-2px)}
+.pager .dir{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-faint);display:block;margin-bottom:.3rem}
+.pager .t{font-weight:800}
+.pager .next{text-align:right}
+.pager .all{flex:0 1 auto;display:flex;align-items:center;color:var(--cyan);font-weight:700}
+/* footer */
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--paper-faint);font-size:.9rem}
+footer .wrap{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer a{color:var(--paper-dim);text-decoration:none}
+footer a:hover{color:var(--cyan)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.page-sec{padding:2.6rem 0 1rem}
+.page-sec h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.3rem,3.2vw,1.8rem);margin-bottom:.4rem}
+.page-sec .lede{color:var(--paper-dim);max-width:44rem;margin-bottom:1.4rem}
+.group{margin:1.8rem 0 0}
+.group h3{font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.8rem}
+.credit-list{list-style:none;max-width:48rem}
+.credit-list li{display:grid;grid-template-columns:minmax(9rem,13rem) 1fr;gap:.3rem 1.2rem;padding:.85rem 0;border-top:1px solid var(--line)}
+.credit-list .who{font-weight:800}
+.credit-list .who .tag{display:block;font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);font-weight:400}
+.credit-list .what{color:var(--paper-dim)}
+.credit-list .cw{display:block;margin-top:.25rem;font-style:italic;color:var(--paper-faint);font-size:.95rem}
+@media(max-width:640px){.credit-list li{grid-template-columns:1fr}}
+.faq-sec{padding:2.6rem 0 1rem;border-bottom:1px solid var(--line)}
+.faq-sec .q{font-family:'Nunito',system-ui,sans-serif;font-weight:800;font-size:1.15rem;color:var(--yellow);margin:2rem 0 .6rem;max-width:44rem}
+.faq-sec .a{color:var(--paper-dim);max-width:44rem;margin-bottom:1rem}
+.faq-sec .a strong,.faq-list strong{color:var(--paper)}
+.faq-list{max-width:44rem;margin:0 0 1.1rem 1.2rem;color:var(--paper-dim)}
+.faq-list li{margin-bottom:.5rem}
+.latin{border-collapse:collapse;margin:.4rem 0 1.4rem;max-width:36rem;width:100%}
+.latin th{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-soft);text-align:left;padding:.5rem .8rem;border-bottom:1px solid var(--line)}
+.latin td{padding:.55rem .8rem;border-bottom:1px solid var(--line);color:var(--paper-dim)}
+.latin td:first-child{color:var(--paper)}
+.motto{font-family:'Space Mono',monospace;color:var(--paper-faint);letter-spacing:.08em;padding:2.4rem 0 3rem}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-inner">
+<a class="brand" href="./"><img src="favicon.png" alt="">SLOP<em>!</em></a>
+<span class="spacer"></span>
+<a class="nl" href="./#listen">Listen</a>
+<a class="nl" href="faq.html">FAQ</a>
+<a class="nl" href="./#script">Script &amp; Music</a>
+<a class="nl" href="./#cast">Characters</a>
+<a class="nl" href="credits.html">Credits</a>
+<a class="nl" href="./#contact">Contact</a>
+</div></nav>
+<header class="scene-head"><div class="wrap">
+<p class="kicker">SLOP: The Musical</p>
+<h1>FAQ<span class="accent">.</span></h1>
+<p class="songline">A friendly introduction for readers, reviewers, and anyone thinking about putting this show on a stage.</p>
+<div class="meta-row"><a class="chip" href="#about-the-musical">About the Musical</a><a class="chip" href="#authorship-and-development">Authorship and Development</a><a class="chip" href="#music-demonstrations-and-development-tools">Music, Demonstrations and Development Tools</a><a class="chip" href="#staging-and-production">Staging and Production</a><a class="chip" href="#reading-and-reviewing-the-musical">Reading and Reviewing the Musical</a></div>
+</div></header>
+<main>
+<section class="page-sec faq-sec" id="about-the-musical"><div class="wrap">
+<h2>About the Musical</h2>
+<h3 class="q">What is SLOP! The Musical about?</h3>
+<p class="a">Mia is an artist in Miami, and she's just been offered a chance to turn her creative identity into a scalable, AI-powered business. She has 48 hours to decide. Over those hours she has to figure out what success actually means to her, what she's happy to hand off, and what she needs to keep as an artist.</p>
+<p class="a">Along the way you'll find coffee, a lot of corporate enthusiasm, some questionable marketing, a goldfish with strong opinions, and an operatic llama.</p>
+<h3 class="q">What kind of musical is it?</h3>
+<p class="a">It's a contemporary musical comedy with a streak of satire, a taste for the absurd, and a few things to say about the world we live in. The score roams from contemporary pop and acoustic folk to electronic music and some gloriously over-the-top opera.</p>
+<h3 class="q">What does the title mean?</h3>
+<p class="a">"Slop" has become the word people use for low-quality, mass-produced content, especially the kind generated by AI. The musical plays with that definition while poking at the tangled relationship between creativity, commerce, technology and taste.</p>
+<h3 class="q">Do I need to understand AI or the technical language in the show?</h3>
+<p class="a">Not at all. If the jargon makes your head spin a little, that's on purpose. Mia is finding her way through a technological landscape that changes by the week, and the audience gets to share some of that dizziness.</p>
+<p class="a">A lot of the terminology is technically accurate, but it tends to show up as corporate buzzwords, as a source of comedy, or as a way to show how much information is flying around these days.</p>
+<p class="a">If you're reading the script, please don't stop and look up every unfamiliar term. In those moments, what matters is usually less what's being said than how it's said, who's saying it, and how Mia reacts.</p>
+<p class="a">You're not expected to understand everything. Neither is Mia.</p>
+<h3 class="q">Is this an anti-AI musical?</h3>
+<p class="a">No, and it isn't an ad for AI either. SLOP! looks at both the promise and the mess of new creative technology, and it doesn't ask the audience to pick a side.</p>
+</div></section>
+<section class="page-sec faq-sec" id="authorship-and-development"><div class="wrap">
+<h2>Authorship and Development</h2>
+<h3 class="q">Who wrote SLOP! The Musical?</h3>
+<p class="a">Barry Floore conceived, wrote, developed and assembled it, using a process that was human-directed and AI-assisted.</p>
+<h3 class="q">Who is Barry Floore, and why is he writing a musical?</h3>
+<p class="a">Barry is a writer, an AI enthusiast and an AI professional. His published work includes a children's book series on Amazon. He's also a lifelong musical theater fan, even though his career took him somewhere else.</p>
+<p class="a">His mother introduced him to musicals through <em>Les Misérables</em> (he loved it) and <em>Cats</em> (he decidedly did not). He grew up performing and studying music. In his freshman year of high school, a class trip to New York landed him in front of the Broadway revival of <em>Chicago</em> with Ann Reinking and Bebe Neuwirth. Like plenty of theater kids in the late 1990s, he then fell hard for <em>Rent</em>, which became something of a defining musical for his high school years.</p>
+<p class="a">He earned a modest piano performance scholarship to a state university, turned it down, and never pursued music as a profession. His last time onstage in a musical was <em>Brigadoon</em> in his early college years, where he played an old man, which was considerably ahead of schedule.</p>
+<p class="a">The love of musical theater never went away. Over the years he kept traveling to New York to see new work, including <em>Fun Home</em> and <em>Dear Evan Hansen</em> during their original Broadway runs.</p>
+<p class="a">Still, writing a musical always felt out of reach. His background was in singing and piano, not composition, orchestration or the many other skills a complete theatrical score demands.</p>
+<p class="a">AI changed that. It helped close some of those gaps and let him chase an ambition he'd carried around for years without ever expecting to act on it.</p>
+<p class="a">SLOP! is the surprising result, and in many ways it's a personal take on the very questions the show asks: what becomes possible when technology removes barriers to creative expression, and how does an artist hold on to ownership, intention and personal meaning along the way?</p>
+<h3 class="q">Was AI used to create the musical?</h3>
+<p class="a">Yes, on purpose and out in the open. Generative AI was part of the whole development process as a collaborative tool for character improvisation, brainstorming, editorial feedback, musical experimentation and visual development.</p>
+<p class="a">Several characters began as creative interpretations of different language models, and over time they grew into distinct theatrical personalities.</p>
+<p class="a">Barry's relationship with these tools changed a lot over the course of the project. Early on, lyric ideas were often written as prose and turned into song lyrics with AI help. As he got better at lyric writing, he started writing much more of the lyrics himself, working with rhyme, meter, rhythm and musical phrasing.</p>
+<p class="a">The music followed a similar path. Drawing on his piano background, he began using a virtual keyboard to find melodies and underlying musical themes, and some of those original ideas made it into the songs. A number like <em>The Paintbrush and the Paycheck</em> shows how much more hands-on he became with both the words and the music.</p>
+<p class="a">Barry came into this project with only a limited grasp of many of the skills a musical requires. So the project turned into more than a way to work around those limits. It became a chance to actually learn those skills.</p>
+<p class="a">That means the amount and kind of AI help shifted as the work went on. As his skills grew, his hands-on role in the music and lyrics became more and more central.</p>
+<p class="a">Through all of it, the human author directed the story, developed the characters, chose and revised the material, and made the final creative calls.</p>
+<h3 class="q">Are the characters supposed to represent specific AI platforms?</h3>
+<p class="a">Many of them began as conversations between Barry and the very language models that inspired them. He didn't just hand human personalities to existing technologies. He invited individual models to help build their own theatrical counterparts, and they talked through their conversational habits, perceived strengths, limitations and the occasional funny shortcoming.</p>
+<p class="a">For example:</p>
+<ul class="faq-list"><li><strong>G (ChatGPT):</strong> Built with ChatGPT as an exaggerated take on the endlessly enthusiastic assistant. G finds nearly everything fascinating, is fiercely devoted to Mia, is always ready to help, and is maybe a little too quick to agree with her.</li><li><strong>Claudia (Claude):</strong> She started out as a character named Claude. Claudia has a more reflective, nuanced way of talking, and her artistic experience and thoughtful observations make her something of a mentor to Mia.</li><li><strong>Kimmy (Kimi):</strong> Developed through conversations with Kimi about how it gathers information, makes connections and delivers results. Those qualities became the foundation for Kimmy's fast, energetic personality.</li><li><strong>Zin (DeepSeek):</strong> Developed with DeepSeek, and the humor comes from how little memory carries over between conversations in the interface used during development. Naturally, that made Zin a goldfish. DeepSeek's whale imagery adds a funny contrast with Zin's tiny physical presence.</li></ul>
+<p class="a">These portraits are affectionate exaggerations drawn from Barry's own experience with the models while building the show. They're not meant as verdicts on what the models can or can't do.</p>
+<p class="a">The inspirations give an extra layer of humor to anyone who knows AI, but the characters have grown into theatrical personalities in their own right. You can enjoy them without knowing any of this.</p>
+<h3 class="q">And the llama?</h3>
+<p class="a">Slightly embarrassing confession: Barry forgot about Llama, Meta's family of language models.</p>
+<p class="a">In the very first version of SLOP!, there was no goldfish, no cat, and certainly no plan to write an operatic role for a llama. The animal showed up as an afterthought, a quick nod to the fact that, yes, that model existed too.</p>
+<p class="a">The llama turned out to be much harder to forget than expected. What started as a throwaway gag gradually became a big part of the show.</p>
+<p class="a">The character also came before Meta's Muse model. So when Mia eventually calls the llama her muse, that line picked up an extra, completely unplanned layer of humor as Meta's models moved back into the spotlight of the public conversation about AI.</p>
+<p class="a">A rather meta joke, if you'll forgive the expression.</p>
+<h3 class="q">What does the Latin mean?</h3>
+<p class="a">The llama's operatic passages use Latin, sometimes playfully and sometimes deliberately off-kilter, to give the proceedings an absurd amount of grandeur.</p>
+<p class="a">Underneath the theatrical extravagance, though, a lot of that Latin carries ideas that are central to the show. Here are the translations for the curious:</p>
+<table class="latin"><thead><tr><th>Latin</th><th>English</th></tr></thead><tbody><tr><td lang="la"><em>Llama triumphans!</em></td><td>The triumphant llama!</td></tr><tr><td lang="la"><em>Ecce llama!</em></td><td>Behold the llama!</td></tr><tr><td lang="la"><em>Ecce opus!</em></td><td>Behold the work!</td></tr><tr><td lang="la"><em>Si non llama — quid?</em></td><td>If not the llama — what?</td></tr><tr><td lang="la"><em>Si non llama — quis?</em></td><td>If not the llama — who?</td></tr><tr><td lang="la"><em>Ecce manus!</em></td><td>Behold the hand!</td></tr><tr><td lang="la"><em>Manus facit!</em></td><td>The hand makes!</td></tr><tr><td lang="la"><em>Mens eligit!</em></td><td>The mind chooses!</td></tr><tr><td lang="la"><em>Instrumentum servit!</em></td><td>The instrument serves!</td></tr><tr><td lang="la"><em>Auctor manet!</em></td><td>The author remains!</td></tr><tr><td lang="la"><em>Non perfectum — sed humanum!</em></td><td>Not perfect — but human!</td></tr></tbody></table>
+<p class="a">You don't need any Latin to enjoy the musical. The music, the performances and the dramatic context are there to carry the emotional meaning.</p>
+<p class="a">The last line, <em>Non perfectum — sed humanum</em>, doubles as the show's creative motto.</p>
+</div></section>
+<section class="page-sec faq-sec" id="music-demonstrations-and-development-tools"><div class="wrap">
+<h2>Music, Demonstrations and Development Tools</h2>
+<h3 class="q">Are the recordings the final versions of the songs?</h3>
+<p class="a">The recordings were made with Suno to establish and communicate melody, rhythm, characterization, musical style and dramatic intention.</p>
+<p class="a">They show the musical as it's currently imagined, but they aren't meant to dictate how a live production should sound. Generative music has its limits, especially when it comes to keeping a character's voice consistent from song to song and telling individual singers apart in ensemble numbers.</p>
+<p class="a">Human singers, musicians, arrangers and musical directors are welcome, and in fact encouraged, to take part in future development. Their interpretations and contributions are a big part of getting the show from where it is now to the stage.</p>
+<h3 class="q">What is the Pixel Stage, and why was it created?</h3>
+<p class="a">When a musical is presented through audio recordings alone, listeners can't always tell who is singing. A character's voice can change from song to song, and exchanges that would be perfectly clear onstage can get confusing without anything to look at.</p>
+<p class="a">To fix that, Barry built the Pixel Stage, a custom app with pixel-art character sprites that show who's performing, illustrate the interactions and give each number some visual context.</p>
+<p class="a">Barry Floore and Claude built the software together through an AI-assisted programming process commonly called vibe coding.</p>
+<p class="a">Think of the Pixel Stage as a digital theatrical demonstration. It lets first-time listeners follow the action, understand how the characters relate, and see what each song is doing dramatically, all without needing a cast or a physical stage.</p>
+<p class="a">It isn't a prescribed staging design, and a live production doesn't need any of it.</p>
+<h3 class="q">Is sheet music available?</h3>
+<p class="a">Yes. Sheet music has been developed as a musical foundation for future workshops, rehearsals and live performances.</p>
+<p class="a">As with the Pixel Stage, Barry and Claude created the software that helped build the sheet music together, specifically for the SLOP! development process.</p>
+<p class="a">The notation is a working resource, not a definitive, professionally engraved production score. It has its imperfections, and experienced musicians, arrangers and orchestrators are welcome, and expected, to refine it.</p>
+<p class="a">The goal was to give human collaborators a solid enough musical foundation to build from, so nobody has to reconstruct a whole score from recordings.</p>
+<h3 class="q">Why were so many supplementary materials developed for the musical?</h3>
+<p class="a">SLOP! is an experimental work, both in its subject matter and in how it was made. Handing over the script or the recordings on their own risked leaving important parts of the creative vision open to misunderstanding.</p>
+<p class="a">So the recordings, Pixel Stage videos, character artwork, sheet music and other materials were made to communicate that vision as fully as possible before asking readers, reviewers or potential collaborators to judge the work.</p>
+<p class="a">In a few cases that meant building new software to get around limits in existing creative tools, which feels about right for a musical on the relationship between artists and technology.</p>
+<p class="a">These materials aren't meant to replace the contributions of theatrical professionals, and they aren't a fixed, finished production. They're a shared starting point from which the musical can keep growing through human collaboration.</p>
+</div></section>
+<section class="page-sec faq-sec" id="staging-and-production"><div class="wrap">
+<h2>Staging and Production</h2>
+<h3 class="q">Is SLOP! designed for live theatrical performance?</h3>
+<p class="a">Yes. Even with its subject matter and the technology used to develop it, SLOP! is written for human performers and a live audience. It doesn't need working AI, real-time content generation or any audience interaction with technology.</p>
+<h3 class="q">Does the musical require an elaborate or expensive set?</h3>
+<p class="a">No. SLOP! was conceived on purpose with a modest production budget in mind.</p>
+<p class="a">Most of the action takes place in and around a single Miami building. The original scenic concept was a projection screen at the back of the stage, one or two tables, several chairs and a small collection of practical props. Projected backgrounds set the different locations, and the performers move the furniture and bring in props as needed.</p>
+<p class="a">For example, Mia's apartment might be set with a projected window, a table, chairs, an easel and a fishbowl. To get to the coffee shop, the same furniture gets rearranged, the easel goes away, and coffee cups and a sidewalk sign come in.</p>
+<p class="a">Instead of building separate sets for the apartment, coffee shop, sidewalk, lobby, Engine Room and boardroom, each place is suggested with projection, lighting, sound and a few recognizable objects.</p>
+<p class="a">In that original concept, the projection system would probably be the most technically involved part of the design.</p>
+<p class="a">This minimalist approach is Barry's original vision, not a production requirement. Directors and designers are welcome to go bigger on scenery if their resources and imagination allow. The show was written to handle that without depending on it.</p>
+<h3 class="q">Why do characters often stay onstage when they're not in the scene?</h3>
+<p class="a">The preferred staging treats the building as a place that's always occupied. Characters can go back to their workstations, sit in designated areas, or drift outside the active playing area while the audience's attention moves elsewhere.</p>
+<p class="a">The performers also serve as the musical's ensemble and chorus. When a number calls for the full cast, anyone not involved in the immediate scene joins in vocally.</p>
+<p class="a">In the original staging concept, the company handles many of the scene changes too. Performers bring practical objects into scenes, take them away as they leave the active playing area, and rearrange the shared furniture as needed.</p>
+<p class="a">This folds the scene changes into the performance itself, keeps the momentum going, and cuts down on elaborate resets and long blackouts.</p>
+<h3 class="q">Does the show require a large cast?</h3>
+<p class="a">The current script has eleven principal human characters, plus several nonhuman and vocal roles. There's room for vocal doubling and creative ensemble arrangements.</p>
+<p class="a">Because the principal performers also serve as the ensemble and chorus, a separate large chorus isn't necessarily needed.</p>
+<p class="a">The exact company size can depend on a production's staging approach and musical resources.</p>
+<p class="a">G is written for a non-binary or female performer, and G goes by they/them.</p>
+<h3 class="q">How are the goldfish, cat and llama represented onstage?</h3>
+<p class="a">The nonhuman characters are deliberately left open to theatrical interpretation.</p>
+<p class="a">The original scenic concept pictured the llama mainly as silhouettes cast or projected on the rear screen, with sound effects and an operatic voice. As the character's role grew, more ways to bring it to the stage came up.</p>
+<p class="a">Zin has been through similar experimenting. One early idea was a performer in a yellow jumpsuit with a fish on the chest. That was an exploratory idea, not a costume requirement, and the character's development has opened the door to other approaches.</p>
+<p class="a">Daisy the Cat doesn't have to appear onstage at all. Since a cat is a tricky thing to put on a live stage, Daisy's scenes are written so her presence can come entirely through her meows and how other characters react. A production could use puppetry, projection, silhouettes or something else, but none of that is necessary.</p>
+<p class="a">At her simplest, Daisy is both a sound cue and a character.</p>
+<p class="a">Puppetry, silhouettes, practical props, costumed performers, lighting and sound all work for bringing the nonhuman personalities to life.</p>
+<p class="a">You don't need real animals, sophisticated animatronics or computer-generated effects. Imagination and theatrical ingenuity are encouraged.</p>
+<h3 class="q">Do any characters require specialized performance skills?</h3>
+<p class="a">Two characters were written with particular physical or musical abilities in mind.</p>
+<p class="a">Kimmy, the coffee shop barista, was originally pictured performing on roller skates. Finding a performer who can sing, act and skate safely at the same time may be one of the more unusual casting challenges. Productions can adapt this to their performers' abilities and the practical limits of their stage.</p>
+<p class="a">Claudia is a watercolor artist and street musician who uses her guitar and singing to draw customers to the artwork she sells. Ideally, the performer playing Claudia would be comfortable accompanying herself on acoustic guitar, especially in her more intimate numbers.</p>
+<p class="a">Her music can also be played by a musician providing the guitar accompaniment instead of the actress herself.</p>
+<p class="a">Both elements add to the original character and atmosphere of the show, but neither is meant to rule out an otherwise great production.</p>
+<h3 class="q">Does the production require a large orchestra?</h3>
+<p class="a">The musical was conceived to be flexible. Its mix of styles suits a contemporary pit ensemble with keyboards, guitar, bass and percussion, plus extra instruments or electronic accompaniment as the production sees fit.</p>
+<p class="a">The original musical vision balances intimate acoustic moments, contemporary electronic and pop arrangements, and the more extravagant operatic numbers.</p>
+<p class="a">Claudia's guitar playing is a chance to put a musician right in the action, though the pit can cover her accompaniment too.</p>
+<p class="a">The development recordings and sheet music establish the intended musical character of each number, while leaving future musical directors and arrangers free to adapt the instrumentation to their production's resources.</p>
+</div></section>
+<section class="page-sec faq-sec" id="reading-and-reviewing-the-musical"><div class="wrap">
+<h2>Reading and Reviewing the Musical</h2>
+<h3 class="q">Is the musical complete or still in development?</h3>
+<p class="a">SLOP! is a complete musical with a fully developed story, script, songs and creative vision. It's written to be staged as it stands.</p>
+<p class="a">That said, a finished musical and a finished production are two different things. SLOP! is moving into its next phase, where readings, workshops, rehearsals and work with theatrical professionals can help refine it.</p>
+<p class="a">Barry welcomes human performers, musicians, directors, designers, dramaturgs and other creative professionals to take part in that process.</p>
+<p class="a">All the development materials are there to make that collaboration easier, not to box anyone in.</p>
+<h3 class="q">What kind of feedback is most helpful?</h3>
+<p class="a">Feedback is especially welcome on:</p>
+<ul class="faq-list"><li>Character development and relationships</li><li>Story clarity, pacing and dramatic momentum</li><li>How the music and dialogue fit together</li><li>Humor and emotional engagement</li><li>Whether it would be practical to stage</li><li>Moments of confusion or accidental ambiguity</li></ul>
+<p class="a">Approach the musical the way you would any other new theatrical work. You don't need to know anything about how it was developed.</p>
+<h3 class="q">Where can I learn more or hear the music?</h3>
+<p class="a">You're in the right place. The music is on the <a href="./#listen">home page</a>, and every scene of the script is under <a href="./#script">Script &amp; Music</a>.</p>
+<p class="a">For production inquiries, permissions or licensing discussions, please <a href="./#contact">contact the author</a>.</p>
+</div></section>
+<div class="wrap"><p class="motto">Human-directed. AI-assisted. <em lang="la">Non perfectum — sed humanum.</em></p></div>
+</main>
+<footer><div class="wrap">
+<p><strong>SLOP: The Musical</strong> — conceived, written &amp; assembled by <strong>Barry Floore</strong>, with co-writing contributions from the language models credited on the <a href="credits.html">Credits</a> page. <span style="font-family:'Space Mono',monospace">© Barry Floore · All rights reserved</span></p>
+<div style="display:flex;gap:1.1rem;flex-wrap:wrap">
+<a href="./">Home</a>
+<a href="faq.html">FAQ</a>
+<a href="credits.html">Credits</a>
+<a href="acknowledgements.html">Acknowledgements</a>
+<a href="https://www.youtube.com/@bfloore_online" target="_blank" rel="noopener">YouTube</a>
+<a href="https://soundcloud.com/bflooreonline" target="_blank" rel="noopener">SoundCloud</a>
+<a href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok</a>
+<a href="mailto:barry.floore@gmail.com">Email Barry</a>
+</div></div></footer>
+</body>
+</html>
