@@ -92,6 +92,9 @@ body{
 .nav-links a:hover{color:var(--cyan);border-color:var(--cyan)}
 .nav-links a:focus-visible,.track:focus-visible,.pill:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 @media(max-width:560px){.nav-links{display:none}}
+.nav-right{display:flex;align-items:center;gap:1.2rem}
+.nav-faq{font-family:'Space Mono',monospace;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--orange);padding:.45rem 1rem;border-radius:999px;transition:background .25s,transform .25s}
+.nav-faq:hover{background:var(--orange-soft);transform:translateY(-1px)}
 
 /* ---------- hero ---------- */
 .hero{
@@ -512,8 +515,6 @@ body{
 .dp-list .who{font-weight:800}
 .dp-list .who .tag{display:block;font-family:'Space Mono',monospace;font-size:.66rem;color:var(--pink);letter-spacing:.1em;text-transform:uppercase}
 .dp-list .what{color:var(--paper-dim)}
-.dp-list .who .stats{display:block;font-family:'Space Mono',monospace;font-size:.64rem;font-weight:400;letter-spacing:.06em;color:var(--paper-faint);margin-top:.15rem}
-.dp-note{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--paper-faint);margin:.2rem 0 .4rem}
 /* avatar slot: swap the letter for the character's Pixel Stage avatar image when it's in the repo */
 .avatar{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;font-family:'Bungee',cursive;font-size:1.2rem;color:var(--ink);background:var(--av,var(--orange));box-shadow:0 0 0 3px rgba(255,243,229,.08);overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
@@ -570,6 +571,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     <img class="fish-dot" src="favicon.png" alt="" width="36" height="36" style="width:2.1rem;height:2.1rem;border-radius:50%">
     SLOP<span class="nav-sub">The Musical</span>
   </a>
+  <div class="nav-right">
   <div class="nav-links">
     <a href="#listen">Listen</a>
     <a href="#about">About</a>
@@ -579,6 +581,8 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     <a href="#front-matter">Front matter</a>
     <a href="credits.html">Credits</a>
     <a href="#contact">Contact</a>
+  </div>
+  <a class="nav-faq" href="faq.html">FAQ</a>
   </div>
 </nav>
 
@@ -610,6 +614,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   <div class="pill-row">
     <a class="pill pill-solid" href="#listen">Listen</a>
     <a class="pill pill-ghost" href="#script">Read the show</a>
+    <a class="pill pill-ghost" href="faq.html">FAQ</a>
   </div>
 </header>
 
@@ -736,6 +741,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
           <a href="#fm-cast">The company</a>
           <a href="#blog">Blog</a>
           <a href="#front-matter">Front matter</a>
+          <a href="faq.html">FAQ</a>
           <a href="#contact">Contact</a>
           <a href="credits.html">Credits</a>
           <a href="acknowledgements.html">Acknowledgements</a>
@@ -763,7 +769,8 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
         <li><a class="track" href="scenes/10-the-porch.html"><span class="num">10</span><span class="name">The Porch</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
         <li><a class="track" href="scenes/11-the-swim.html"><span class="num">11</span><span class="name">The Swim</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
         <li><a class="track" href="scenes/12-the-output.html"><span class="num">12</span><span class="name">The Output</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
-        <li><span class="track track-soon"><span class="num">13</span><span class="name">The Finale</span><span class="go">Page coming</span></span></li>
+        <li><a class="track" href="scenes/13-the-building.html"><span class="num">13</span><span class="name">The Building</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
+        <li><a class="track" href="scenes/14-the-finale.html"><span class="num">14</span><span class="name">The Finale</span><span class="go">Read <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></li>
       </ol>
     </div>
   </section>
@@ -938,38 +945,38 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
             <li><span class="ss-num">10</span><a class="ss-scene" href="scenes/10-the-porch.html">The Porch</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/blue-paint-sc-10-the-porch" target="_blank" rel="noopener">Blue Paint</a></span></li>
             <li><span class="ss-num">11</span><a class="ss-scene" href="scenes/11-the-swim.html">The Swim</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/s-w-i-m-s-sc-11-the-bowl" target="_blank" rel="noopener">S.W.I.M.S.</a></span></li>
             <li><span class="ss-num">12</span><a class="ss-scene" href="scenes/12-the-output.html">The Output</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> <a href="https://soundcloud.com/bflooreonline/generate-sc-12-the-boardroom" target="_blank" rel="noopener">If Not Now, Then When? (Generate)</a></span></li>
-            <li><span class="ss-num">13</span><span class="ss-scene">The Finale</span><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> Generate</span></li>
+            <li><span class="ss-num">13</span><a class="ss-scene" href="scenes/13-the-building.html">The Building</a><span class="ss-song">No song</span></li>
+            <li><span class="ss-num">14</span><a class="ss-scene" href="scenes/14-the-finale.html">The Finale</a><span class="ss-song"><span class="ss-note" aria-hidden="true">&#9834;</span> Auctor Manet · Prompt Me Finale</span></li>
           </ol>
           </div>
         </details>
         <details class="fm-acc" id="fm-cast">
           <summary>Dramatis Personae</summary>
           <div class="fm-body">
-            <p class="dp-note">Line counts through scene 12.</p>
             <h4>Mia&rsquo;s Circle</h4>
             <ul class="dp-list">
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mia<span class="stats">Debut: 00 The Prompt &middot; 133 lines</span></span><span class="what">MFA-trained painter with debt, dry humor, and a vivid South Florida visual language.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/g.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">G<span class="stats">Debut: 01 The Goldfish &middot; 70 lines</span></span><span class="what">Mia&rsquo;s best friend and emotional anchor. Earnest, observant, and cheerfully literal.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/quinn.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Quinn<span class="stats">Debut: 01 The Goldfish &middot; 81 lines</span></span><span class="what">Mia&rsquo;s neighbor and the Engine Room receptionist. Bohemian, perceptive, and devoted to a missing llama.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/kimmy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Kimmy<span class="stats">Debut: 02 The Coffeehouse &middot; 32 lines</span></span><span class="what">Roller-skating coffee-shop server and courier who remembers every order and sees the whole building.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/claudia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Claudia<span class="stats">Debut: 02 The Coffeehouse &middot; 10 lines</span></span><span class="what">Sidewalk painter who busks outside the office. Keeps standing lunch plans with Quinn.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mia</span><span class="what">MFA-trained painter with debt, dry humor, and a vivid South Florida visual language.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/g.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">G</span><span class="what">Mia&rsquo;s best friend and emotional anchor. Casting: G may be played by a female or nonbinary performer; each production chooses G&rsquo;s pronouns. The script uses G&rsquo;s name in place of pronouns.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/quinn.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Quinn</span><span class="what">Mia&rsquo;s neighbor and the Engine Room receptionist, devoted to a missing llama.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/kimmy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Kimmy</span><span class="what">Coffee-shop server, skater, courier, and witness who sees the whole building.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/claudia.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Claudia</span><span class="what">Sidewalk painter who busks to draw people to her table. Keeps a foil-wrapped sandwich and standing lunch plans with Quinn. Production note: her music may come from the actor on acoustic guitar or from the band; the role can be cast without a guitarist.</span></li>
             </ul>
             <h4>The Agency &amp; Engine Room</h4>
             <ul class="dp-list">
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/ron.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Ron<span class="stats">Debut: 00 The Prompt &middot; 32 lines</span></span><span class="what">Investor, salesman, and true believer in scale. Most dangerous when he believes he is helping.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/karen.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Karen<span class="stats">Debut: 05 The Office &middot; 37 lines</span></span><span class="what">Agency principal and brand strategist. Fluent in performance, positioning, and the conversion value of feeling.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/chad.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Chad<span class="stats">Debut: 05 The Office &middot; 34 lines</span></span><span class="what">Agency principal and operations evangelist. Speaks fluent KPI, unit economics, and high-confidence inevitability.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/jim.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Jim<span class="stats">Debut: 05 The Office &middot; 39 lines</span></span><span class="what">The technical twin: clean, linear, and backend-focused. The engine inside the machine.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/bart.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Bart<span class="stats">Debut: 05 The Office &middot; 44 lines</span></span><span class="what">The creator twin: streamer energy, content flair, side hustles, and an eye on what the pipeline costs.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mme-lechat.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mme. LeChat<span class="stats">Debut: 08 Le Chat &middot; 31 lines</span></span><span class="what">Grand dame, investor, mentor, and imperious defender of the artist&rsquo;s hand. Recruits others into her reality.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/ron.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Ron</span><span class="what">Investor, salesman, and true believer in scale.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/karen.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Karen</span><span class="what">Agency principal and brand manager, former artist and now influencer. Chad&rsquo;s wife.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/chad.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Chad</span><span class="what">Agency principal and operations evangelist, and Karen&rsquo;s husband.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/jim.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Jim</span><span class="what">One half of the IT department, manages the backend. Bart&rsquo;s twin brother.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/bart.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Bart</span><span class="what">One half of the IT department, the creative performer. Jim&rsquo;s twin brother.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/mme-lechat.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Mme. LeChat</span><span class="what">Investor, mentor, and imperious defender of the artist&rsquo;s hand.</span></li>
             </ul>
             <h4>The Nonhuman Company</h4>
             <ul class="dp-list">
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/zin.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Zin<span class="tag">A goldfish</span><span class="stats">Debut: 01 The Goldfish &middot; 56 lines</span></span><span class="what">Basso profundo. Liminal narrator, and literal conscience. Dislikes his name.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/daisy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Daisy<span class="tag">A cat</span><span class="stats">Debut: 01 The Goldfish &middot; 14 lines</span></span><span class="what">Mme. LeChat&rsquo;s familiar, courier, and spy — follows Mia more than she&rsquo;d like.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llama.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The Llama<span class="tag">Missing</span><span class="stats">Debut: 09 The Llama! &middot; 2 lines</span></span><span class="what">Quinn&rsquo;s missing companion: an operatic tenor with spiky blue hair and a spitting mood.</span></li>
-              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llm-narrator.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The LLM Narrator<span class="tag">Itself</span><span class="stats">Debut: 00 The Prompt &middot; 1 line</span></span><span class="what">Opens the show, offers darker reprises, and responds to prompts on stage and off.</span></li>
-              <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">E</span><span class="who">Ensemble / Operatic Voices</span><span class="what">The company, the building, the algorithmic chorus, and the certainty accumulating around a choice.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/zin.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Zin<span class="tag">A goldfish</span></span><span class="what">A liminal goldfish. Basso profundo and not-at-all metaphysical or metaphorical. Dislikes his name.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/daisy.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">Daisy<span class="tag">A cat</span></span><span class="what">A familiar cat, or cat familiar. Mme. LeChat&rsquo;s courier and spy — follows Mia more than she&rsquo;d like.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llama.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The Llama<span class="tag">Missing</span></span><span class="what">Quinn&rsquo;s companion, an operatic tenor.</span></li>
+              <li><span class="avatar has-img" aria-hidden="true"><img src="images/characters/avatars/llm-narrator.png" alt="" width="144" height="144" loading="lazy"></span><span class="who">The LLM Narrator<span class="tag">Itself</span></span><span class="what">Opens the show, offers darker reprises, and responds to prompts on stage and off.</span></li>
+              <li><span class="avatar" style="--av:var(--yellow)" aria-hidden="true">E</span><span class="who">Ensemble / Operatic Voices</span><span class="what">The company, the building, the algorithmic chorus.</span></li>
             </ul>
           </div>
         </details>

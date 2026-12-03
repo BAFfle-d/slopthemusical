@@ -6,6 +6,11 @@
       "source": "/scenes/11-the-agent",
       "destination": "/scenes/11-the-swim",
       "permanent": true
+    },
+    {
+      "source": "/scenes/13-the-finale",
+      "destination": "/scenes/13-the-building",
+      "permanent": false
     }
   ]
 }
