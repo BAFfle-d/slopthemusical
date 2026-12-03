@@ -11,11 +11,11 @@
 <meta property="og:title" content="SLOP: The Musical — art, authorship &amp; the machinery of authenticity">
 <meta property="og:description" content="A pop-forward one-act musical comedy about authorship, labor, friendship, commercialization, and what it means to make something with machines. Miami. A goldfish. A missing llama.">
 <meta property="og:url" content="https://slopthemusical.com/">
-<meta property="og:image" content="https://slopthemusical.com/slop-logo.png">
+<meta property="og:image" content="https://slopthemusical.com/images/logo/slop-share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SLOP: The Musical">
 <meta name="twitter:description" content="A pop-forward one-act musical comedy about authorship, labor, and the machinery of authenticity. Watch the pixel-staged scenes, read the script.">
-<meta name="twitter:image" content="https://slopthemusical.com/slop-logo.png">
+<meta name="twitter:image" content="https://slopthemusical.com/images/logo/slop-share.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -100,8 +100,8 @@ body{
 .hero{
   position:relative;overflow:hidden;
   display:flex;flex-direction:column;align-items:center;justify-content:center;
-  text-align:center;padding:5.6rem 1.25rem 2.8rem;
-  background:#023572; /* same navy as the logo's box, so the logo reads edge to edge */
+  text-align:center;padding:4.4rem 1.25rem 2.8rem;
+  background:#023572;
 }
 .bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .bubble{
@@ -116,9 +116,14 @@ body{
   85%{opacity:.7}
   100%{transform:translateY(-115svh) translateX(2.5rem);opacity:0}
 }
+.logo-band{
+  /* full-width band in the logo's own sky blue, so the logo reads edge to edge */
+  position:relative;z-index:1;align-self:stretch;margin:0 -1.25rem 1.6rem;background:#87ceeb;
+  display:flex;justify-content:center;padding:clamp(.6rem,2vw,1.4rem) 1.25rem;
+  box-shadow:0 18px 50px rgba(0,0,0,.35);
+}
 .hero-logo{
-  width:min(820px,100%);height:auto;display:block;
-  margin-bottom:.6rem;
+  width:min(1040px,100%);height:auto;display:block;
   animation:logo-in 1.1s var(--ease-out-back) both .15s;
 }
 @keyframes logo-in{
@@ -598,10 +603,11 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     <span class="bubble" style="left:92%;width:.9rem;height:.9rem;animation-duration:13s;animation-delay:-3s"></span>
   </div>
 
-  <p class="hero-kicker">A one-act musical comedy</p>
   <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">SLOP: The Musical</h1>
-  <img class="hero-logo" src="slop-logo.png" alt="SLOP — the show's logo: chunky white letters on deep navy, the O an orange fishbowl with a goldfish inside" width="1600" height="900" fetchpriority="high">
-  <p class="hero-sub">The Musical</p>
+  <div class="logo-band">
+    <img class="hero-logo" src="images/logo/slop-logo-blue.png" alt="SLOP: The Musical logo: black lettering on sky blue, a cat curled on the S, a goldfish in the O, a llama in the P, orange splashes, and slopthemusical.com" width="1600" height="640" fetchpriority="high">
+  </div>
+  <p class="hero-kicker">A one-act musical comedy</p>
 
   <p class="typeline" aria-live="polite"><span id="typeText"></span><span class="cursor" aria-hidden="true">_</span></p>
 
