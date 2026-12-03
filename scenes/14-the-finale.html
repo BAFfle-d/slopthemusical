@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scene 14: The Finale | SLOP: The Musical</title>
+<meta name="description" content="Scene 14 of SLOP: The Musical: the finale. Mia walks into the boardroom with a counterproposal, and the llama sings.">
+<link rel="canonical" href="https://slopthemusical.com/scenes/14-the-finale">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SLOP: The Musical">
+<meta property="og:title" content="Scene 14: The Finale | SLOP: The Musical">
+<meta property="og:description" content="Scene 14 of SLOP: The Musical: the finale. Mia walks into the boardroom with a counterproposal, and the llama sings.">
+<meta property="og:url" content="https://slopthemusical.com/scenes/14-the-finale">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Scene 14: The Finale | SLOP: The Musical">
+<meta name="twitter:description" content="Scene 14 of SLOP: The Musical: the finale. Mia walks into the boardroom with a counterproposal, and the llama sings.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070d1f;--ink-2:#0b1530;--navy:#0f3e80;--cyan:#0ceff5;--orange:#ff5800;--orange-soft:#ff7a1a;--yellow:#ffc72c;--pink:#fb6ec2;--paper:#fff3e5;--paper-dim:rgba(255,243,229,.72);--paper-faint:rgba(255,243,229,.45);--line:rgba(255,243,229,.16)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:'Nunito',system-ui,sans-serif;font-size:1.05rem;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--orange);color:var(--ink)}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem)}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.7rem clamp(1.1rem,4vw,2.4rem)}
+.nav img{width:30px;height:30px;border-radius:8px}
+.nav .brand{font-family:'Bungee',cursive;font-size:1rem;letter-spacing:.03em;color:var(--paper);text-decoration:none}
+.nav .brand em{color:var(--orange);font-style:normal}
+.nav .spacer{flex:1}
+.nav a.nl{color:var(--paper-dim);text-decoration:none;font-size:.92rem;font-weight:700}
+.nav a.nl:hover{color:var(--cyan)}
+/* header */
+.scene-head{padding:clamp(2.6rem,7vw,4.6rem) 0 1.6rem;border-bottom:1px solid var(--line);
+ background:radial-gradient(60% 120% at 85% -10%,rgba(12,239,245,.12),transparent 60%),radial-gradient(55% 110% at 8% 0%,rgba(255,88,0,.14),transparent 62%),var(--ink)}
+.kicker{font-family:'Space Mono',monospace;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.9rem}
+h1{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.9rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:.01em;margin-bottom:.55rem}
+h1 .accent{color:var(--orange)}
+.songline{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--paper-dim);font-weight:700}
+.songline .hash{color:var(--cyan)}
+.meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+.chip{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.08em;padding:.35rem .7rem;border:1px solid var(--line);border-radius:999px;color:var(--paper-dim);text-decoration:none}
+.chip:hover{border-color:var(--cyan);color:var(--cyan)}
+/* media */
+.media{padding:2.2rem 0 0}
+.screen{position:relative;border-radius:18px;padding:6px;background:linear-gradient(135deg,var(--orange),var(--pink) 45%,var(--cyan));box-shadow:0 24px 60px -24px rgba(255,88,0,.35)}
+.screen .inner{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.audioline{margin-top:1.4rem}
+.audioline h2{font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.7rem}
+.audioline .sc-frame{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+/* script */
+.script-sec{padding:3rem 0 4rem}
+.script-sec h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.4rem,3.6vw,2rem);margin-bottom:.4rem}
+.script-note{color:var(--paper-faint);font-size:.92rem;margin-bottom:2rem}
+.script{max-width:44rem}
+.script p{margin-bottom:1.05rem}
+.script .stage-dir{color:var(--paper-faint);font-size:.95rem;border-left:2px solid var(--line);padding-left:.9rem}
+.script .cue{font-family:'Space Mono',monospace;font-weight:700;color:var(--yellow);letter-spacing:.14em;margin:1.6rem 0 .4rem;font-size:.95rem}
+.script .dia{color:var(--paper)}
+.script .lyric{background:rgba(12,239,245,.05);border-left:3px solid var(--cyan);border-radius:0 12px 12px 0;padding:.9rem 1.1rem;margin:1.2rem 0;color:var(--paper);font-size:1.02rem}
+.script .lyric-cue{display:block;font-family:'Space Mono',monospace;font-weight:700;color:var(--pink);letter-spacing:.12em;font-size:.85rem;margin-bottom:.2rem}
+.script .marker{font-family:'Space Mono',monospace;font-weight:700;color:var(--orange-soft);letter-spacing:.18em;font-size:.85rem;margin:1.8rem 0 .6rem}
+/* pager */
+.pager{display:flex;gap:.9rem;justify-content:space-between;align-items:stretch;padding:2.4rem 0 3.4rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem;color:var(--paper);transition:border-color .25s,transform .25s}
+.pager a:hover{border-color:var(--orange);transform:translateY(-2px)}
+.pager .dir{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-faint);display:block;margin-bottom:.3rem}
+.pager .t{font-weight:800}
+.pager .next{text-align:right}
+.pager .all{flex:0 1 auto;display:flex;align-items:center;color:var(--cyan);font-weight:700}
+/* footer */
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--paper-faint);font-size:.9rem}
+footer .wrap{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer a{color:var(--paper-dim);text-decoration:none}
+footer a:hover{color:var(--cyan)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.nav a.nav-faq{background:var(--orange);color:var(--ink);padding:.35rem .95rem;border-radius:999px;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.nav a.nav-faq:hover{background:var(--orange-soft);color:var(--ink)}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+<a class="brand" href="../"><img src="../favicon.png" alt="">SLOP<em>!</em></a>
+<span class="spacer"></span>
+<a class="nl" href="../#listen">Listen</a>
+<a class="nl" href="../#script">Script &amp; Music</a>
+<a class="nl" href="../#cast">Characters</a>
+<a class="nl" href="../#contact">Contact</a>
+<a class="nl nav-faq" href="../faq.html">FAQ</a>
+</div></nav>
+<header class="scene-head"><div class="wrap">
+<p class="kicker">SLOP: The Musical · Scene 14 of 15</p>
+<h1>The Finale<span class="accent">.</span></h1>
+<p class="songline"><span class="hash">♪</span> Auctor Manet · Prompt Me Finale</p>
+<div class="meta-row"><a class="chip" href="../#script">All 15 scenes</a></div>
+</div></header>
+<main>
+<section class="script-sec"><div class="wrap">
+<h2>Script &amp; lyrics</h2>
+<p class="script-note">Scene 14 of 15 from the full one-act. Stage directions in the margins, lyrics in the light.</p>
+<article class="script">
+<p class="stage-dir">(Actors: LeChat, Ron, Karen, Chad, Quinn, Mia, Claudia, Zin, The Llama, Daisy, the LLM Narrator, Jim, Bart, Kimmy, G — Setting: The conference room.)</p>
+<p class="stage-dir">(Light shifts back to the conference room.)</p>
+<p class="stage-dir">(Conference room. LECHAT and RON are exactly where we left them.)</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Ronald, I swear. We talked about this last night. Did you sign the contract with that trinket company?</p>
+<p class="cue">RON</p>
+<p class="dia">It is a good deal. It will make us lots of money. The agency will explode.</p>
+<p class="cue">LECHAT</p>
+<p class="dia">If we keep Mia. She is the reason they are here. And this-</p>
+<p class="stage-dir">(Pushes the postcards to RON.)</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Is not keeping her. You may not keep me for this.</p>
+<p class="cue">RON</p>
+<p class="dia">Don’t be silly, you aren’t leaving. And she will sign. She’s had stars in her eyes since she walked in. This is- probably a mistake. She’ll sign.</p>
+<p class="cue">LECHAT</p>
+<p class="dia">And if she doesn’t, the trinket people will sue. And the agency will shut down. And you will be paying for my legal bills by crippling the agency when I walk out the door with Mia. Quadruple, maybe. The trinket people will get lots of money in this deal if she goes - from suing into oblivion for breach.</p>
+<p class="cue">RON</p>
+<p class="stage-dir">(suddenly hesitant)</p>
+<p class="dia">That won’t happen.</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Then make sure it doesn’t or the next few years of your life are in courtrooms and the poor house. And I won’t join you in either. Make it right.</p>
+<p class="stage-dir">(KAREN and CHAD enter slowly.)</p>
+<p class="cue">KAREN</p>
+<p class="dia">Can we come in?</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Come in. Ron was explaining to me how we plan to keep Mia on board.</p>
+<p class="cue">CHAD</p>
+<p class="dia">I mean we can hire other artists.</p>
+<p class="cue">LECHAT</p>
+<p class="stage-dir">(sits down and looks straight at CHAD)</p>
+<p class="dia">We like Mia the best.</p>
+<p class="cue">KAREN</p>
+<p class="dia">She’s classy for sure. She carried herself very well.</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Right - class - what a nice addition. Right Ron?</p>
+<p class="cue">RON</p>
+<p class="stage-dir">(sits)</p>
+<p class="dia">Right.</p>
+<p class="stage-dir">(Elevator door opens - QUINN, MIA, and CLAUDIA exit. They make it near the conference room and stop. CLAUDIA loads up MIA’s arms with the portfolio. QUINN holds the canvas.)</p>
+<p class="cue">MIA</p>
+<p class="dia">This is going to be fun.</p>
+<p class="cue">QUINN</p>
+<p class="stage-dir">(squeals)</p>
+<p class="dia">I love a business thriller. I can’t wait to see Chad and Ron’s faces.</p>
+<p class="cue">CLAUDIA</p>
+<p class="dia">If -</p>
+<p class="cue">MIA</p>
+<p class="dia">They will. And if they don’t, we have other places we can go.</p>
+<p class="cue">QUINN</p>
+<p class="dia">They really should have grabbed my planner. Lots of agencies - lots of numbers to call.</p>
+<p class="cue">MIA</p>
+<p class="dia">OK, I’m ready. Just stay here with the canvas, and -</p>
+<p class="cue">CLAUDIA</p>
+<p class="dia">Go.</p>
+<p class="cue">MIA</p>
+<p class="dia">Yes.</p>
+<p class="stage-dir">(MIA enters the conference room. KAREN, CHAD, RON, and LECHAT turn to watch. MIA sets the portfolio on the table, walks around the table to the printer, pulls some papers off, considers them at the printer. Pulls another off. Considers, nods, makes an affirmative sound.)</p>
+<p class="cue">MIA</p>
+<p class="dia">There, fixed it.</p>
+<p class="stage-dir">(MIA puts the new cards in front of RON and LECHAT.)</p>
+<p class="cue">MIA</p>
+<p class="dia">I spoke to the boys. We worked straight through the break. They are very good at what they do. We fine-tuned the agent and have reiterated an output. Still some issues, but I would consider agreeing to those postcards - with more work with the boys - with a few conditions.</p>
+<p class="stage-dir">(LECHAT and RON look at the cards, pass them to KAREN and CHAD.)</p>
+<p class="cue">KAREN</p>
+<p class="stage-dir">(confused)</p>
+<p class="dia">You went downstairs by yourself? You didn’t call ahead? They didn’t tell you they were compiling or whatever or on another long lunch or something? They just - worked through a break?</p>
+<p class="cue">MIA</p>
+<p class="dia">Of course, they’re professionals. They’re nice guys.</p>
+<p class="cue">KAREN</p>
+<p class="stage-dir">(sits back, CHAD puts an arm around KAREN)</p>
+<p class="dia">They never let me downstairs. I’ve never even been on that floor.</p>
+<p class="cue">RON</p>
+<p class="dia">Are you saying yes now?</p>
+<p class="cue">MIA</p>
+<p class="dia">Not to your contract.</p>
+<p class="stage-dir">(Goes to portfolio and pulls out documents and small posters.)</p>
+<p class="cue">MIA</p>
+<p class="dia">I have a counterproposal.</p>
+<p class="stage-dir">(Distributes everything.)</p>
+<p class="cue">LECHAT</p>
+<p class="stage-dir">(looks impressed - smiling)</p>
+<p class="dia">We’re listening. Where did you get this idea?</p>
+<p class="cue">MIA</p>
+<p class="stage-dir">(smiling)</p>
+<p class="dia">I called one of your competitors, asked for a comp on my work. Do you know how much they offered for a single print of mine?</p>
+<p class="cue">LECHAT</p>
+<p class="dia">I imagine it’s quite a bit.</p>
+<p class="cue">MIA</p>
+<p class="dia">Far more than the contract here.</p>
+<p class="stage-dir">(Smiling, confident, sits at the head of the table.)</p>
+<p class="cue">MIA</p>
+<p class="dia">The contract lays out the following request: I become creative director with a salary commensurate to your need and my skill. Whether it is just my production line or the entire agency, either way, the salary and title.</p>
+<p class="cue">RON</p>
+<p class="dia">Salary? We never proposed a salary.</p>
+<p class="cue">MIA</p>
+<p class="dia">You also only proposed 1.5% on an unknown volume. We didn’t talk about a lot of things, it seems. Next page.</p>
+<p class="stage-dir">(Everyone flips page.)</p>
+<p class="cue">MIA</p>
+<p class="dia">Fifteen percent - and that is still a lowball offer because I believe in the agency. And, also, I want a creative assistant.</p>
+<p class="cue">KAREN</p>
+<p class="dia">For what?</p>
+<p class="cue">MIA</p>
+<p class="dia">To assist me. Creatively. Of course. Next page.</p>
+<p class="stage-dir">(Everyone flips page.)</p>
+<p class="cue">MIA</p>
+<p class="dia">And finally. Two lines - one line slop for your postcards, magnets, and calendars -</p>
+<p class="cue">KAREN &amp; CHAD</p>
+<p class="stage-dir">(quietly)</p>
+<p class="dia">Oh, my!</p>
+<p class="cue">MIA</p>
+<p class="dia">And the Engine Room will represent and shop my art out to high-end buyers and clients to catch a premium price on my work commensurate with the obvious demand in the market.</p>
+<p class="cue">LECHAT</p>
+<p class="dia">I might have one or two high-end buyers that would be interested.</p>
+<p class="cue">MIA</p>
+<p class="dia">I have one ready to sign. It’s a startup. Less than 3 months in existence and approaching one million dollars in sales. I have the proof for the artwork, and their verbal agreement.</p>
+<p class="cue">RON</p>
+<p class="dia">Where? There’s no company like that.</p>
+<p class="stage-dir">(MIA stands up, opens the door, QUINN walks in with the canvas.)</p>
+<p class="cue">MIA</p>
+<p class="dia">Llama food distribution. At your current growth rate and sales, what will your first year bring in?</p>
+<p class="cue">QUINN</p>
+<p class="dia">It’s a niche market, growth industry, very little competition. At the end of this fiscal year, we’ll only have been in business for 8 months, and we’ll have brought in 2.8 million dollars in sales?</p>
+<p class="stage-dir">(MIA grabs a document out of the portfolio and sets it in front of them.)</p>
+<p class="cue">QUINN</p>
+<p class="dia">My numbers. And my brand strategy. My contract with the agency is at the bottom ready to sign, but pending your decision on MIA, of course.</p>
+<p class="stage-dir">(Silence as LECHAT and RON flip through the papers. LECHAT looks at RON, who is not looking up. LECHAT stands, grabs a bag from the wall, pulls out a very gaudy pen, grabs MIA’s proposal, and signs with a very large signature. LECHAT then grabs the packet from RON and signs QUINN’s contract.)</p>
+<p class="cue">LECHAT</p>
+<p class="dia">And the assistant? Is there paperwork on them, too? I’m assuming it’s the painter from outside.</p>
+<p class="cue">MIA</p>
+<p class="stage-dir">(smiling)</p>
+<p class="dia">It is. She’s already accepted.</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Good. Less talk, more work.</p>
+<p class="stage-dir">(Signs the final page.)</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Welcome aboard, everyone. Right, Ron?</p>
+<p class="stage-dir">(LECHAT shoves the three signing papers under RON’s face as RON stares down.)</p>
+<p class="cue">LECHAT</p>
+<p class="dia">Right, Ronald?</p>
+<p class="stage-dir">(RON breathes, takes a pen from an inside coat pocket and begins to sign.)</p>
+<p class="cue">RON</p>
+<p class="dia">Right.</p>
+<p class="stage-dir">(RON signs the third and tucks the pen away.)</p>
+<p class="cue">RON</p>
+<p class="dia">I would have gone 22.5%. But you did good. Welcome aboard.</p>
+<p class="cue">CHAD</p>
+<p class="dia">Is no one going to ask? Not a single one is wondering?</p>
+<p class="cue">LECHAT</p>
+<p class="stage-dir">(looks concerned)</p>
+<p class="dia">About what, exactly?</p>
+<p class="cue">CHAD</p>
+<p class="dia">What. Is. On. The. Canvas?</p>
+<p class="cue">MIA</p>
+<p class="dia">I painted this last night. Our new llama food distribution approved it this morning for their brand. Quinn?</p>
+<p class="cue">ZIN</p>
+<p class="stage-dir">(liminal - shouting as opera music starts)</p>
+<p class="dia">Stop! You know not what you have done!</p>
+<p class="stage-dir">(The image of a llama appears on the backdrop in silhouette, large and dominating as the canvas is revealed to be a painting of a llama with blue spiky hair, piercings, and a leather jacket.)</p>
+<p class="marker">[BEGIN SONG: AUCTOR MANET]</p>
+<div class="lyric"><span class="lyric-cue">LLAMA</span>
+Llama triumphans!<br>
+Ecce llama! Ecce opus!<br>
+Manus facit! Mens eligit!<br>
+Instrumentum servit!<br>
+Auctor manet!<br>
+Si non llama— Quid?<br>
+Si non llama— Quis?<br>
+Ecce manus! Ecce opus!<br>
+Auctor manet! Auctor manet!<br>
+Non perfectum— Sed humanum!</div>
+<p class="marker">[END SONG]</p>
+<p class="stage-dir">(Sound of a record scratching. RON runs up and dives in front of the painting.)</p>
+<p class="cue">RON</p>
+<p class="dia">No! No! No! Not today. Start somewhere else - anywhere else.</p>
+<p class="cue">MIA</p>
+<p class="stage-dir">(shrugs)</p>
+<p class="dia">I guess this is beginning all over again. Does that sound good to everyone?</p>
+<p class="cue">DAISY</p>
+<p class="dia">Meow.</p>
+<p class="marker">[BEGIN SONG: PROMPT ME FINALE]</p>
+<div class="lyric"><span class="lyric-cue">LLM NARRATION</span>
+Sure! Here’s a high-energy full-company finale about human-directed AI collaboration, creativity and including an operatic llama, in the style of a modern Broadway pop comedy.<br>
+This revised version includes user feedback, preserves intentional imperfections, and provides emotionally satisfying character resolution but remains commercially viable.</div>
+<div class="lyric"><span class="lyric-cue">MIA</span>
+I kept the blue where the blue paint ran,<br>
+Kept the crooked coast that I drew by hand.</div>
+<div class="lyric"><span class="lyric-cue">JIM AND BART</span>
+Run the first pass, render the line—<br>
+She says what stays and we redesign.</div>
+<div class="lyric"><span class="lyric-cue">KAREN</span>
+Two distinct labels, a marketable split—</div>
+<div class="lyric"><span class="lyric-cue">CHAD</span>
+Unit cost works. I’m approving it.</div>
+<div class="lyric"><span class="lyric-cue">RON</span>
+Miami to scale with the margins aligned—</div>
+<div class="lyric"><span class="lyric-cue">LECHAT</span>
+But nothing leaves without her name signed.</div>
+<p class="marker">[PRE-CHORUS - MIA]</p>
+<div class="lyric"><span class="lyric-cue">MIA</span>
+And if the first one misses, we don’t call it fate.<br>
+We circle what we mean and regenerate.</div>
+<div class="lyric"><span class="lyric-cue">COMPANY</span>
+Put a hand on every yes, draw a line through every no.<br>
+The machine can make it faster—</div>
+<div class="lyric"><span class="lyric-cue">MIA</span>
+I’m the one who says go!</div>
+<p class="marker">[CHORUS - ALL]</p>
+<div class="lyric"><span class="lyric-cue">ALL</span>
+Prompt me, baby, one more time!<br>
+Make it stranger—leave that line!<br>
+Keep the smear and lose the shine;<br>
+If it isn’t hers, then hit decline!<br>
+Now the hands move faster and the engines chime,<br>
+Every imperfection makes it through the line.<br>
+Call it disruptive! Call it redesigned!<br>
+Prompt me, baby, one more time!</div>
+<div class="lyric"><span class="lyric-cue">BACKUP CHANT</span>
+One more pass!<br>
+One more pass!<br>
+Ethically complicated creativity!</div>
+<p class="marker">[VERSE 2 - KIMMY]</p>
+<div class="lyric"><span class="lyric-cue">KIMMY</span>
+Skates at the ready and I’m out on the run—<br>
+If somebody needs finding, I get it done.</div>
+<div class="lyric"><span class="lyric-cue">QUINN</span>
+I lost the front desk. I kept the llama fed.<br>
+I let the bots run and chose people instead.</div>
+<div class="lyric"><span class="lyric-cue">CLAUDIA</span>
+Blue in the creases, turpentine near;<br>
+If paint’s on her hands, then the painter was here.</div>
+<div class="lyric"><span class="lyric-cue">G</span>
+I fed the fish and I brought the chairs.<br>
+The interesting part was already there.</div>
+<p class="marker">[PRE-CHORUS - MIA]</p>
+<div class="lyric"><span class="lyric-cue">MIA</span>
+One line for volume, one painted slow;<br>
+One can travel anywhere, one stays close.</div>
+<div class="lyric"><span class="lyric-cue">MIA</span>
+Generate the pieces—I’ll decide the shape.<br>
+Nothing gets flattened and nothing escapes.<br>
+The machine can multiply; the choice stays mine.<br>
+Now prompt me, baby, one more time!</div>
+<p class="marker">[FINAL CHORUS - ALL]</p>
+<div class="lyric"><span class="lyric-cue">ALL</span>
+Prompt me, baby, one more time!<br>
+Postcards, paintings, side by side!<br>
+Keep the fingerprints in sight;<br>
+Mass-produced but not disguised!<br>
+Generate! Iterate!<br>
+Look again and recalibrate!<br>
+One more question, one more try—<br>
+Terms and conditions: ask us why!<br>
+Prompt me, baby, one more time!<br>
+Prompt me, baby, one more time!<br>
+Prompt me, baby, one more time!<br>
+Prompt me, baby, one more time!</div>
+<div class="lyric"><span class="lyric-cue">LLM NARRATION</span>
+Let me know if you’d like a cleaner version, or alternate errors optimized for wider distribution.</div>
+<p class="marker">[END SONG]</p>
+</article>
+</div></section>
+<nav class="pager" aria-label="Scene navigation"><div class="wrap" style="display:contents">
+<a href="13-the-building.html"><span class="dir">← Previous scene</span><span class="t">13 — The Building</span></a>
+<a class="all" href="../#script">All scenes</a>
+</div></nav>
+</main>
+<footer><div class="wrap">
+<p><strong>SLOP: The Musical</strong> — conceived, written &amp; assembled by <strong>Barry Floore</strong>, with co-writing contributions from the language models credited in the script. <span style="font-family:'Space Mono',monospace">© Barry Floore · All rights reserved</span></p>
+<div style="display:flex;gap:1.1rem;flex-wrap:wrap">
+<a href="../">Home</a>
+<a href="https://www.youtube.com/@bfloore_online" target="_blank" rel="noopener">YouTube</a>
+<a href="https://soundcloud.com/bflooreonline" target="_blank" rel="noopener">SoundCloud</a>
+<a href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok</a>
+<a href="mailto:barry.floore@gmail.com">Email Barry</a>
+</div></div></footer>
+</body>
+</html>

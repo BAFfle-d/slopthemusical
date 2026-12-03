@@ -83,7 +83,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://slopthemusical.com/scenes/13-the-finale</loc>
+    <loc>https://slopthemusical.com/scenes/13-the-building</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://slopthemusical.com/scenes/14-the-finale</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
