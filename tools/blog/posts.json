@@ -1,0 +1,432 @@
+[
+ {
+  "slug": "llama-latin-slop-the-musical",
+  "order": "2026-12-12T21:12",
+  "headline": "Why Is a Llama Singing Latin in SLOP: The Musical?",
+  "meta_title": "How a Latin Typo Became the Heart of SLOP: The Musical",
+  "description": "The Latin opera in SLOP: The Musical began as a joke. A copy-paste slip, a 40% syllable trim and one wrong Latin word turned it into the heart of the show.",
+  "date": "2026-12-12",
+  "section": "Making SLOP",
+  "keywords": [
+   "SLOP The Musical",
+   "llama Latin opera",
+   "musical about AI",
+   "what does si non llama quis mean",
+   "what does auctor manet mean",
+   "is SLOP the musical written by AI",
+   "Carmina Burana parody musical",
+   "musical about AI and art"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/09-the-llama",
+    "Scene 9: The Llama (Si Non Llama, Quis?)"
+   ],
+   [
+    "/scenes/14-the-finale",
+    "Scene 14: The Finale (Auctor Manet)"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why Is a Llama Singing Latin in SLOP: The Musical?",
+    "description": "The Latin opera in SLOP: The Musical began as a joke. A copy-paste slip, a 40% syllable trim and one wrong Latin word turned it into the heart of the show.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/llama-latin-slop-the-musical"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Is the Latin in SLOP: The Musical real Latin?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mostly. The show mixes real classical and medieval-style Latin, such as 'Per tenebras' ('Through the darkness'), with deliberately fake tech Latin, such as 'Per tokenes' ('Through the tokens'). The fake words are jokes on purpose. The one famous grammar slip, quis ('who') in place of quid ('what'), was kept on purpose because it became part of the story."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Did AI write SLOP: The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Barry Floore wrote SLOP: The Musical with AI models credited openly as cowriters and editors, scene by scene, including Claude, Kimi, Qwen, ChatGPT and Mistral. He reworks the word order, voice and syntax of AI-suggested lines so the script stays in his voice, and the final choices on the page are his."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is the llama in SLOP: The Musical a reference to?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The llama is a nod to Meta's Llama family of AI models. In the show it is a runaway animal loose in a Miami marketing office lobby, and the opening choir treats it like an all-knowing force. By the finale it becomes the subject of Mia's own painting and the mascot for messy, human-made work."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What does 'Auctor manet' mean?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "'Auctor manet' is Latin for 'the author remains.' It is the title and central line of the finale of SLOP: The Musical, where the choir answers the opening question 'Si non llama, quis?' ('If not the llama, who?'). The line says the human creator is still present and still in charge when AI tools are part of the process."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What music inspired the Latin opera in SLOP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The opening Latin opera is modeled on 'O Fortuna' from Carl Orff's Carmina Burana, the choral piece heard in countless movie trailers and commercials. SLOP borrows its booming, apocalyptic choir energy and its short, hammering lines, then fills them with AI and tech vocabulary for comedy."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beta-reader-ambush",
+  "order": "2026-12-08T09:00",
+  "headline": "The Beta-Reader Ambush, or Why I Offered to Meet a Stranger in a Park",
+  "meta_title": "Free Beta Readers, AI Feedback and Coffee Tips | SLOP! The Musical",
+  "description": "Three requests for money in 30 minutes, one very literal coffee invitation, the note two beta readers gave me about Mia in SLOP! The Musical, and the one reader who asked for nothing.",
+  "date": "2026-12-08",
+  "section": "Making SLOP!",
+  "byline_note": "I’ve changed the readers’ names. Except one.",
+  "keywords": [
+   "free beta readers",
+   "beta reader scam",
+   "AI feedback",
+   "beta reading a musical",
+   "SLOP The Musical"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/01-the-goldfish",
+    "Scene 1: The Goldfish"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "The Beta-Reader Ambush, or Why I Offered to Meet a Stranger in a Park",
+    "description": "Three requests for money in 30 minutes, one very literal coffee invitation, the note two beta readers gave me about Mia in SLOP! The Musical, and the one reader who asked for nothing.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/beta-reader-ambush",
+    "inLanguage": "en-US",
+    "articleSection": "Making SLOP!",
+    "about": {
+     "@type": "CreativeWork",
+     "name": "SLOP! The Musical",
+     "url": "https://slopthemusical.com/"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Is a free beta reader asking for a coffee tip a scam?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A tip request alone doesn’t tell you that. I’d pay attention to what happens when you say no. If you agreed to swap reads for free and somebody starts asking when you’re going to pay, point back to the agreement and end the exchange."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is a beta-reader invoice ambush?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Somebody volunteers free feedback, delivers a plausible wall of notes (sometimes generated in seconds), then drops a PayPal link and acts like you owe them. You don’t. If payment was never agreed, the answer is no, and a genuine reader will respect that. An ambusher folds and vanishes."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can you tell if a beta reader used AI?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "You can’t reliably tell from tidy formatting, thorough notes or a particular writing style. Plenty of real readers now dictate observations while they read and let a model assemble the document. I ask about a specific moment in the script and what the reader expected to happen next. That tells me how useful the conversation is, even if I never find out what tools they used."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is AI-assembled beta feedback still worth anything?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sometimes. If the notes engage your actual pages (quoting your jokes, catching your callbacks, arguing with your choices), treat them as analysis rather than testimony. A structural problem in your script doesn’t care who typed the note that found it."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How can you tell a genuine beta reader from a funnel?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Effort and exits. Funnels are cheap: short, generic, and gone the moment you decline to pay. Genuine readers are expensive: specific notes, real questions, and they’re still there after you say no. A reader who finishes ten scenes and asks for nothing is a reader."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What should a beta reader get when reading a musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "I’d send the script, a numbered track list and the matching demos, with song cues in the script. Ask readers to flag anything that changed for them between reading the lyrics and hearing the song."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What did beta readers catch in SLOP! The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Two readers independently pointed out that Mia went quiet during G’s song in Scene 01. That put a staging question on my revision list. What is Mia doing while G sings, and can the audience see it?"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ai-glitch-velvet-gloved-provocateur-slop",
+  "order": "2026-12-12T21:14",
+  "headline": "How an AI Glitch Became \"The Velvet-Gloved Provocateur\" in SLOP: The Musical",
+  "schema_headline": "How an AI Glitch Became 'The Velvet-Gloved Provocateur' in SLOP: The Musical",
+  "meta_title": "How an AI Glitch Became a Lyric in SLOP: The Musical",
+  "description": "A DeepSeek glitch dropped a Chinese word into Madame LeChat's big number. It became \"necko schurr,\" then Pain Point #1, then a velvet-gloved provocateur.",
+  "date": "2026-12-12",
+  "section": "Making SLOP",
+  "keywords": [
+   "SLOP The Musical",
+   "AI glitch song lyric",
+   "Madame LeChat",
+   "what does necko schurr mean",
+   "which AI models wrote SLOP the musical",
+   "musical cowritten with AI",
+   "Mistral Le Chat musical character",
+   "velvet-gloved provocateur lyric"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/08-le-chat",
+    "Scene 8: Le Chat"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How an AI Glitch Became 'The Velvet-Gloved Provocateur' in SLOP: The Musical",
+    "description": "A DeepSeek glitch dropped a Chinese word into Madame LeChat's big number. It became 'necko schurr,' then Pain Point #1, then a velvet-gloved provocateur.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/ai-glitch-velvet-gloved-provocateur-slop"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Is Madame LeChat based on Mistral's Le Chat?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Madame LeChat is named for Mistral's AI model Le Chat, French for 'the cat,' which Mistral renamed Vibe in May 2026. Mistral's Le Chat also cowrote her solo, 'The Paintbrush and the Paycheck.' In SLOP: The Musical, each character's songs are credited to a specific AI model, and LeChat's credit goes to the model that shares her name."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What does 'provocateur' mean in the song?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A provocateur is someone who stirs things up on purpose. In 'The Paintbrush and the Paycheck,' Madame LeChat calls herself 'the velvet-gloved provocateur': elegant and polished, sharp underneath, and fully aware of the trouble she causes. The phrase replaced an earlier fake word, 'necko schurr.'"
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Which AI models worked on Madame LeChat's song?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mistral's Le Chat cowrote 'The Paintbrush and the Paycheck' with Barry Floore. DeepSeek did several editing passes, including the one that produced the glitch behind 'necko schurr,' and Kimi 2.6 handled touch-ups. ChatGPT reviewed the character. Barry Floore made the final lyric choices."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Why does SLOP: The Musical keep some AI mistakes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "SLOP: The Musical is a comedy about people and AI colliding, so Barry Floore treats model glitches as possible material before deciding whether to delete them. Some survive, like the quis/quid Latin slip in the llama opera. Others, like 'necko schurr,' spark something better and get cut once they stop serving the audience."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is Madame LeChat's song called?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "'The Paintbrush and the Paycheck' is the official title, used in the script and show bible. Early drafts were headed 'NECKO SCHURR,' and the SoundCloud and YouTube uploads used 'The Claw, the Velvet Glove Provocateur.' Those were working titles from different stages of the song's development."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What inspired Madame LeChat?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Madame LeChat was shaped by Judi Dench's Liliane La Fleur, who sings 'Folies Bergère' in the 2009 film of Nine: an older woman, glamorous and sexy, who owns every room she walks into. Barry Floore also named her for Mistral's AI model Le Chat, French for 'the cat,' which cowrote her solo."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "who-can-see-the-llama-slop",
+  "order": "2026-12-12T21:15",
+  "headline": "Who Can See the Llama in SLOP: The Musical?",
+  "meta_title": "Who Can See the Llama in SLOP: The Musical?",
+  "description": "In SLOP: The Musical, a seven-foot llama walks through a Miami lobby and only some characters see it. Here's who can, who can't, and why Mia paints it anyway.",
+  "date": "2026-12-12",
+  "section": "Making SLOP",
+  "keywords": [
+   "SLOP The Musical",
+   "llama visibility rule",
+   "musical about attention and AI",
+   "why can't the executives see the llama",
+   "what does the llama represent in SLOP",
+   "who is the alt-punk guy in SLOP",
+   "how is the llama staged",
+   "SLOP the musical characters"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/09-the-llama",
+    "Scene 9: The Llama"
+   ],
+   [
+    "/scenes/03-the-sale",
+    "Scene 3: The Sale"
+   ],
+   [
+    "/scenes/14-the-finale",
+    "Scene 14: The Finale"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Who Can See the Llama in SLOP: The Musical?",
+    "description": "In SLOP: The Musical, a seven-foot llama walks through a Miami lobby and only some characters see it. Here's who can, who can't, and why Mia paints it anyway.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/who-can-see-the-llama-slop"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Is the llama real in SLOP: The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. The llama is a real animal in the world of SLOP: The Musical, owned by Mia's neighbor Quinn. It walks through a Miami office lobby during Scene 9. Animals and attentive characters see it clearly. The executives Karen, Chad and Ron never perceive the animal itself, only rumors and marketing ideas about it."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Why can't the executives see the llama in SLOP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Karen, Chad and Ron see what their jobs train them to value: attention, metrics and deals. Under the show's visibility rule, that focus keeps the living llama out of their sight. Each one reads the lobby through a professional lens: Karen sees a viral moment, Chad sees secondhand reports, and Ron sees a business niche."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What does the llama represent in SLOP: The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The llama stands for the real, living thing that a content-obsessed world walks past. It is also a nod to Meta's Llama AI models. Characters who notice it pay attention through care, craft or curiosity. Mia paints it without ever seeing it, by listening to her friends, and calls it her muse."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How is the llama staged in SLOP: The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The llama is staged as an offstage operatic singer plus a giant black silhouette projected on the back wall. A simulated eight-person musical theater jury voted 8-0 for the silhouette, calling it 'a gorgeous, cheap, repeatable image.' The approach suits small budgets and lets the finale raise the silhouette behind the cast."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Who is the alt-punk guy with the Danish in SLOP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The 'alt-punk guy with the blue spiky hair and the piercings' who sends Mia a Danish in the coffee shop scene is the llama. Kimmy, who can see the llama, describes it literally. Ron throws the Danish away. In the finale, Mia's painting shows a llama with the same blue spiky hair and piercings."
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,35 @@
+# SLOP: The Musical
+
+> A one-act musical comedy about AI, art and authorship, set in and around one Miami building. Conceived, written and assembled by Barry Floore (b. Floore), with AI language models credited openly as co-writers.
+
+## Main pages
+
+- [Home](https://slopthemusical.com/): the show, music, scene list, characters and contact
+- [FAQ](https://slopthemusical.com/faq): the story, how it was written with AI, music, staging and casting
+- [Credits](https://slopthemusical.com/credits): which AI models co-wrote which characters and songs
+- [Blog](https://slopthemusical.com/blog): process posts
+
+## Blog posts
+
+- [Who Can See the Llama in SLOP: The Musical?](https://slopthemusical.com/blog/who-can-see-the-llama-slop): In SLOP: The Musical, a seven-foot llama walks through a Miami lobby and only some characters see it. Here's who can, who can't, and why Mia paints it anyway.
+- [How an AI Glitch Became "The Velvet-Gloved Provocateur" in SLOP: The Musical](https://slopthemusical.com/blog/ai-glitch-velvet-gloved-provocateur-slop): A DeepSeek glitch dropped a Chinese word into Madame LeChat's big number. It became "necko schurr," then Pain Point #1, then a velvet-gloved provocateur.
+- [Why Is a Llama Singing Latin in SLOP: The Musical?](https://slopthemusical.com/blog/llama-latin-slop-the-musical): The Latin opera in SLOP: The Musical began as a joke. A copy-paste slip, a 40% syllable trim and one wrong Latin word turned it into the heart of the show.
+- [The Beta-Reader Ambush, or Why I Offered to Meet a Stranger in a Park](https://slopthemusical.com/blog/beta-reader-ambush): Three requests for money in 30 minutes, one very literal coffee invitation, the note two beta readers gave me about Mia in SLOP! The Musical, and the one reader who asked for nothing.
+
+## Scenes
+
+- [Prompt Me, Baby, One More Time! — Intro: The Prompt | SLOP: The Musical](https://slopthemusical.com/scenes/00-the-prompt)
+- [I Think That's Interesting! — Scene 1: The Goldfish | SLOP: The Musical](https://slopthemusical.com/scenes/01-the-goldfish)
+- [The Coffee Keeps Dripping — Scene 2: The Coffeehouse | SLOP: The Musical](https://slopthemusical.com/scenes/02-the-drip)
+- [Chef's Kiss — Scene 3: The Sale | SLOP: The Musical](https://slopthemusical.com/scenes/03-the-sale)
+- [Cuz That's the Thing — Scene 4: The Thing | SLOP: The Musical](https://slopthemusical.com/scenes/04-the-thing)
+- [Nothing's Real Online — and that's OK! — Scene 5: The Office | SLOP: The Musical](https://slopthemusical.com/scenes/05-the-office)
+- [No music — a scene for G and Zin — Scene 6: The Bowl | SLOP: The Musical](https://slopthemusical.com/scenes/06-the-bowl)
+- [Open the Context Window Wide — Scene 7: The Engine | SLOP: The Musical](https://slopthemusical.com/scenes/07-the-engine)
+- [The Paintbrush and the Paycheck — Scene 8: Le Chat | SLOP: The Musical](https://slopthemusical.com/scenes/08-le-chat)
+- [Si Non Llama, Quis? — Scene 9: The Llama! | SLOP: The Musical](https://slopthemusical.com/scenes/09-the-llama)
+- [Blue Paint — Scene 10: The Porch | SLOP: The Musical](https://slopthemusical.com/scenes/10-the-porch)
+- [S.W.I.M.S. — Scene 11: The Swim | SLOP: The Musical](https://slopthemusical.com/scenes/11-the-swim)
+- [If Not Now, Then When? (Generate) — Scene 12: The Output | SLOP: The Musical](https://slopthemusical.com/scenes/12-the-output)
+- [Scene 13: The Building | SLOP: The Musical](https://slopthemusical.com/scenes/13-the-building)
+- [Scene 14: The Finale | SLOP: The Musical](https://slopthemusical.com/scenes/14-the-finale)
