@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The SLOP Blog — process notes from the making of the musical | SLOP: The Musical</title>
+<meta name="description" content="Process notes from the making of SLOP: The Musical — the drafts, the accidents, and the decisions that stuck. Written by Barry Floore.">
+<link rel="canonical" href="https://slopthemusical.com/blog">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SLOP: The Musical">
+<meta property="og:title" content="The SLOP Blog | SLOP: The Musical">
+<meta property="og:description" content="Process notes from the making of SLOP: The Musical — the drafts, the accidents, and the decisions that stuck.">
+<meta property="og:url" content="https://slopthemusical.com/blog">
+<meta property="og:image" content="https://slopthemusical.com/images/logo/slop-share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The SLOP Blog | SLOP: The Musical">
+<meta name="twitter:description" content="Process notes from the making of SLOP: The Musical — the drafts, the accidents, and the decisions that stuck.">
+<meta name="twitter:image" content="https://slopthemusical.com/images/logo/slop-share.png">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070d1f;--ink-2:#0b1530;--navy:#0f3e80;--cyan:#0ceff5;--orange:#ff5800;--orange-soft:#ff7a1a;--yellow:#ffc72c;--pink:#fb6ec2;--paper:#fff3e5;--paper-dim:rgba(255,243,229,.72);--paper-faint:rgba(255,243,229,.45);--line:rgba(255,243,229,.16)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:'Nunito',system-ui,sans-serif;font-size:1.05rem;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--orange);color:var(--ink)}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.7rem clamp(1.1rem,4vw,2.4rem)}
+.nav img{width:30px;height:30px;border-radius:8px}
+.nav .brand{font-family:'Bungee',cursive;font-size:1rem;letter-spacing:.03em;color:var(--paper);text-decoration:none}
+.nav .brand em{color:var(--orange);font-style:normal}
+.nav .spacer{flex:1}
+.nav a.nl{color:var(--paper-dim);text-decoration:none;font-size:.92rem;font-weight:700}
+.nav a.nl:hover{color:var(--cyan)}
+.nav a.nl.on{color:var(--cyan);border-bottom:1px solid var(--cyan)}
+.nav a.nav-faq{background:var(--orange);color:var(--ink);padding:.35rem .95rem;border-radius:999px;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.nav a.nav-faq:hover{background:var(--orange-soft);color:var(--ink)}
+.post-head{padding:clamp(2.6rem,7vw,4.4rem) 0 1.8rem;border-bottom:1px solid var(--line);
+ background:radial-gradient(60% 120% at 85% -10%,rgba(12,239,245,.12),transparent 60%),radial-gradient(55% 110% at 8% 0%,rgba(255,88,0,.14),transparent 62%),var(--ink)}
+.kicker{font-family:'Space Mono',monospace;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.9rem}
+h1{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.12;letter-spacing:.01em;margin-bottom:.55rem;max-width:56rem}
+h1 .accent{color:var(--orange)}
+.byline{font-family:'Space Mono',monospace;font-size:.82rem;letter-spacing:.08em;color:var(--paper-faint);margin-top:.8rem}
+.byline b{color:var(--paper-dim);font-weight:700}
+.byline a{color:var(--paper-dim)}
+.byline a:hover{color:var(--cyan)}
+.lede{font-size:clamp(1.08rem,2.4vw,1.28rem);color:var(--paper-dim);font-weight:600;max-width:44rem;margin-top:1.1rem}
+.toc{margin:1.6rem 0 0;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:14px;background:rgba(12,239,245,.03);max-width:44rem}
+.toc p{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.5rem}
+.toc a{color:var(--paper-dim);text-decoration:none;font-weight:700;font-size:.95rem}
+.toc a:hover{color:var(--cyan)}
+.toc span.dot{color:var(--paper-faint);margin:0 .45rem}
+.prose{max-width:44rem;padding:2.6rem 0 1rem}
+.prose p{margin-bottom:1.2rem}
+.prose h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.3rem,3.2vw,1.8rem);margin:2.6rem 0 .8rem;line-height:1.18}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-family:'Space Mono',monospace;font-weight:700;font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin:1.8rem 0 .6rem}
+.prose ol{margin:0 0 1.2rem 1.3rem;color:var(--paper-dim)}
+.prose ol li{margin-bottom:.6rem}
+.prose ol li b{color:var(--paper)}
+.prose blockquote{border-left:3px solid var(--cyan);padding:.5rem 0 .5rem 1.1rem;margin:1.4rem 0;color:var(--paper-dim);font-style:italic;background:rgba(12,239,245,.04);border-radius:0 12px 12px 0}
+.prose .spoiler{border:1px dashed var(--orange);border-radius:12px;padding:.7rem 1rem;color:var(--orange-soft);font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin:1.6rem 0 0}
+.lx{width:100%;border-collapse:collapse;margin:1.4rem 0 1.8rem;font-size:.95rem}
+.lx caption{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft);text-align:left;margin-bottom:.6rem}
+.lx th{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);text-align:left;padding:.5rem .7rem;border-bottom:1px solid var(--line)}
+.lx td{padding:.55rem .7rem;border-bottom:1px solid rgba(255,243,229,.08);vertical-align:top;color:var(--paper-dim)}
+.lx td:first-child{color:var(--paper);font-weight:700}
+.lx .la{color:var(--yellow)}
+details.faq{border:1px solid var(--line);border-radius:14px;margin:0 0 .8rem;background:rgba(12,239,245,.02)}
+details.faq summary{cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:800;color:var(--paper)}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:'+';float:right;color:var(--cyan);font-family:'Space Mono',monospace;margin-left:1rem}
+details.faq[open] summary::after{content:'\2013'}
+details.faq summary:hover{color:var(--cyan)}
+details.faq .a{padding:0 1.2rem 1.1rem;color:var(--paper-dim)}
+.engage{max-width:44rem;padding:1.4rem 0 2.6rem}
+.engage-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;padding:1.1rem 1.2rem;border:1px solid var(--line);border-radius:16px;background:rgba(12,239,245,.03)}
+.like-btn{display:inline-flex;align-items:center;gap:.5rem;background:none;border:1px solid var(--line);border-radius:999px;color:var(--paper);font-family:'Space Mono',monospace;font-weight:700;font-size:.85rem;letter-spacing:.06em;padding:.55rem 1rem;cursor:pointer;transition:border-color .2s,color .2s}
+.like-btn:hover{border-color:var(--pink);color:var(--pink)}
+.like-btn.liked{border-color:var(--pink);color:var(--pink);background:rgba(251,110,194,.12)}
+.like-btn svg{width:1rem;height:1rem}
+.like-btn .ct{color:var(--paper-faint)}
+.like-btn.liked .ct{color:var(--pink)}
+.share-lab{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-faint);margin-left:auto}
+.share-btn{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;border:1px solid var(--line);border-radius:999px;color:var(--paper-dim);font-family:'Space Mono',monospace;font-weight:700;font-size:.8rem;padding:.5rem .9rem;transition:border-color .2s,color .2s;cursor:pointer;background:none}
+.share-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+.comments{max-width:44rem;padding:0 0 3rem}
+.comments h3{font-family:'Bungee',cursive;font-weight:400;font-size:1.25rem;margin-bottom:.8rem}
+.comment{border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;margin-bottom:.9rem;background:rgba(255,243,229,.02)}
+.comment .ch{display:flex;gap:.6rem;align-items:baseline;margin-bottom:.35rem}
+.comment .cn{font-family:'Space Mono',monospace;font-weight:700;color:var(--yellow);font-size:.9rem}
+.comment .cd{color:var(--paper-faint);font-size:.78rem;font-family:'Space Mono',monospace}
+.comment p{color:var(--paper-dim);font-size:.98rem}
+.comment-form{border:1px solid var(--line);border-radius:16px;padding:1.2rem;background:rgba(12,239,245,.02);margin-top:1.2rem}
+.comment-form h4{font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.9rem}
+.comment-form label{display:block;font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--paper-faint);margin:.7rem 0 .3rem}
+.comment-form input,.comment-form textarea{width:100%;background:rgba(7,13,31,.6);border:1px solid var(--line);border-radius:10px;color:var(--paper);font-family:'Nunito',sans-serif;font-size:.95rem;padding:.6rem .8rem}
+.comment-form input:focus,.comment-form textarea:focus{outline:none;border-color:var(--cyan)}
+.comment-form textarea{min-height:110px;resize:vertical}
+.comment-form .send{margin-top:.9rem;background:var(--orange);color:var(--ink);border:0;border-radius:999px;font-family:'Space Mono',monospace;font-weight:700;letter-spacing:.06em;padding:.6rem 1.3rem;cursor:pointer}
+.comment-form .send:hover{background:var(--orange-soft)}
+.comment-note{color:var(--paper-faint);font-size:.85rem;margin-top:.8rem}
+.cflash{color:var(--cyan);font-size:.9rem;margin-top:.7rem;display:none}
+.pager{display:flex;gap:.9rem;justify-content:space-between;align-items:stretch;padding:2.4rem 0 3.4rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem;color:var(--paper);transition:border-color .25s,transform .25s}
+.pager a:hover{border-color:var(--orange);transform:translateY(-2px)}
+.pager .dir{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-faint);display:block;margin-bottom:.3rem}
+.pager .t{font-weight:800}
+.pager .next{text-align:right}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--paper-faint);font-size:.9rem}
+footer .wrap{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer a{color:var(--paper-dim);text-decoration:none}
+footer a:hover{color:var(--cyan)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.blog-hero{padding:clamp(2.6rem,7vw,4.4rem) 0 1.8rem;border-bottom:1px solid var(--line);
+ background:radial-gradient(60% 120% at 85% -10%,rgba(12,239,245,.12),transparent 60%),radial-gradient(55% 110% at 8% 0%,rgba(255,88,0,.14),transparent 62%),var(--ink)}
+.post-list{max-width:56rem;padding:2.6rem 0 3rem}
+.post-card{display:block;text-decoration:none;color:var(--paper);border:1px solid var(--line);border-radius:18px;padding:1.6rem 1.8rem;margin-bottom:1.4rem;background:rgba(255,243,229,.02);transition:border-color .25s,transform .25s}
+.post-card:hover{border-color:var(--orange);transform:translateY(-2px)}
+.post-card .pc-kicker{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft);margin-bottom:.5rem}
+.post-card h2{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.15;margin-bottom:.5rem}
+.post-card p{color:var(--paper-dim);font-size:.98rem;max-width:44rem}
+.post-card .pc-meta{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.1em;color:var(--paper-faint);margin-top:.8rem}
+.post-card .pc-read{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-top:.7rem;display:inline-block}
+
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "The SLOP Blog",
+  "description": "Process notes from the making of SLOP: The Musical — the drafts, the accidents, and the decisions that stuck.",
+  "url": "https://slopthemusical.com/blog",
+  "publisher": {"@type": "Organization", "name": "SLOP: The Musical", "url": "https://slopthemusical.com"},
+  "blogPost": [{
+    "@type": "BlogPosting",
+    "headline": "Why Is a Llama Singing Latin in SLOP: The Musical?",
+    "datePublished": "2026-12-12",
+    "url": "https://slopthemusical.com/blog/llama-latin-slop-the-musical"
+  }]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "SLOP: The Musical", "item": "https://slopthemusical.com"},
+    {"@type": "ListItem", "position": 2, "name": "Blog"}
+  ]
+}</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+<a class="brand" href="../"><img src="../favicon.png" alt="">SLOP<em>!</em></a>
+<span class="spacer"></span>
+<a class="nl" href="../#listen">Listen</a>
+<a class="nl" href="../#script">Script &amp; Music</a>
+<a class="nl" href="./">Blog</a>
+<a class="nl" href="../#contact">Contact</a>
+<a class="nl nav-faq" href="../faq.html">FAQ</a>
+</div></nav>
+<header class="blog-hero"><div class="wrap">
+<p class="kicker">SLOP: The Musical &#xB7; Blog</p>
+<h1>The SLOP Blog<span class="accent">.</span></h1>
+<p class="lede">Process notes from the making of the show &#x2014; the drafts, the accidents, and the decisions that stuck. Written by Barry Floore.</p>
+</div></header>
+<main>
+<div class="wrap"><div class="post-list">
+<a class="post-card" href="llama-latin-slop-the-musical.html">
+<p class="pc-kicker">Process &#xB7; The music</p>
+<h2>Why Is a Llama Singing Latin in SLOP: The Musical?</h2>
+<p>The Latin opera began as a joke. A copy-paste slip, a 40% syllable trim and one wrong Latin word turned it into the heart of the show &#x2014; and the question Mia has to answer.</p>
+<p class="pc-meta">Dec 12, 2026 &#xB7; 9 min read</p>
+<span class="pc-read">Read the post &#x2192;</span>
+</a>
+<p class="comment-note">More posts as the show grows &#x2014; follow <a href="https://x.com/bfloore_online" target="_blank" rel="noopener">@bfloore_online</a> so you don&#x27;t miss one.</p>
+</div></div>
+</main>
+<footer><div class="wrap">
+<p><strong>SLOP: The Musical</strong> &#x2014; conceived, written &amp; assembled by <strong>Barry Floore</strong>, with co-writing contributions from the language models credited in the script. <span style="font-family:'Space Mono',monospace">&#xA9; Barry Floore &#xB7; All rights reserved</span></p>
+<div style="display:flex;gap:1.1rem;flex-wrap:wrap">
+<a href="../">Home</a>
+<a href="./">Blog</a>
+<a href="https://www.youtube.com/@slopthemusical" target="_blank" rel="noopener">YouTube</a>
+<a href="https://soundcloud.com/bflooreonline" target="_blank" rel="noopener">SoundCloud</a>
+<a href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok</a>
+<a href="mailto:barry.floore@gmail.com">Email Barry</a>
+</div></div></footer>
+</body>
+</html>
