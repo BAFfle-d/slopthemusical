@@ -29,7 +29,7 @@ GISCUS = {
     'repo': 'BAFfle-d/slopthemusical',
     'repo_id': 'R_kgDOUtfoaw',
     'category': 'Announcements',
-    'category_id': '',
+    'category_id': 'DIC_kwDOUtfoa84DNVXo',
 }
 
 AUTHOR = {"@type": "Person", "name": "Barry Floore", "alternateName": "b. Floore",
