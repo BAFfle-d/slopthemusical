@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build the SLOP blog from tools/blog/posts.json + tools/blog/posts/<slug>.html.
 
+Posts whose date is later than today (US Eastern) are left out until that day.
+
 Writes:
   blog/<slug>.html        one page per post (served at /blog/<slug>)
   blog/index.html         the blog page with search (served at /blog)
@@ -16,6 +18,7 @@ run  python3 tools/blog/build.py  from the repo root, commit.
 """
 import html, json, math, os, re, sys
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -57,7 +60,15 @@ def load():
         p['path'] = '/blog/' + p['slug']
         p['nice_date'] = datetime.strptime(p['date'], '%Y-%m-%d').strftime('%b %-d, %Y')
     posts.sort(key=lambda p: p['order'], reverse=True)
-    return posts
+    # Scheduled posts: a post goes live on its date (US Eastern). The daily
+    # GitHub Action (.github/workflows/blog-schedule.yml) reruns this build,
+    # so a post appears the morning of its date with no PR to merge.
+    today = os.environ.get('BLOG_TODAY') or datetime.now(ZoneInfo('America/New_York')).strftime('%Y-%m-%d')
+    live = [p for p in posts if p['date'] <= today]
+    waiting = [p for p in posts if p['date'] > today]
+    for p in sorted(waiting, key=lambda p: p['order']):
+        print('scheduled', p['date'], p['slug'])
+    return live
 
 
 CSS = r"""
@@ -466,6 +477,10 @@ def main():
     os.makedirs(os.path.join(ROOT, 'blog'), exist_ok=True)
     for p in posts:
         open(os.path.join(ROOT, 'blog', p['slug'] + '.html'), 'w', encoding='utf-8').write(post_page(p, posts))
+    live = {p['slug'] + '.html' for p in posts} | {'index.html'}
+    for f in os.listdir(os.path.join(ROOT, 'blog')):
+        if f.endswith('.html') and f not in live:
+            os.remove(os.path.join(ROOT, 'blog', f))
     open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(blog_index(posts))
     open(os.path.join(ROOT, 'blog', 'feed.xml'), 'w', encoding='utf-8').write(feed(posts))
     os.makedirs(os.path.join(ROOT, 'api'), exist_ok=True)
