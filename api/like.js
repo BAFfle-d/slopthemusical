@@ -10,8 +10,18 @@
 const crypto = require('crypto');
 const SLUGS = require('./_slugs.json');
 
-const URL_ = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
-const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+// The integration may add a custom prefix (e.g. STORAGE_KV_REST_API_URL), so
+// accept any variable ending in one of the standard names.
+function envEnding(suffixes) {
+  for (const sfx of suffixes) {
+    if (process.env[sfx]) return process.env[sfx];
+    const k = Object.keys(process.env).find((n) => n.endsWith('_' + sfx) && process.env[n]);
+    if (k) return process.env[k];
+  }
+  return '';
+}
+const URL_ = envEnding(['KV_REST_API_URL', 'UPSTASH_REDIS_REST_URL']);
+const TOKEN = envEnding(['KV_REST_API_TOKEN', 'UPSTASH_REDIS_REST_TOKEN']);
 
 async function pipeline(cmds) {
   const r = await fetch(URL_.replace(/\/$/, '') + '/pipeline', {
