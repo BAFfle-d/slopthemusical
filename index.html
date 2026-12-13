@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SLOP: The Musical — A one-act musical comedy about art, authorship &amp; the machinery of authenticity</title>
 <meta name="description" content="SLOP is a pop-forward one-act musical comedy about authorship, labor, friendship, commercialization, and what it means to make something with machines. Miami. A goldfish. A missing llama.">
+<link rel="alternate" type="application/rss+xml" title="SLOP: The Musical blog" href="https://slopthemusical.com/blog/feed.xml">
 <link rel="canonical" href="https://slopthemusical.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SLOP: The Musical">
@@ -490,6 +491,13 @@ body{
 .blog-title{font-family:'Bungee',cursive;font-weight:400;font-size:clamp(2.2rem,7vw,4.4rem);line-height:1.02;margin-bottom:1rem}
 .blog-title .accent{color:var(--orange)}
 .blog-lede{font-size:clamp(1.1rem,2.4vw,1.35rem);color:var(--paper-dim);max-width:44rem}
+.home-posts{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0 0;padding:0}
+.home-posts a{display:block;height:100%;text-decoration:none;color:var(--paper);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.25rem;transition:border-color .25s,transform .25s}
+.home-posts a:hover{border-color:var(--orange);transform:translateY(-2px)}
+.home-posts .hp-d{display:block;font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--paper-faint)}
+.home-posts .hp-t{display:block;font-weight:800;font-size:1.15rem;line-height:1.3;margin:.35rem 0 .45rem}
+.home-posts .hp-x{display:block;color:var(--paper-dim);font-size:.95rem;line-height:1.55}
+.home-posts-all{margin-top:1.1rem;font-weight:700}
 .fm-acc{border-top:1px solid var(--line)}
 .fm-acc:last-of-type{border-bottom:1px solid var(--line)}
 .fm-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem .2rem;
@@ -582,7 +590,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     <a href="#about">About</a>
     <a href="#script">Script</a>
     <a href="#watch">Watch</a>
-    <a href="#blog">Blog</a>
+    <a href="/blog">Blog</a>
     <a href="#front-matter">Front matter</a>
     <a href="credits.html">Credits</a>
     <a href="#contact">Contact</a>
@@ -884,15 +892,15 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   <!-- BLOG + FRONT MATTER -->
   <section class="section" id="blog">
     <div class="wrap">
-      <div class="blog-block reveal">
+      <div class="blog-block reveal"><!-- BLOG:START -->
         <p class="sec-label">From the blog</p>
-        <h2 class="blog-title">Why is a llama singing <span class="accent">Latin?</span></h2>
-        <p class="blog-lede">A copy-paste accident turned a missing llama into the heart of the show — the drafts, the grafting, and the typo that stuck. First post is up.</p>
-        <p style="margin-top:1.5rem;display:flex;gap:.9rem;flex-wrap:wrap">
-          <a class="pill pill-solid" href="blog/llama-latin-slop-the-musical.html">Read the first post</a>
-          <a class="pill pill-ghost" href="blog/">All posts</a>
-        </p>
-      </div>
+        <h2 class="blog-title">Latest posts<span class="accent">.</span></h2>
+        <ul class="home-posts">
+          <li><a href="/blog/who-can-see-the-llama-slop"><span class="hp-d">Dec 12, 2026</span><span class="hp-t">Who Can See the Llama in SLOP: The Musical?</span><span class="hp-x">In SLOP: The Musical, a seven-foot llama walks through a Miami lobby and only some characters see it. Here&#x27;s who can, who can&#x27;t, and why Mia paints it anyway.</span></a></li>
+          <li><a href="/blog/ai-glitch-velvet-gloved-provocateur-slop"><span class="hp-d">Dec 12, 2026</span><span class="hp-t">How an AI Glitch Became &quot;The Velvet-Gloved Provocateur&quot; in SLOP: The Musical</span><span class="hp-x">A DeepSeek glitch dropped a Chinese word into Madame LeChat&#x27;s big number. It became &quot;necko schurr,&quot; then Pain Point #1, then a velvet-gloved provocateur.</span></a></li>
+        </ul>
+        <p class="home-posts-all"><a href="/blog">All posts and search</a></p>
+        <!-- BLOG:END --></div>
       <div class="front reveal" id="front-matter">
         <p class="sec-label">Front matter</p>
         <details class="fm-acc" id="fm-about">
@@ -1067,6 +1075,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
       <a href="https://soundcloud.com/bflooreonline" target="_blank" rel="noopener">SoundCloud</a>
       <a href="https://www.youtube.com/@slopthemusical" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.tiktok.com/@b_floore" target="_blank" rel="noopener">TikTok</a>
+      <a href="/blog">Blog</a>
       <a href="credits.html">Credits</a>
       <a href="acknowledgements.html">Acknowledgements</a>
       <a href="mailto:barry.floore@gmail.com">Email Barry</a>
