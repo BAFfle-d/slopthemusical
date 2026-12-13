@@ -33,7 +33,9 @@
 <meta property="article:tag" content="what does necko schurr mean">
 <meta property="article:tag" content="which AI models wrote SLOP the musical">
 <meta property="article:tag" content="musical cowritten with AI">
-<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -48,9 +50,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .wrap{max-width:1060px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem)}
 .nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.7rem clamp(1.1rem,4vw,2.4rem);flex-wrap:wrap}
-.nav img{width:30px;height:30px;border-radius:8px;vertical-align:middle;margin-right:.45rem}
-.nav .brand{font-family:'Bungee',cursive;font-size:1rem;letter-spacing:.03em;color:var(--paper);text-decoration:none}
-.nav .brand em{color:var(--orange);font-style:normal}
+.nav .brand{font-family:'Bungee',cursive;font-size:1.15rem;letter-spacing:.03em;color:var(--paper);text-decoration:none;display:inline-flex;align-items:center;gap:.5rem}
+.nav .brand img{width:32px;height:32px}
+.nav .brand .brand-sub{font-size:.6em;color:var(--yellow);letter-spacing:.18em;text-transform:uppercase;align-self:flex-end;margin-bottom:.3em}
+@media(max-width:420px){.nav .brand .brand-sub{display:none}}
+.clips{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.1rem;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.08em;text-decoration:none;color:var(--ink);background:var(--yellow);border-radius:999px;padding:.45rem 1rem;font-weight:700}
+.clips:hover{background:var(--orange);color:var(--ink)}
 .nav .spacer{flex:1}
 .nav a.nl{color:var(--paper-dim);text-decoration:none;font-size:.92rem;font-weight:700}
 .nav a.nl:hover,.nav a.nl[aria-current]{color:var(--cyan)}
@@ -143,7 +148,11 @@ footer a:hover{color:var(--cyan)}
  "publisher": {
   "@type": "Organization",
   "name": "SLOP: The Musical",
-  "url": "https://slopthemusical.com"
+  "url": "https://slopthemusical.com",
+  "logo": "https://slopthemusical.com/images/brand/fishbowl-128.png",
+  "sameAs": [
+   "https://www.youtube.com/@slopthemusical"
+  ]
  },
  "datePublished": "2026-12-12",
  "dateModified": "2026-12-12",
@@ -255,12 +264,13 @@ footer a:hover{color:var(--cyan)}
 </head>
 <body>
 <nav class="nav"><div class="nav-inner">
-<a class="brand" href="/"><img src="/favicon.png" alt="">SLOP<em>!</em></a>
+<a class="brand" href="/"><img src="/images/brand/fishbowl-64.png" width="32" height="32" alt="">SLOP<span class="brand-sub">The Musical</span></a>
 <span class="spacer"></span>
 <a class="nl" href="/#listen">Listen</a>
 <a class="nl" href="/#script">Script &amp; Music</a>
-<a class="nl" href="/#cast">Characters</a>
+<a class="nl" href="/#fm-cast">Characters</a>
 <a class="nl" href="/blog" aria-current="page">Blog</a>
+<a class="nl" href="https://www.youtube.com/@slopthemusical/shorts" target="_blank" rel="noopener">Clips</a>
 <a class="nl" href="/credits">Credits</a>
 <a class="nl" href="/#contact">Contact</a>
 <a class="nl nav-faq" href="/faq">FAQ</a>
@@ -378,6 +388,7 @@ footer a:hover{color:var(--cyan)}
 <div style="display:flex;gap:1.1rem;flex-wrap:wrap">
 <a href="/">Home</a>
 <a href="/blog">Blog</a>
+<a href="https://www.youtube.com/@slopthemusical/shorts" target="_blank" rel="noopener">Clips on YouTube</a>
 <a href="/faq">FAQ</a>
 <a href="/credits">Credits</a>
 <a href="/acknowledgements">Acknowledgements</a>
