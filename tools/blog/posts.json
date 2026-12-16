@@ -105,10 +105,10 @@
   "order": "2026-12-08T09:00",
   "headline": "The Beta-Reader Ambush, or Why I Offered to Meet a Stranger in a Park",
   "meta_title": "Free Beta Readers, AI Feedback and Coffee Tips | SLOP! The Musical",
-  "description": "Three requests for money in 30 minutes, one very literal coffee invitation, the note two beta readers gave me about Mia in SLOP! The Musical, and the one reader who asked for nothing.",
+  "description": "Three requests for money in 30 minutes, one very literal coffee invitation and the note two beta readers gave me about Mia in SLOP! The Musical.",
   "date": "2026-12-08",
   "section": "Making SLOP!",
-  "byline_note": "I’ve changed the readers’ names. Except one.",
+  "byline_note": "I’ve changed the readers’ names.",
   "keywords": [
    "free beta readers",
    "beta reader scam",
@@ -127,7 +127,7 @@
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "The Beta-Reader Ambush, or Why I Offered to Meet a Stranger in a Park",
-    "description": "Three requests for money in 30 minutes, one very literal coffee invitation, the note two beta readers gave me about Mia in SLOP! The Musical, and the one reader who asked for nothing.",
+    "description": "Three requests for money in 30 minutes, one very literal coffee invitation and the note two beta readers gave me about Mia in SLOP! The Musical.",
     "author": {
      "@type": "Person",
      "name": "Barry Floore",
@@ -144,7 +144,7 @@
      "url": "https://slopthemusical.com"
     },
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-13",
     "mainEntityOfPage": "https://slopthemusical.com/blog/beta-reader-ambush",
     "inLanguage": "en-US",
     "articleSection": "Making SLOP!",
@@ -168,34 +168,10 @@
      },
      {
       "@type": "Question",
-      "name": "What is a beta-reader invoice ambush?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Somebody volunteers free feedback, delivers a plausible wall of notes (sometimes generated in seconds), then drops a PayPal link and acts like you owe them. You don’t. If payment was never agreed, the answer is no, and a genuine reader will respect that. An ambusher folds and vanishes."
-      }
-     },
-     {
-      "@type": "Question",
       "name": "Can you tell if a beta reader used AI?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "You can’t reliably tell from tidy formatting, thorough notes or a particular writing style. Plenty of real readers now dictate observations while they read and let a model assemble the document. I ask about a specific moment in the script and what the reader expected to happen next. That tells me how useful the conversation is, even if I never find out what tools they used."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "Is AI-assembled beta feedback still worth anything?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Sometimes. If the notes engage your actual pages (quoting your jokes, catching your callbacks, arguing with your choices), treat them as analysis rather than testimony. A structural problem in your script doesn’t care who typed the note that found it."
-      }
-     },
-     {
-      "@type": "Question",
-      "name": "How can you tell a genuine beta reader from a funnel?",
-      "acceptedAnswer": {
-       "@type": "Answer",
-       "text": "Effort and exits. Funnels are cheap: short, generic, and gone the moment you decline to pay. Genuine readers are expensive: specific notes, real questions, and they’re still there after you say no. A reader who finishes ten scenes and asks for nothing is a reader."
+       "text": "You can’t reliably tell from tidy formatting, thorough notes or a particular writing style. I ask about a specific moment in the script and what the reader expected to happen next. That tells me how useful the conversation is, even if I never find out what tools they used."
       }
      },
      {
@@ -216,7 +192,8 @@
      }
     ]
    }
-  ]
+  ],
+  "modified": "2026-12-13"
  },
  {
   "slug": "ai-glitch-velvet-gloved-provocateur-slop",
@@ -423,6 +400,504 @@
       "acceptedAnswer": {
        "@type": "Answer",
        "text": "The 'alt-punk guy with the blue spiky hair and the piercings' who sends Mia a Danish in the coffee shop scene is the llama. Kimmy, who can see the llama, describes it literally. Ron throws the Danish away. In the finale, Mia's painting shows a llama with the same blue spiky hair and piercings."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "writing-a-musical",
+  "order": "2026-12-14T08:00",
+  "headline": "I’ve Wanted to Write a Musical My Entire Life. Now I Have One.",
+  "meta_title": "How I Used AI to Develop SLOP! The Musical | Barry Floore",
+  "description": "Barry Floore on growing up with musical theatre, hearing “One Song Glory” and using AI to experiment with lyrics, voices and arrangements for SLOP! The Musical.",
+  "date": "2026-12-14",
+  "section": "Making SLOP!",
+  "keywords": [
+   "SLOP The Musical",
+   "writing a musical with AI",
+   "Suno musical demos",
+   "One Song Glory",
+   "musical theatre and AI",
+   "S.W.I.M.S."
+  ],
+  "related_scenes": [
+   [
+    "/scenes/11-the-swim",
+    "Scene 11: The Swim (S.W.I.M.S.)"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "I’ve Wanted to Write a Musical My Entire Life. Now I Have One.",
+    "description": "Barry Floore on growing up with musical theatre, hearing “One Song Glory” and using AI to experiment with lyrics, voices and arrangements for SLOP! The Musical.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/writing-a-musical",
+    "inLanguage": "en-US",
+    "articleSection": "Making SLOP!",
+    "about": {
+     "@type": "CreativeWork",
+     "name": "SLOP! The Musical",
+     "url": "https://slopthemusical.com/"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What inspired Barry Floore to write a musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "I grew up playing piano and doing musical theatre. A TV feature about Jonathan Larson and RENT, framed around “One Song Glory,” got me thinking about being the person who wrote the show."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How did Barry Floore use AI to develop SLOP! The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "I worked with language models on lyrics and used Suno to make musical demos. That let me compare voices, instrumentation and arrangements, then go back and revise the writing based on what I heard."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How did “S.W.I.M.S.” change during development?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "I tried moving Zin’s spoken-word material into rhyming pairs, leaving a fifth line free and building the chorus around a repeated spelling pattern. I wanted to hear where the jokes landed when the rhythm changed."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is the score for SLOP! ready for live performance?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The book, lyrics, demos and preliminary sheet music give musicians a starting point. I want to work with a musical director, singers and instrumentalists to develop the arrangements and test them onstage."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "blue-paint",
+  "order": "2026-12-16T08:00",
+  "headline": "I’m Not Entirely Certain About the Sandwich",
+  "meta_title": "What Blue Paint Means in SLOP! The Musical",
+  "description": "Barry Floore follows the blue paint in SLOP! The Musical from a joke in G’s opening song to Quinn’s solo and Mia’s fight over a postcard.",
+  "date": "2026-12-16",
+  "section": "Making SLOP!",
+  "keywords": [
+   "SLOP The Musical",
+   "Blue Paint song",
+   "Quinn Blue Paint",
+   "what blue paint means in SLOP",
+   "Claudia postcards",
+   "Mia AI deal"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/01-the-goldfish",
+    "Scene 1: The Goldfish"
+   ],
+   [
+    "/scenes/10-the-porch",
+    "Scene 10: The Porch (Blue Paint)"
+   ],
+   [
+    "/scenes/13-the-building",
+    "Scene 13: The Building"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "I’m Not Entirely Certain About the Sandwich",
+    "description": "Barry Floore follows the blue paint in SLOP! The Musical from a joke in G’s opening song to Quinn’s solo and Mia’s fight over a postcard.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/blue-paint",
+    "inLanguage": "en-US",
+    "articleSection": "Making SLOP!",
+    "about": {
+     "@type": "CreativeWork",
+     "name": "SLOP! The Musical",
+     "url": "https://slopthemusical.com/"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What does blue paint represent in SLOP! The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "G notices the mess Mia makes. Quinn sees the traces of a person she cares about. By the finale, Mia gets to decide which marks stay in the work that carries her name."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Who sings “Blue Paint” in SLOP!?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Quinn sings it alone on the porch after Mia goes inside. She addresses Mia in the lyrics, echoing details G introduced near the beginning of the musical."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Why does Claudia defend mass-produced postcards?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Claudia sells cards herself. More sales could pay her rent and give her time to paint. She asks whether Mia objects to the quantity or to being left out of the creative decisions."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Does Mia agree to let AI reproduce her work?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Mia proposes an automated merchandise line with her creative approval alongside a separate line of original paintings. She asks for 15 percent and a creative assistant."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "two-chairs",
+  "order": "2026-12-18T08:00",
+  "headline": "I Gave G Two Chairs and a Line in the Finale",
+  "meta_title": "How to Stage SLOP! The Musical With Minimal Scenery",
+  "description": "How a Pixel Stage experiment, a fishbowl and two chairs helped Barry Floore work out scene changes for SLOP! The Musical.",
+  "date": "2026-12-18",
+  "section": "Making SLOP!",
+  "keywords": [
+   "SLOP The Musical",
+   "staging a musical with minimal scenery",
+   "one table musical",
+   "Pixel Stage",
+   "scene changes in view",
+   "G two chairs"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/09-the-llama",
+    "Scene 9: The Llama"
+   ],
+   [
+    "/scenes/10-the-porch",
+    "Scene 10: The Porch"
+   ],
+   [
+    "/scenes/14-the-finale",
+    "Scene 14: The Finale"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "I Gave G Two Chairs and a Line in the Finale",
+    "description": "How a Pixel Stage experiment, a fishbowl and two chairs helped Barry Floore work out scene changes for SLOP! The Musical.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/two-chairs",
+    "inLanguage": "en-US",
+    "articleSection": "Making SLOP!",
+    "about": {
+     "@type": "CreativeWork",
+     "name": "SLOP! The Musical",
+     "url": "https://slopthemusical.com/"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Can SLOP! The Musical be staged with one table?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. The basic concept uses one or two tables, a few chairs, a projection surface and hand props. The same table can serve as Mia’s worktable, a coffee shop table and Quinn’s reception desk."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Does SLOP! require zero blackouts?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No. The script includes blackouts. Some transitions happen in view because the audience needs to see what the characters do during the change."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How does the lobby become a porch in SLOP!?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "G brings two chairs and helps Mia and Quinn to their feet. Mia and Quinn position the chairs as the lighting changes, taking us straight into the porch scene."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What was Pixel Stage used for?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "I used it to preview blocking and see where attention went. One early pass made the dialogue easy to read and the characters underneath it hard to watch."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "daisy-the-cat",
+  "order": "2026-12-20T08:00",
+  "headline": "Who Taught the Cat to Talk Like That?",
+  "meta_title": "How to Stage Daisy the Cat in SLOP! The Musical",
+  "description": "Daisy the Cat has one word in SLOP! The Musical. Barry Floore explains how to stage her with a sound cue and why the goldfish objects to her language.",
+  "date": "2026-12-20",
+  "section": "Making SLOP!",
+  "keywords": [
+   "SLOP The Musical",
+   "Daisy the Cat",
+   "staging a cat in a musical",
+   "Madame LeChat cat",
+   "sound cue character",
+   "Zin the goldfish"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/11-the-swim",
+    "Scene 11: The Swim"
+   ],
+   [
+    "/scenes/14-the-finale",
+    "Scene 14: The Finale"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Who Taught the Cat to Talk Like That?",
+    "description": "Daisy the Cat has one word in SLOP! The Musical. Barry Floore explains how to stage her with a sound cue and why the goldfish objects to her language.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/daisy-the-cat",
+    "inLanguage": "en-US",
+    "articleSection": "Making SLOP!",
+    "about": {
+     "@type": "CreativeWork",
+     "name": "SLOP! The Musical",
+     "url": "https://slopthemusical.com/"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Who is Daisy the Cat in SLOP! The Musical?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Daisy is Madame LeChat’s cat. Jim and Bart take her presence as a sign that their investor is paying attention to Mia. Zin the goldfish has more immediate concerns."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Does Daisy need to appear onstage?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No. An offstage meow and a shared eyeline can establish exactly where Daisy is. A director can also use a silhouette, a puppet or a projection."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Does Daisy speak or sing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Daisy only meows. The timing and the other characters’ reactions tell you how they interpret her, especially when Zin takes offense."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Does Daisy have the last line in SLOP!?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Daisy answers Mia’s question immediately before “Prompt Me Finale.” She gets the last word in that exchange, and then the company sings."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "llama-one-act",
+  "order": "2026-12-22T08:00",
+  "headline": "I Tried to Cut a Day. I Kept the Llama.",
+  "meta_title": "How a Llama Helped Me Rewrite SLOP! as a One-Act",
+  "description": "How Barry Floore reworked SLOP! The Musical around a lobby chase, a dirty fishbowl and a painting the audience has to wait to see.",
+  "date": "2026-12-22",
+  "section": "Making SLOP!",
+  "keywords": [
+   "SLOP The Musical",
+   "one-act musical rewrite",
+   "cutting a musical",
+   "llama chase",
+   "Mia never sees the llama",
+   "staging a one-act"
+  ],
+  "related_scenes": [
+   [
+    "/scenes/09-the-llama",
+    "Scene 9: The Llama"
+   ],
+   [
+    "/scenes/11-the-swim",
+    "Scene 11: The Swim"
+   ],
+   [
+    "/scenes/14-the-finale",
+    "Scene 14: The Finale"
+   ]
+  ],
+  "schema": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "I Tried to Cut a Day. I Kept the Llama.",
+    "description": "How Barry Floore reworked SLOP! The Musical around a lobby chase, a dirty fishbowl and a painting the audience has to wait to see.",
+    "author": {
+     "@type": "Person",
+     "name": "Barry Floore",
+     "alternateName": "b. Floore",
+     "url": "https://bfloore.online",
+     "sameAs": [
+      "https://x.com/bfloore_online",
+      "https://resume.bfloore.online"
+     ]
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "SLOP: The Musical",
+     "url": "https://slopthemusical.com"
+    },
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "mainEntityOfPage": "https://slopthemusical.com/blog/llama-one-act",
+    "inLanguage": "en-US",
+    "articleSection": "Making SLOP!",
+    "about": {
+     "@type": "CreativeWork",
+     "name": "SLOP! The Musical",
+     "url": "https://slopthemusical.com/"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "How long is SLOP! The Musical intended to run?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "I was aiming for an 80- to 95-minute one-act during this rewrite. That’s a writing target. A staged production will have its own running time."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How long does Mia have to decide whether to take the AI deal?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mia has 48 hours. I tried a 24-hour version during development to see which trips, conversations and overnight breaks I could cut."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Does Mia ever see the llama in SLOP!?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No. The audience sees the llama during the chase. Mia’s first painting after that night is a surprisingly good likeness of an animal she’s never seen."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How can SLOP! be staged with minimal scenery?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The coffee shop, agency and server room share a building. Lighting, a few chairs and movement during songs can take the audience between those spaces and Mia’s home without a full set change."
       }
      }
     ]

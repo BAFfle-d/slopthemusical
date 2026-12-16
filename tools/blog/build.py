@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build the SLOP blog from tools/blog/posts.json + tools/blog/posts/<slug>.html.
 
+Posts whose date is later than today (US Eastern) are left out until that day.
+
 Writes:
   blog/<slug>.html        one page per post (served at /blog/<slug>)
   blog/index.html         the blog page with search (served at /blog)
@@ -16,11 +18,14 @@ run  python3 tools/blog/build.py  from the repo root, commit.
 """
 import html, json, math, os, re, sys
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://slopthemusical.com'
 SHARE_IMG = SITE + '/images/logo/slop-share.png'
+SHORTS = 'https://www.youtube.com/@slopthemusical/shorts'
+CHANNEL = 'https://www.youtube.com/@slopthemusical'
 
 # Comments run on giscus (GitHub Discussions). Fill CATEGORY_ID once
 # Discussions is on in the repo and the giscus app is installed; until then
@@ -31,6 +36,10 @@ GISCUS = {
     'category': 'Announcements',
     'category_id': 'DIC_kwDOUtfoa84DNVXo',
 }
+
+PUBLISHER = {"@type": "Organization", "name": "SLOP: The Musical", "url": "https://slopthemusical.com",
+             "logo": "https://slopthemusical.com/images/brand/fishbowl-128.png",
+             "sameAs": ["https://www.youtube.com/@slopthemusical"]}
 
 AUTHOR = {"@type": "Person", "name": "Barry Floore", "alternateName": "b. Floore",
           "url": "https://bfloore.online",
@@ -51,7 +60,15 @@ def load():
         p['path'] = '/blog/' + p['slug']
         p['nice_date'] = datetime.strptime(p['date'], '%Y-%m-%d').strftime('%b %-d, %Y')
     posts.sort(key=lambda p: p['order'], reverse=True)
-    return posts
+    # Scheduled posts: a post goes live on its date (US Eastern). The daily
+    # GitHub Action (.github/workflows/blog-schedule.yml) reruns this build,
+    # so a post appears the morning of its date with no PR to merge.
+    today = os.environ.get('BLOG_TODAY') or datetime.now(ZoneInfo('America/New_York')).strftime('%Y-%m-%d')
+    live = [p for p in posts if p['date'] <= today]
+    waiting = [p for p in posts if p['date'] > today]
+    for p in sorted(waiting, key=lambda p: p['order']):
+        print('scheduled', p['date'], p['slug'])
+    return live
 
 
 CSS = r"""
@@ -65,9 +82,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .wrap{max-width:1060px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem)}
 .nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.7rem clamp(1.1rem,4vw,2.4rem);flex-wrap:wrap}
-.nav img{width:30px;height:30px;border-radius:8px;vertical-align:middle;margin-right:.45rem}
-.nav .brand{font-family:'Bungee',cursive;font-size:1rem;letter-spacing:.03em;color:var(--paper);text-decoration:none}
-.nav .brand em{color:var(--orange);font-style:normal}
+.nav .brand{font-family:'Bungee',cursive;font-size:1.15rem;letter-spacing:.03em;color:var(--paper);text-decoration:none;display:inline-flex;align-items:center;gap:.5rem}
+.nav .brand img{width:32px;height:32px}
+.nav .brand .brand-sub{font-size:.6em;color:var(--yellow);letter-spacing:.18em;text-transform:uppercase;align-self:flex-end;margin-bottom:.3em}
+@media(max-width:420px){.nav .brand .brand-sub{display:none}}
+.clips{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.1rem;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.08em;text-decoration:none;color:var(--ink);background:var(--yellow);border-radius:999px;padding:.45rem 1rem;font-weight:700}
+.clips:hover{background:var(--orange);color:var(--ink)}
 .nav .spacer{flex:1}
 .nav a.nl{color:var(--paper-dim);text-decoration:none;font-size:.92rem;font-weight:700}
 .nav a.nl:hover,.nav a.nl[aria-current]{color:var(--cyan)}
@@ -171,7 +191,9 @@ def head(title, desc, canonical, og_type, ld, extra=''):
 <meta name="twitter:site" content="@bfloore_online">
 <meta name="twitter:creator" content="@bfloore_online">
 <meta name="twitter:image" content="{SHARE_IMG}">
-{extra}<link rel="icon" type="image/png" href="/favicon.png">
+{extra}<link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {FONTS}
 <style>{CSS}</style>
 {ld_html}
@@ -183,12 +205,13 @@ def head(title, desc, canonical, og_type, ld, extra=''):
 def nav(current=''):
     cur = lambda k: ' aria-current="page"' if k == current else ''
     return f"""<nav class="nav"><div class="nav-inner">
-<a class="brand" href="/"><img src="/favicon.png" alt="">SLOP<em>!</em></a>
+<a class="brand" href="/"><img src="/images/brand/fishbowl-64.png" width="32" height="32" alt="">SLOP<span class="brand-sub">The Musical</span></a>
 <span class="spacer"></span>
 <a class="nl" href="/#listen">Listen</a>
 <a class="nl" href="/#script">Script &amp; Music</a>
-<a class="nl" href="/#cast">Characters</a>
+<a class="nl" href="/#fm-cast">Characters</a>
 <a class="nl" href="/blog"{cur('blog')}>Blog</a>
+<a class="nl" href="{SHORTS}" target="_blank" rel="noopener">Clips</a>
 <a class="nl" href="/credits">Credits</a>
 <a class="nl" href="/#contact">Contact</a>
 <a class="nl nav-faq" href="/faq">FAQ</a>
@@ -196,11 +219,12 @@ def nav(current=''):
 """
 
 
-FOOTER = """<footer><div class="wrap">
+FOOTER = f"""<footer><div class="wrap">
 <p><strong>SLOP: The Musical</strong>, conceived, written &amp; assembled by <strong>Barry Floore</strong>, with co-writing contributions from the language models credited on the <a href="/credits">Credits</a> page. <span style="font-family:'Space Mono',monospace">© Barry Floore · All rights reserved</span></p>
 <div style="display:flex;gap:1.1rem;flex-wrap:wrap">
 <a href="/">Home</a>
 <a href="/blog">Blog</a>
+<a href="{SHORTS}" target="_blank" rel="noopener">Clips on YouTube</a>
 <a href="/faq">FAQ</a>
 <a href="/credits">Credits</a>
 <a href="/acknowledgements">Acknowledgements</a>
@@ -284,6 +308,7 @@ def post_page(p, posts):
     for o in p['schema']:
         o = json.loads(json.dumps(o))
         if o.get('@type') == 'BlogPosting':
+            o['publisher'] = PUBLISHER
             o.update({'url': p['url'], 'image': SHARE_IMG, 'inLanguage': o.get('inLanguage', 'en-US'),
                       'keywords': p['keywords'], 'wordCount': p['words'],
                       'isPartOf': {'@type': 'Blog', 'name': 'SLOP: The Musical blog', 'url': SITE + '/blog'}})
@@ -341,7 +366,7 @@ def post_page(p, posts):
 def blog_index(posts):
     ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "SLOP: The Musical blog",
            "url": SITE + '/blog', "description": "Process posts from the making of SLOP: The Musical, a musical comedy about AI, art and authorship by Barry Floore.",
-           "author": AUTHOR, "publisher": {"@type": "Organization", "name": "SLOP: The Musical", "url": SITE},
+           "author": AUTHOR, "publisher": PUBLISHER,
            "blogPost": [{"@type": "BlogPosting", "headline": p['headline'], "url": p['url'],
                          "datePublished": p['date'], "description": p['description']} for p in posts]},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -356,6 +381,7 @@ def blog_index(posts):
 <p class="kicker">SLOP: The Musical</p>
 <h1>Blog<span class="accent">.</span></h1>
 <p class="lede">Process posts from the making of the show, by Barry Floore.</p>
+<a class="clips" href="{SHORTS}" target="_blank" rel="noopener">Watch the clips on YouTube</a>
 <form class="search" role="search" onsubmit="return false">
 <label class="vh" for="q">Search the blog</label>
 <input id="q" type="search" placeholder="Search posts" autocomplete="off">
@@ -407,7 +433,8 @@ def llms(posts):
              f"- [Home]({SITE}/): the show, music, scene list, characters and contact",
              f"- [FAQ]({SITE}/faq): the story, how it was written with AI, music, staging and casting",
              f"- [Credits]({SITE}/credits): which AI models co-wrote which characters and songs",
-             f"- [Blog]({SITE}/blog): process posts", "", "## Blog posts", ""]
+             f"- [Blog]({SITE}/blog): process posts",
+             f"- [YouTube clips]({SHORTS}): short clips from the show on the @slopthemusical channel", "", "## Blog posts", ""]
     lines += [f"- [{p['headline']}]({p['url']}): {p['description']}" for p in posts]
     lines += ["", "## Scenes", ""]
     for f in sorted(os.listdir(os.path.join(ROOT, 'scenes'))):
@@ -450,6 +477,10 @@ def main():
     os.makedirs(os.path.join(ROOT, 'blog'), exist_ok=True)
     for p in posts:
         open(os.path.join(ROOT, 'blog', p['slug'] + '.html'), 'w', encoding='utf-8').write(post_page(p, posts))
+    live = {p['slug'] + '.html' for p in posts} | {'index.html'}
+    for f in os.listdir(os.path.join(ROOT, 'blog')):
+        if f.endswith('.html') and f not in live:
+            os.remove(os.path.join(ROOT, 'blog', f))
     open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(blog_index(posts))
     open(os.path.join(ROOT, 'blog', 'feed.xml'), 'w', encoding='utf-8').write(feed(posts))
     os.makedirs(os.path.join(ROOT, 'api'), exist_ok=True)
