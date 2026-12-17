@@ -115,9 +115,21 @@
   <!-- BLOG:START -->
   <url>
     <loc>https://slopthemusical.com/blog</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://slopthemusical.com/blog/blue-paint</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://slopthemusical.com/blog/writing-a-musical</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://slopthemusical.com/blog/who-can-see-the-llama-slop</loc>
