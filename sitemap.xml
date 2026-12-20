@@ -115,9 +115,15 @@
   <!-- BLOG:START -->
   <url>
     <loc>https://slopthemusical.com/blog</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://slopthemusical.com/blog/daisy-the-cat</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://slopthemusical.com/blog/two-chairs</loc>
