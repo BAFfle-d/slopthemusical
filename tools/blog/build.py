@@ -2,6 +2,7 @@
 """Build the SLOP blog from tools/blog/posts.json + tools/blog/posts/<slug>.html.
 
 Posts whose date is later than today (US Eastern) are left out until that day.
+Posts marked "hold": true in posts.json are left out whatever their date.
 
 Writes:
   blog/<slug>.html        one page per post (served at /blog/<slug>)
@@ -64,6 +65,12 @@ def load():
     # GitHub Action (.github/workflows/blog-schedule.yml) reruns this build,
     # so a post appears the morning of its date with no PR to merge.
     today = os.environ.get('BLOG_TODAY') or datetime.now(ZoneInfo('America/New_York')).strftime('%Y-%m-%d')
+    # Held posts ("hold": true in posts.json) stay off the site whatever their
+    # date, until the flag is removed. Barry releases them himself.
+    held = [p for p in posts if p.get('hold')]
+    for p in held:
+        print('held', p['date'], p['slug'])
+    posts = [p for p in posts if not p.get('hold')]
     live = [p for p in posts if p['date'] <= today]
     waiting = [p for p in posts if p['date'] > today]
     for p in sorted(waiting, key=lambda p: p['order']):

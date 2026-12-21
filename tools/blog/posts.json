@@ -804,6 +804,7 @@
  },
  {
   "slug": "llama-one-act",
+  "hold": true,
   "order": "2026-12-22T08:00",
   "headline": "I Tried to Cut a Day. I Kept the Llama.",
   "meta_title": "How a Llama Helped Me Rewrite SLOP! as a One-Act",
