@@ -155,6 +155,20 @@ body{
 }
 .hero-tag strong{color:var(--paper);font-weight:800}
 
+/* premiere video: first thing under the logo */
+.premiere{position:relative;z-index:1;width:min(960px,100%);margin:0 auto 1.8rem}
+.premiere-label{
+  font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--yellow);margin-bottom:.8rem;
+}
+.premiere-label .accent{color:var(--cyan)}
+.premiere video{
+  display:block;width:100%;height:auto;aspect-ratio:1178/662;background:#000;
+  border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1.5px solid rgba(12,239,245,.35);
+}
+.premiere-links{margin-top:.8rem;font-size:.9rem;color:var(--paper-dim)}
+.premiere-links a{color:var(--cyan)}
+
 /* player */
 .player-shell{
   width:min(880px,100%);position:relative;
@@ -619,6 +633,14 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   <div class="logo-band">
     <img class="hero-logo" src="images/logo/slop-logo-blue.png" alt="SLOP: The Musical logo: black lettering on sky blue, a cat curled on the S, a goldfish in the O, a llama in the P, orange splashes, and slopthemusical.com" width="1600" height="640" fetchpriority="high">
   </div>
+  <figure class="premiere">
+    <figcaption class="premiere-label">Premiere <span class="accent">&middot;</span> Scene 2: The Coffeehouse <span class="accent">&middot;</span> &ldquo;The Coffee Keeps Dripping&rdquo;</figcaption>
+    <video controls playsinline preload="metadata" poster="video/drip-full-poster.jpg" width="1178" height="662">
+      <source src="video/drip-full.mp4" type="video/mp4">
+      Your browser can&rsquo;t play this video here. <a href="video/drip-full.mp4">Download the video</a>.
+    </video>
+    <p class="premiere-links">Captions are built in. <a href="scenes/02-the-drip.html">Read the scene</a></p>
+  </figure>
   <p class="hero-kicker">A one-act musical comedy</p>
 
   <p class="typeline" aria-live="polite"><span id="typeText"></span><span class="cursor" aria-hidden="true">_</span></p>
