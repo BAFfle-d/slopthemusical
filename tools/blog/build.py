@@ -204,7 +204,7 @@ def head(title, desc, canonical, og_type, ld, extra=''):
 {FONTS}
 <style>{CSS}</style>
 {ld_html}
-</head>
+<script defer src="/_vercel/insights/script.js"></script><script defer src="/_vercel/speed-insights/script.js"></script></head>
 <body>
 """
 
