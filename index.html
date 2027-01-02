@@ -685,12 +685,12 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     <p class="premiere-links">Captions are built in. <a href="scenes/09-the-llama.html">Read the scene</a> &middot; <a href="https://youtu.be/IkC2ncu7Bw8" target="_blank" rel="noopener">Watch on YouTube</a></p>
     <button type="button" class="drip-open" id="dripOpen" aria-haspopup="dialog" aria-controls="dripModal">
       <img src="video/drip-full-poster.jpg" alt="" width="120" height="67" loading="lazy">
-      <span class="drip-open-text"><span class="drip-open-kicker">Also watch <span class="accent">&middot;</span> Scene 2: The Drip</span><span class="drip-open-title">&ldquo;The Coffee Keeps Dripping&rdquo;</span></span>
+      <span class="drip-open-text"><span class="drip-open-kicker">Also watch <span class="accent">&middot;</span> Scene 2: The Drip</span><span class="drip-open-title">&ldquo;Drip Drip Drip&rdquo;</span></span>
       <span class="drip-open-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span>
     </button>
     <button type="button" class="drip-open" id="bonusOpen" aria-haspopup="dialog" aria-controls="bonusModal">
       <img src="https://i.ytimg.com/vi/GAVWyVp_F8E/hqdefault.jpg" alt="" width="120" height="67" loading="lazy">
-      <span class="drip-open-text"><span class="drip-open-kicker">Also watch <span class="accent">&middot;</span> New from SLOP</span><span class="drip-open-title">Bonus video</span></span>
+      <span class="drip-open-text"><span class="drip-open-kicker">Also watch <span class="accent">&middot;</span> Scene 11: The Swim</span><span class="drip-open-title">&ldquo;S.W.I.M.S.&rdquo;</span></span>
       <span class="drip-open-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span>
     </button>
   </figure>
@@ -1169,7 +1169,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 <dialog class="vmodal" id="dripModal" aria-labelledby="dripModalLabel">
   <div class="vmodal-inner">
     <div class="vmodal-bar">
-      <span class="vmodal-label" id="dripModalLabel">Scene 2: The Drip &middot; &ldquo;The Coffee Keeps Dripping&rdquo;</span>
+      <span class="vmodal-label" id="dripModalLabel">Scene 2: The Drip &middot; &ldquo;Drip Drip Drip&rdquo;</span>
       <button type="button" class="vmodal-close" id="dripClose" aria-label="Close video">&times;</button>
     </div>
     <video id="dripVideo" controls playsinline preload="none" poster="video/drip-full-poster.jpg" width="1178" height="662">
@@ -1184,7 +1184,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 <dialog class="vmodal" id="bonusModal" aria-labelledby="bonusModalLabel">
   <div class="vmodal-inner">
     <div class="vmodal-bar">
-      <span class="vmodal-label" id="bonusModalLabel">New from SLOP &middot; Bonus video</span>
+      <span class="vmodal-label" id="bonusModalLabel">Scene 11: The Swim &middot; &ldquo;S.W.I.M.S.&rdquo;</span>
       <button type="button" class="vmodal-close" id="bonusClose" aria-label="Close video">&times;</button>
     </div>
     <div class="vmodal-yt" id="bonusFrameWrap"></div>
@@ -1399,7 +1399,7 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     var wrap = document.getElementById('bonusFrameWrap');
     wire('bonusOpen', 'bonusModal', 'bonusClose',
       function(){
-        wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/GAVWyVp_F8E?rel=0" title="Bonus video from SLOP: The Musical" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+        wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/GAVWyVp_F8E?rel=0" title="S.W.I.M.S. &mdash; Scene 11 from SLOP: The Musical" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
       },
       function(){ wrap.innerHTML = ''; }, 'https://youtu.be/GAVWyVp_F8E');
   })();
