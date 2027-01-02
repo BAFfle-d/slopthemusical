@@ -181,6 +181,7 @@ body{
   border:1.5px solid rgba(12,239,245,.35);border-radius:12px;cursor:pointer;font:inherit;
   transition:transform .3s var(--ease-out-back),border-color .25s,background .25s;
 }
+.drip-open + .drip-open{margin-top:.7rem}
 .drip-open:hover{transform:translateY(-2px);border-color:var(--yellow);background:rgba(12,239,245,.1)}
 .drip-open:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 .drip-open img{width:120px;height:auto;aspect-ratio:1178/662;object-fit:cover;border-radius:8px;flex:none}
@@ -195,6 +196,8 @@ body{
 }
 .vmodal::backdrop{background:rgba(4,8,20,.86)}
 .vmodal-inner{position:relative}
+.vmodal-yt{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:1.5px solid rgba(12,239,245,.35);box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.vmodal-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vmodal video{
   display:block;width:100%;height:auto;aspect-ratio:1178/662;background:#000;
   border-radius:14px;border:1.5px solid rgba(12,239,245,.35);box-shadow:0 18px 50px rgba(0,0,0,.6);
@@ -677,12 +680,17 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   <figure class="premiere">
     <figcaption class="premiere-label">New <span class="accent">&middot;</span> Scene 9: The Llama! <span class="accent">&middot;</span> &ldquo;If Not the Llama, Then WHAT?!&rdquo;</figcaption>
     <div class="premiere-yt">
-      <iframe src="https://www.youtube-nocookie.com/embed/IkC2ncu7Bw8?rel=0" title="If Not the Llama, Then WHAT?! &mdash; Scene 9 from SLOP: The Musical" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/IkC2ncu7Bw8?rel=0&enablejsapi=1" id="llamaFrame" title="If Not the Llama, Then WHAT?! &mdash; Scene 9 from SLOP: The Musical" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     <p class="premiere-links">Captions are built in. <a href="scenes/09-the-llama.html">Read the scene</a> &middot; <a href="https://youtu.be/IkC2ncu7Bw8" target="_blank" rel="noopener">Watch on YouTube</a></p>
     <button type="button" class="drip-open" id="dripOpen" aria-haspopup="dialog" aria-controls="dripModal">
       <img src="video/drip-full-poster.jpg" alt="" width="120" height="67" loading="lazy">
       <span class="drip-open-text"><span class="drip-open-kicker">Also watch <span class="accent">&middot;</span> Scene 2: The Drip</span><span class="drip-open-title">&ldquo;The Coffee Keeps Dripping&rdquo;</span></span>
+      <span class="drip-open-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span>
+    </button>
+    <button type="button" class="drip-open" id="bonusOpen" aria-haspopup="dialog" aria-controls="bonusModal">
+      <img src="https://i.ytimg.com/vi/GAVWyVp_F8E/hqdefault.jpg" alt="" width="120" height="67" loading="lazy">
+      <span class="drip-open-text"><span class="drip-open-kicker">Also watch <span class="accent">&middot;</span> New from SLOP</span><span class="drip-open-title">Bonus video</span></span>
       <span class="drip-open-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#070d1f"><path d="M6 4.5v15l13-7.5-13-7.5Z"/></svg></span>
     </button>
   </figure>
@@ -1172,6 +1180,18 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
   </div>
 </dialog>
 
+<!-- BONUS VIDEO POP-UP -->
+<dialog class="vmodal" id="bonusModal" aria-labelledby="bonusModalLabel">
+  <div class="vmodal-inner">
+    <div class="vmodal-bar">
+      <span class="vmodal-label" id="bonusModalLabel">New from SLOP &middot; Bonus video</span>
+      <button type="button" class="vmodal-close" id="bonusClose" aria-label="Close video">&times;</button>
+    </div>
+    <div class="vmodal-yt" id="bonusFrameWrap"></div>
+    <p class="vmodal-links"><a href="https://youtu.be/GAVWyVp_F8E" target="_blank" rel="noopener">Watch on YouTube</a></p>
+  </div>
+</dialog>
+
 <!-- SIGNUP MODAL -->
 <div class="modal" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
   <div class="modal-card">
@@ -1351,23 +1371,37 @@ footer{background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
     });
   }
 
-  /* --- Drip video pop-up --- */
+  /* --- video pop-ups under the premiere video (The Drip, bonus video) --- */
   (function(){
-    var dlg = document.getElementById('dripModal');
-    var btn = document.getElementById('dripOpen');
-    var vid = document.getElementById('dripVideo');
-    if(!dlg || !btn) return;
-    if(typeof dlg.showModal !== 'function'){
-      btn.addEventListener('click', function(){ window.location.href = 'video/drip-full.mp4'; });
-      return;
+    function pauseTop(){
+      document.querySelectorAll('video').forEach(function(v){ v.pause(); });
+      var f = document.getElementById('llamaFrame');
+      if(f && f.contentWindow){
+        f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+      }
     }
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('video').forEach(function(v){ if(v !== vid) v.pause(); });
-      dlg.showModal();
-    });
-    document.getElementById('dripClose').addEventListener('click', function(){ dlg.close(); });
-    dlg.addEventListener('click', function(ev){ if(ev.target === dlg) dlg.close(); });
-    dlg.addEventListener('close', function(){ vid.pause(); btn.focus(); });
+    function wire(btnId, dlgId, closeId, onOpen, onClose, fallbackUrl){
+      var dlg = document.getElementById(dlgId);
+      var btn = document.getElementById(btnId);
+      if(!dlg || !btn) return;
+      if(typeof dlg.showModal !== 'function'){
+        btn.addEventListener('click', function(){ window.location.href = fallbackUrl; });
+        return;
+      }
+      btn.addEventListener('click', function(){ pauseTop(); if(onOpen) onOpen(); dlg.showModal(); });
+      document.getElementById(closeId).addEventListener('click', function(){ dlg.close(); });
+      dlg.addEventListener('click', function(ev){ if(ev.target === dlg) dlg.close(); });
+      dlg.addEventListener('close', function(){ if(onClose) onClose(); btn.focus(); });
+    }
+    var drip = document.getElementById('dripVideo');
+    wire('dripOpen', 'dripModal', 'dripClose', null,
+      function(){ if(drip) drip.pause(); }, 'video/drip-full.mp4');
+    var wrap = document.getElementById('bonusFrameWrap');
+    wire('bonusOpen', 'bonusModal', 'bonusClose',
+      function(){
+        wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/GAVWyVp_F8E?rel=0" title="Bonus video from SLOP: The Musical" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+      },
+      function(){ wrap.innerHTML = ''; }, 'https://youtu.be/GAVWyVp_F8E');
   })();
 
   /* --- signup modal: once per session --- */
